@@ -6,7 +6,7 @@ Voice Muffin is **open source** and recognizes speech **offline on your PC**.
 
 [**Download for Windows**](https://github.com/fbdesignpro/voice-muffin/releases) ·
 [Install guide](#install-on-windows) ·
-[User manual](manual/index.md) ·
+[User manual](https://fbdesignpro.github.io/voice-muffin/) ·
 [Reference sheet (PDF)](output/pdf/Voice-Muffin-Reference-Sheet.pdf) ·
 [Discord](https://discord.gg/fbg5M6WEUu)
 
@@ -14,8 +14,9 @@ Voice Muffin is **open source** and recognizes speech **offline on your PC**.
 
 ## Everyday voice control
 
-- **Dictate and edit.** Turn “Bring coffee.” into “Bring fresh coffee.”
-  Voice Muffin handles spaces and capitals in supported apps.
+- **Dictate and edit.** Speak naturally to write, then select, edit and
+  format words by voice. Voice Muffin automatically handles spaces and
+  capitals in supported apps.
 - **Get around hands-free.** Switch apps, jump between browser tabs and
   scroll through long articles.
 - **Click by number.** Say “show” to number the buttons, then “click five”
@@ -25,16 +26,15 @@ Voice Muffin is **open source** and recognizes speech **offline on your PC**.
 
 ## Install on Windows
 
-You'll need a microphone and a **Windows 10 or 11 x64** PC with SSE 4.1
-support. The installer includes **US English** speech models. You don't
-need Python, a dedicated GPU or a separate model download.
+You'll need a microphone and a **Windows 10 or 11 (x64)** PC. Voice Muffin
+currently supports **US English**.
 
 1. On [GitHub Releases](https://github.com/fbdesignpro/voice-muffin/releases),
    expand **Assets** and download **`fbdesignpro.VoiceMuffin-win-Setup.exe`**.
 2. Run the installer as your usual Windows user. Open **Voice Muffin** from
    the Start menu if it hasn't already opened.
 3. On **Home**, check your microphone under **Audio** and choose **Active**.
-   Try the [first-minute guide](manual/start.md#your-first-minute) in a blank Notepad document.
+   Try the [first-minute guide](https://fbdesignpro.github.io/voice-muffin/start/#your-first-minute) in a blank Notepad document.
 
 **Prefer a portable copy?** Extract the entire
 `fbdesignpro.VoiceMuffin-win-Portable.zip` into a writable folder and open
@@ -42,25 +42,11 @@ need Python, a dedicated GPU or a separate model download.
 
 ## Explore the project
 
-- **Using Voice Muffin** · [Customization](manual/customize.md) · [Command reference](manual/commands.md) · [Optional NVIDIA acceleration](manual/settings.md#nvidia-acceleration)
-- **Help and feedback** · [Troubleshooting](manual/troubleshooting.md) · [Join us on Discord](https://discord.gg/fbg5M6WEUu) · [Report a bug](https://github.com/fbdesignpro/voice-muffin/issues)
+- **Using Voice Muffin** · [Customization](https://fbdesignpro.github.io/voice-muffin/customize/) · [Command reference](https://fbdesignpro.github.io/voice-muffin/commands/) · [Optional NVIDIA acceleration](https://fbdesignpro.github.io/voice-muffin/settings/#nvidia-acceleration)
+- **Help and feedback** · [Troubleshooting](https://fbdesignpro.github.io/voice-muffin/troubleshooting/) · [Join us on Discord](https://discord.gg/fbg5M6WEUu) · [Report a bug](https://github.com/fbdesignpro/voice-muffin/issues)
 - **Development** · [Run from source](BUILDING.md) · [Build a Windows release](RELEASING.md)
+- **License** · [GPL-3.0-or-later](LICENSE) · [Third-party notices](packaging/windows/notices)
 
 Voice Muffin processes your speech and nearby text locally. Update checks
 and optional downloads use the internet. Logs can include text from password
-fields, so review them before sharing. [More about privacy](manual/privacy.md)
-
-## License
-
-Copyright © 2026 Francois Bertrand (fbdesignpro).
-
-Voice Muffin's original code is free software under the
-[GNU General Public License, version 3 or later](LICENSE) (`GPL-3.0-or-later`).
-You may use, modify and redistribute it under those terms. It comes without warranty.
-
-Third-party components, models and fonts retain their own licenses. Windows
-builds include notices and corresponding source archives for Voice Muffin,
-eSpeak NG and Phonemizer. The FrequencyWords-derived files
-`word-frequencies.en-US.txt` and `sound-alikes.en-US.txt` retain CC BY-SA 4.0.
-See their attribution headers and the
-[data license notice](packaging/windows/notices/FrequencyWords/NOTICE.txt).
+fields, so review them before sharing. [More about privacy](https://fbdesignpro.github.io/voice-muffin/privacy/)
