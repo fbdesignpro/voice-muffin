@@ -1,0 +1,11 @@
+{
+  "source": "endpoint",
+  "app": "notepad",
+  "document_language": "plaintext",
+  "selection": "collapsed",
+  "before": "\"",
+  "after": "",
+  "before_truncated": true,
+  "before_edge": "contiguous",
+  "after_edge": "document_edge"
+}

@@ -1,0 +1,24 @@
+Microsoft Visual C++ runtime files
+
+These files are Microsoft's. They are redistributed unmodified as Distributable
+Code under the Microsoft Visual Studio license terms. They are not covered by
+Voice Muffin's GPL-3.0-or-later license; for the GPL they are System Libraries
+of the compiler that builds the program.
+
+- _internal/msvcp140.dll, _internal/msvcp140_1.dll, _internal/vcruntime140.dll
+  and _internal/vcruntime140_1.dll: the Visual C++ Redistributable's
+  Microsoft.VC*.CRT folder.
+- _internal/ctranslate2/vcomp140.dll: the Microsoft.VC*.OpenMP folder of the
+  same redistributable. It is the OpenMP runtime of the CTranslate2 build.
+- _internal/numpy.libs/msvcp140-*.dll and _internal/rapidfuzz.libs/msvcp140-*.dll:
+  copies of msvcp140.dll that the numpy and rapidfuzz wheels renamed. Their
+  Microsoft Authenticode signatures are intact.
+
+provenance.json records the Visual Studio redistributable folder and the
+SHA-256 of each file for this build.
+
+Microsoft's terms continue to protect these files after redistribution. If you
+redistribute them, you must do so under terms that protect them at least as
+much as Microsoft's. You may not modify, reverse engineer, decompile or
+disassemble them, except where applicable law permits despite this limitation.
+Microsoft's redistribution list: https://aka.ms/vs/18/redistribution

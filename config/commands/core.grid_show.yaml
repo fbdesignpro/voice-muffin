@@ -1,0 +1,46 @@
+schema_version: 1
+# Grid and Show are the two on-screen overlays; their mode commands are listed together.
+category: { id: grid_show, label: Grid and Show }
+commands:
+  grid.mode.toggle:
+    spoken: ["grid"]
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    do: [{set_grid_mode: toggle}]
+  grid.mode.sticky:
+    spoken: ["grid on"]
+    priority: 10
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    do: [{set_grid_mode: sticky}]
+  grid.mode.off:
+    spoken: ["grid off"]
+    priority: 10
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    # Quote YAML's boolean-looking mode, as for Show.
+    do: [{set_grid_mode: "off"}]
+  show.mode.transient:
+    spoken: ["show"]
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    do: [{set_show_mode: transient}]
+  show.mode.sticky:
+    spoken: ["show on"]
+    priority: 10
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    do: [{set_show_mode: sticky}]
+  show.mode.off:
+    spoken: ["show off"]
+    priority: 10
+    listens_when: awake
+    window_precondition: false
+    sequence_policy: single_only
+    # YAML 1.1 treats bare "off" as boolean false, so keep this mode quoted.
+    do: [{set_show_mode: "off"}]

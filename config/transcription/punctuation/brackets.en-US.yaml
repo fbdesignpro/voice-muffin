@@ -1,0 +1,26 @@
+schema_version: 1
+locale: en-US
+category: { id: brackets, label: Brackets }
+spoken_punctuation:
+  open_parenthesis:
+    # Covers the common recognizer rendering of spoken "paren".
+    spoken: ["open paren", "open parent", "open parenthesis", "open perron", "open perrin", "open pairing", "open tank", "open barren", "open baron", "open current", "open parrot"]
+    output: "("
+    join_left: policy
+    join_right: join
+  close_parenthesis:
+    # Keep the same recognizer alias set as the opening form.
+    spoken: ["close paren", "close parent", "close parents", "closed parent", "close parenthesis", "close perron", "close perrin", "close pairing", "close barren", "close baron", "clothes parent", "close parrot"]
+    output: ")"
+    join_left: join
+    join_right: policy
+  open_bracket:
+    spoken: ["open bracket"]
+    output: "["
+    join_left: policy
+    join_right: join
+  close_bracket:
+    spoken: ["close bracket", "closing bracket"]
+    output: "]"
+    join_left: join
+    join_right: policy

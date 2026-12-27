@@ -1,0 +1,163 @@
+{
+  "schema": "voice-muffin.third-party-source-cache.v1",
+  "archives": [
+    {
+      "distribution": "certifi",
+      "version": "2026.6.17",
+      "filename": "certifi-2026.6.17.tar.gz",
+      "sha256": "024c88eeec92ca068db80f02b8b07c9cef7b9fe261d1d535abfd5abd6f6af432",
+      "url": "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz"
+    },
+    {
+      "distribution": "pyinstaller",
+      "version": "6.22.2",
+      "filename": "pyinstaller-6.22.2.tar.gz",
+      "sha256": "89b65a3ad07d9dd5832253e37bc45f31872d10d7f9d5c9fd0fdd6088a83829dd",
+      "url": "https://files.pythonhosted.org/packages/cc/2b/836d9def811c02522e0921d8b8cdf0c16b0545a216e97e71041758057859/pyinstaller-6.22.2.tar.gz"
+    },
+    {
+      "distribution": "pystray",
+      "version": "0.19.5",
+      "filename": "pystray-0.19.5.tar.gz",
+      "sha256": "2ab6bd15c14b400c9e8271a82c9de8adc0f1a0cacfc14080bdd4fb42bb88ec92",
+      "url": "https://codeload.github.com/moses-palmer/pystray/tar.gz/refs/tags/v0.19.5"
+    },
+    {
+      "distribution": "tqdm",
+      "version": "4.68.3",
+      "filename": "tqdm-4.68.3.tar.gz",
+      "sha256": "00dfa48452b6b6cfae3dd9885636c23d3422d1ec97c66d96818cbd5e0821d482",
+      "url": "https://files.pythonhosted.org/packages/87/d7/0535a28b1f5f24f6612fb3ff1e89fb1a8d160fee0f976e0aa6803862134b/tqdm-4.68.3.tar.gz"
+    },
+    {
+      "native_component": "gcc-10",
+      "filename": "gcc-10_10.2.1-6.debian.tar.xz",
+      "sha256": "a95d6b9da2be83f9751850b002021281411ff1003d9feb77298b131da47820b3",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/gcc-10_10.2.1-6.debian.tar.xz"
+    },
+    {
+      "native_component": "gcc-10",
+      "filename": "gcc-10_10.2.1-6.dsc",
+      "sha256": "24024c1e225ca968f37ce39047ff5f1058219976db9e88a807173c2f07fa6029",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/gcc-10_10.2.1-6.dsc"
+    },
+    {
+      "native_component": "gcc-10",
+      "filename": "gcc-10_10.2.1.orig.tar.xz",
+      "sha256": "ea3c05faa381486e6b859c047dc14977418bf1ccda4567064e016493fd6fffec",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-10/gcc-10_10.2.1.orig.tar.xz"
+    },
+    {
+      "native_component": "gcc-mingw-w64",
+      "filename": "gcc-mingw-w64_24.2.dsc",
+      "sha256": "c619b73deffac81d2056869fd7b69218c539b1bb4a6568d0a03745250ec86d6d",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64_24.2.dsc"
+    },
+    {
+      "native_component": "gcc-mingw-w64",
+      "filename": "gcc-mingw-w64_24.2.tar.xz",
+      "sha256": "b44f6a0980c5f704d0b00277f8fdb4051ed618b1e02a06cfd88515a360628a01",
+      "url": "https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64_24.2.tar.xz"
+    },
+    {
+      "native_component": "mingw-w64",
+      "filename": "mingw-w64_8.0.0-1.debian.tar.xz",
+      "sha256": "de7721bea066ba632aedaf9a3cac785cfb35581a550913cdd5869ea9770ce514",
+      "url": "https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_8.0.0-1.debian.tar.xz"
+    },
+    {
+      "native_component": "mingw-w64",
+      "filename": "mingw-w64_8.0.0-1.dsc",
+      "sha256": "53fdbf8992860e2bbf05294afb93fa039ab78d777255883c037ad7bc1bd2ec07",
+      "url": "https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_8.0.0-1.dsc"
+    },
+    {
+      "native_component": "mingw-w64",
+      "filename": "mingw-w64_8.0.0.orig.tar.bz2",
+      "sha256": "44c740ea6ab3924bc3aa169bad11ad3c5766c5c8459e3126d44eabb8735a5762",
+      "url": "https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_8.0.0.orig.tar.bz2"
+    },
+    {
+      "native_component": "mingw-w64",
+      "filename": "mingw-w64_8.0.0.orig.tar.bz2.asc",
+      "sha256": "c69b30b8db9873b7199b13f6911c99236d9f0ad0109a595ddc4b3435c33c7ce9",
+      "url": "https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64_8.0.0.orig.tar.bz2.asc"
+    },
+    {
+      "native_component": "vosk-api",
+      "filename": "vosk-api-0.3.45.tar.gz",
+      "sha256": "930fb9cfa6c1b3035d3730feee7d670fb893caa0c71bd2159ee7623102674c26",
+      "url": "https://codeload.github.com/alphacep/vosk-api/tar.gz/refs/tags/v0.3.45"
+    },
+    {
+      "native_component": "vosk-kaldi",
+      "filename": "kaldi-b692077807b4832cb4e1a8dd0889ed5f0a71b5b8.tar.gz",
+      "sha256": "fb18c6bc85d22c181c9f8ac269c520e486eb9b727110555d7611cd93fa46ce65",
+      "url": "https://codeload.github.com/alphacep/kaldi/tar.gz/b692077807b4832cb4e1a8dd0889ed5f0a71b5b8"
+    },
+    {
+      "native_component": "vosk-openfst",
+      "filename": "openfst-7dfd808194105162f20084bb4d8e4ee4b65266d5.tar.gz",
+      "sha256": "a7bac90acb9a12fdfe50c240c9bb730a7bcb5c3b3ac32017c4d27177b059680a",
+      "url": "https://codeload.github.com/alphacep/openfst/tar.gz/7dfd808194105162f20084bb4d8e4ee4b65266d5"
+    },
+    {
+      "native_component": "vosk-openblas",
+      "filename": "OpenBLAS-0.3.20.tar.gz",
+      "sha256": "8495c9affc536253648e942908e88e097f2ec7753ede55aca52e5dead3029e3c",
+      "url": "https://codeload.github.com/OpenMathLib/OpenBLAS/tar.gz/refs/tags/v0.3.20"
+    },
+    {
+      "native_component": "vosk-clapack",
+      "filename": "clapack-67d9d1aa7261a1a8b457af3f38ea974946935b02.tar.gz",
+      "sha256": "6ef5ee34f499f56f0c3a9b698a2ec24e558b2725561fce291e944c44bb0dac15",
+      "url": "https://codeload.github.com/alphacep/clapack/tar.gz/67d9d1aa7261a1a8b457af3f38ea974946935b02"
+    },
+    {
+      "native_component": "ctranslate2-cpu",
+      "filename": "CTranslate2-4.8.1.tar.gz",
+      "sha256": "05c4e8a42c8573d0c79782e8408037c16db143334b6f4ee1cef23aa3b08a4dfa",
+      "url": "https://codeload.github.com/OpenNMT/CTranslate2/tar.gz/refs/tags/v4.8.1"
+    },
+    {
+      "native_component": "ctranslate2-cpu",
+      "filename": "spdlog-76fb40d95455f249bd70824ecfcae7a8f0930fa3.tar.gz",
+      "sha256": "4530d53b86d45228a5b8982a8f4fe7d95d3ba8e1944858d3f663732c7e949cb7",
+      "url": "https://codeload.github.com/gabime/spdlog/tar.gz/76fb40d95455f249bd70824ecfcae7a8f0930fa3"
+    },
+    {
+      "native_component": "ctranslate2-cpu",
+      "filename": "cpu_features-8a494eb1e158ec2050e5f699a504fbc9b896a43b.tar.gz",
+      "sha256": "9b2019dae7608630ab985129a5c3263fc788e4f82e26965a8d8c33b8c035802e",
+      "url": "https://codeload.github.com/google/cpu_features/tar.gz/8a494eb1e158ec2050e5f699a504fbc9b896a43b"
+    },
+    {
+      "native_component": "ctranslate2-cpu",
+      "filename": "oneDNN-3.1.1.tar.gz",
+      "sha256": "d1cd58f57b2308d362a9bc474acbc21524cb879cf5d8779b460c718f0fac82d6",
+      "url": "https://codeload.github.com/uxlfoundation/oneDNN/tar.gz/refs/tags/v3.1.1"
+    },
+    {
+      "native_component": "ctranslate2-cpu",
+      "filename": "pybind11-2.11.1.tar.gz",
+      "sha256": "d475978da0cdc2d43b73f30910786759d593a9d8ee05b1b6846d1eb16c6d2e0c",
+      "url": "https://codeload.github.com/pybind/pybind11/tar.gz/refs/tags/v2.11.1"
+    }
+  ],
+  "ctranslate2_cpu_wheel": {
+    "filename": "ctranslate2-4.8.1-cp312-cp312-win_amd64.whl",
+    "sha256": "5e6fc675fc7ab998c627c0f7afba7b04cdb9b86374a0fc3f2e13da93bddbe6a0",
+    "built_by": "src/voice_muffin/devtools/build_ctranslate2_cpu.py",
+    "toolchain": "Visual Studio 2026 18.10.3, MSVC 14.51.36231, Python 3.12.9, setuptools 83.0.0, wheel 0.47.0",
+    "native_binary_hashes": {
+      "ctranslate2/ctranslate2.dll": "d6c875d03075c46a33bbf5327d6864f1bd87e7a944f8eb2bd4c2f00e39b4868a",
+      "ctranslate2/_ext.cp312-win_amd64.pyd": "3daccc1d713a20ab4e34155a313d177ef7220ffd4738343806b3e59c9db76e55"
+    }
+  },
+  "native_binary_hashes": {
+    "vosk/libgcc_s_seh-1.dll": "201bf8a54ebb490f93ea4beb20740a483bf67036b90b5720f32d0c746a72d1e9",
+    "vosk/libstdc++-6.dll": "a1d96a848a567d7657e152cfe92e2fd62da412968cc11ec8bdb04bf20ebc5747",
+    "vosk/libwinpthread-1.dll": "92caeb8a4ea281c674003462a233f3b445b685b0a6f93eb11254feda2dda9cde",
+    "vosk/libvosk.dll": "9331c2f6a32cf77141af27c9750e79532718f51bbc2e3cea3c60f14ca4251e4e"
+  }
+}

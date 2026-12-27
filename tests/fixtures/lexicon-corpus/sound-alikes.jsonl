@@ -1,0 +1,74 @@
+// M200 sound-alike fixtures for `benchmark_phonetics --chooser`. Hand-written:
+// self-consistency, not field accuracy. Each sentence holds one wrong ordinary
+// word that sounds close to the intended one; the span is that word and
+// `replacement` the intended word. No pair is a homophone-catalog pair.
+// voicing
+{"id": "sa000", "text": "we walked along the peach before dinner", "expected": [{"start": 20, "end": 25, "replacement": "beach"}]}
+{"id": "sa001", "text": "the kids need a path before bed", "expected": [{"start": 16, "end": 20, "replacement": "bath"}]}
+{"id": "sa002", "text": "put on your goat it is freezing outside", "expected": [{"start": 12, "end": 16, "replacement": "coat"}]}
+{"id": "sa003", "text": "turn on the van it is hot in here", "expected": [{"start": 12, "end": 15, "replacement": "fan"}]}
+{"id": "sa004", "text": "I cannot close the sip on this jacket", "expected": [{"start": 19, "end": 22, "replacement": "zip"}]}
+{"id": "sa005", "text": "she gave the dog a bat on the head", "expected": [{"start": 19, "end": 22, "replacement": "pat"}]}
+{"id": "sa006", "text": "the fog was so tense we could not see the road", "expected": [{"start": 15, "end": 20, "replacement": "dense"}]}
+{"id": "sa007", "text": "she wore a cold necklace to the wedding", "expected": [{"start": 11, "end": 15, "replacement": "gold"}]}
+{"id": "sa008", "text": "the security card checked our bags at the door", "expected": [{"start": 13, "end": 17, "replacement": "guard"}]}
+{"id": "sa009", "text": "the bride lifted her fail and smiled", "expected": [{"start": 21, "end": 25, "replacement": "veil"}]}
+{"id": "sa010", "text": "that is a really pig house", "expected": [{"start": 17, "end": 20, "replacement": "big"}]}
+{"id": "sa011", "text": "let us go for a tip in the lake", "expected": [{"start": 16, "end": 19, "replacement": "dip"}]}
+{"id": "sa012", "text": "she cave me a present for my birthday", "expected": [{"start": 4, "end": 8, "replacement": "gave"}]}
+{"id": "sa013", "text": "we drove into down for lunch", "expected": [{"start": 14, "end": 18, "replacement": "town"}]}
+{"id": "sa014", "text": "pour me a class of water please", "expected": [{"start": 10, "end": 15, "replacement": "glass"}]}
+{"id": "sa015", "text": "we hiked up to the rich at sunrise", "expected": [{"start": 19, "end": 23, "replacement": "ridge"}]}
+{"id": "sa016", "text": "the food at that place was ferry good", "expected": [{"start": 27, "end": 32, "replacement": "very"}]}
+{"id": "sa017", "text": "he scored the winning coal in the last minute", "expected": [{"start": 22, "end": 26, "replacement": "goal"}]}
+// vowel
+{"id": "sa018", "text": "I had a really bed day at work", "expected": [{"start": 15, "end": 18, "replacement": "bad"}]}
+{"id": "sa019", "text": "the farmer counted his ship before dark", "expected": [{"start": 23, "end": 27, "replacement": "sheep"}]}
+{"id": "sa020", "text": "do not be such a full about it", "expected": [{"start": 17, "end": 21, "replacement": "fool"}]}
+{"id": "sa021", "text": "can I have a cop of coffee", "expected": [{"start": 13, "end": 16, "replacement": "cup"}]}
+{"id": "sa022", "text": "turn up the hit it is cold in here", "expected": [{"start": 12, "end": 15, "replacement": "heat"}]}
+{"id": "sa023", "text": "please sit the table for dinner", "expected": [{"start": 7, "end": 10, "replacement": "set"}]}
+{"id": "sa024", "text": "do not forget to luck the door", "expected": [{"start": 17, "end": 21, "replacement": "lock"}]}
+{"id": "sa025", "text": "the soup is still very hat", "expected": [{"start": 23, "end": 26, "replacement": "hot"}]}
+{"id": "sa026", "text": "I bag you to think it over", "expected": [{"start": 2, "end": 5, "replacement": "beg"}]}
+{"id": "sa027", "text": "I wrote her a long litter last week", "expected": [{"start": 19, "end": 25, "replacement": "letter"}]}
+{"id": "sa028", "text": "be careful not to sleep on the ice", "expected": [{"start": 18, "end": 23, "replacement": "slip"}]}
+{"id": "sa029", "text": "there is a hall in my sock", "expected": [{"start": 11, "end": 15, "replacement": "hole"}]}
+{"id": "sa030", "text": "the cut chased the mouse across the yard", "expected": [{"start": 4, "end": 7, "replacement": "cat"}]}
+{"id": "sa031", "text": "I am a big fun of your work", "expected": [{"start": 11, "end": 14, "replacement": "fan"}]}
+{"id": "sa032", "text": "the kids played bell in the park", "expected": [{"start": 16, "end": 20, "replacement": "ball"}]}
+{"id": "sa033", "text": "turn lift at the next light", "expected": [{"start": 5, "end": 9, "replacement": "left"}]}
+{"id": "sa034", "text": "I fill much better today", "expected": [{"start": 2, "end": 6, "replacement": "feel"}]}
+{"id": "sa035", "text": "the tin players finished the match", "expected": [{"start": 4, "end": 7, "replacement": "ten"}]}
+// consonant
+{"id": "sa036", "text": "we have free kids and a dog", "expected": [{"start": 8, "end": 12, "replacement": "three"}]}
+{"id": "sa037", "text": "the sing is that nobody asked", "expected": [{"start": 4, "end": 8, "replacement": "thing"}]}
+{"id": "sa038", "text": "have a mice day at the office", "expected": [{"start": 7, "end": 11, "replacement": "nice"}]}
+{"id": "sa039", "text": "you can shoes any color you like", "expected": [{"start": 8, "end": 13, "replacement": "choose"}]}
+{"id": "sa040", "text": "we found a sell on the sand", "expected": [{"start": 11, "end": 15, "replacement": "shell"}]}
+{"id": "sa041", "text": "I want to wash a movie tonight", "expected": [{"start": 10, "end": 14, "replacement": "watch"}]}
+{"id": "sa042", "text": "I hit the mail with a hammer", "expected": [{"start": 10, "end": 14, "replacement": "nail"}]}
+{"id": "sa043", "text": "take the dog to the wet tomorrow", "expected": [{"start": 20, "end": 23, "replacement": "vet"}]}
+{"id": "sa044", "text": "the cheese was very math", "expected": [{"start": 20, "end": 24, "replacement": "mass"}]}
+{"id": "sa045", "text": "she has a lot of fate in him", "expected": [{"start": 17, "end": 21, "replacement": "faith"}]}
+// inflection
+{"id": "sa046", "text": "yesterday we walk to the store", "expected": [{"start": 13, "end": 17, "replacement": "walked"}]}
+{"id": "sa047", "text": "she reads three book a week", "expected": [{"start": 16, "end": 20, "replacement": "books"}]}
+{"id": "sa048", "text": "we have two cat at home", "expected": [{"start": 12, "end": 15, "replacement": "cats"}]}
+{"id": "sa049", "text": "they play tennis last weekend", "expected": [{"start": 5, "end": 9, "replacement": "played"}]}
+{"id": "sa050", "text": "he want to come with us", "expected": [{"start": 3, "end": 7, "replacement": "wants"}]}
+{"id": "sa051", "text": "the meeting start an hour ago", "expected": [{"start": 12, "end": 17, "replacement": "started"}]}
+{"id": "sa052", "text": "all my friend came to the party", "expected": [{"start": 7, "end": 13, "replacement": "friends"}]}
+{"id": "sa053", "text": "she look at me and smiled", "expected": [{"start": 4, "end": 8, "replacement": "looked"}]}
+{"id": "sa054", "text": "the plant need more water", "expected": [{"start": 10, "end": 14, "replacement": "needs"}]}
+{"id": "sa055", "text": "I use to live in Boston", "expected": [{"start": 2, "end": 5, "replacement": "used"}]}
+// two-edit
+{"id": "sa056", "text": "everyone came expect Sam", "expected": [{"start": 14, "end": 20, "replacement": "except"}]}
+{"id": "sa057", "text": "all personal must wear a badge", "expected": [{"start": 4, "end": 12, "replacement": "personnel"}]}
+{"id": "sa058", "text": "please be quite in the library", "expected": [{"start": 10, "end": 15, "replacement": "quiet"}]}
+{"id": "sa059", "text": "these pants are too lose on me", "expected": [{"start": 20, "end": 24, "replacement": "loose"}]}
+{"id": "sa060", "text": "we want to adapt a puppy", "expected": [{"start": 11, "end": 16, "replacement": "adopt"}]}
+{"id": "sa061", "text": "the later option is better for us", "expected": [{"start": 4, "end": 9, "replacement": "latter"}]}
+{"id": "sa062", "text": "take a deep breathe and relax", "expected": [{"start": 12, "end": 19, "replacement": "breath"}]}
+{"id": "sa063", "text": "he rode a costume made bike", "expected": [{"start": 10, "end": 17, "replacement": "custom"}]}
+{"id": "sa064", "text": "the medal box was rusty", "expected": [{"start": 4, "end": 9, "replacement": "metal"}]}

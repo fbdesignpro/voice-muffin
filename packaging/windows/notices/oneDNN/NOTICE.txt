@@ -1,0 +1,12 @@
+oneDNN 3.1.1 (Apache License 2.0, see LICENSE), statically linked into
+CTranslate2's ctranslate2.dll. oneDNN 3.1.1 has no NOTICE file of its own.
+Source: https://github.com/uxlfoundation/oneDNN/tree/v3.1.1
+(sources/third-party/oneDNN-3.1.1.tar.gz)
+
+Build options: ONEDNN_LIBRARY_TYPE=STATIC, ONEDNN_CPU_RUNTIME=OMP (Microsoft
+Visual C++ OpenMP), ONEDNN_ENABLE_WORKLOAD=INFERENCE,
+ONEDNN_ENABLE_PRIMITIVE=CONVOLUTION;REORDER, ONEDNN_BUILD_GRAPH=OFF.
+
+oneDNN contains third-party programs, including Xbyak, the Intel ITT API and
+Boost headers. Their licenses are reproduced in THIRD-PARTY-PROGRAMS;
+ittnotify-LICENSE.BSD is the ITT API license file from src/common/ittnotify.

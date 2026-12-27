@@ -1,0 +1,35 @@
+schema_version: 1
+locale: en-US
+category: { id: sentence, label: Sentence punctuation }
+spoken_punctuation:
+  comma:
+    # spoken: ["comark", "come mark", "come on", "come on mark", "come arc",]
+    spoken: [ "comma", "coma", "como", "come up", "camo", "come on", "karma", "c'mon", "come or", "comer", "come all", "come our", "come out", "come off", "Kama"]
+    output: ","
+    join_left: join
+    join_right: policy
+  period:
+    spoken: ["period"]
+    output: "."
+    join_left: join
+    join_right: policy
+  question_mark:
+    spoken: ["question mark"]
+    output: "?"
+    join_left: join
+    join_right: policy
+  exclamation_mark:
+    spoken: ["exclamation mark", "ex tag", "x tag", "hex tag", "next tag"]
+    output: "!"
+    join_left: join
+    join_right: policy
+  colon:
+    spoken: ["colon", "colin"]
+    output: ":"
+    join_left: join
+    join_right: policy
+  semicolon:
+    spoken: ["semicolon", "semi", "semite"]
+    output: ";"
+    join_left: join
+    join_right: policy

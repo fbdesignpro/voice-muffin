@@ -1,0 +1,37 @@
+include .vsconfig
+include LICENSE
+include BUILDING.md RELEASING.md start-gui.bat
+include docs/phonetic-selection.md
+include requirements-docs.txt zensical.toml
+include manual/*.md manual/assets/muffin.png manual/assets/manual.css manual/assets/topics.svg
+include manual/assets/voice-examples.svg
+include manual/reference-sheet.html manual/assets/reference-sheet.png output/pdf/Voice-Muffin-Reference-Sheet.pdf
+include config/default.toml
+include config/show-badge.png
+recursive-include fonts *.ttf *.txt
+recursive-include config/applications *.yaml
+recursive-include config/commands *.yaml
+recursive-include config/directives *.yaml
+recursive-include config/insertion *.yaml
+recursive-include config/recognition *.yaml
+recursive-include config/transcription *.yaml
+recursive-include config/transcription *.txt
+include src/voice_muffin/py.typed
+include src/voice_muffin/platform/windows/_hooks_native.c
+include src/voice_muffin/platform/windows/_hooks_native.pyi
+include src/voice_muffin/platform/windows/_hooks_callbacks.c
+include src/voice_muffin/platform/windows/_hooks_callbacks.h
+
+include build-release.bat build-release.ps1
+include tools/setup_signing.py docs/windows-signing.md
+recursive-include packaging/windows *
+global-exclude *.pyc *.pyo *.whl model.bin
+global-exclude signing.toml artifact-signing.json disclosure.toml
+prune private_tools
+prune private
+prune tests/private
+prune .signing
+prune tools/testing
+prune config/commands/optional
+exclude config/commands/port_manifest.yaml
+exclude src/voice_muffin/devtools/audit_port.py

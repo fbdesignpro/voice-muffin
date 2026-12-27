@@ -1,0 +1,10 @@
+{
+  "source": "endpoint",
+  "app": "devenv",
+  "document_language": "python",
+  "selection": "collapsed",
+  "before": "left",
+  "after": "right",
+  "before_edge": "contiguous",
+  "after_edge": "contiguous"
+}

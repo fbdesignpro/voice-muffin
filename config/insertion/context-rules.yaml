@@ -1,0 +1,12 @@
+schema_version: 1
+default: smart
+# Rules come first. Typing for a whole program (Visual Studio and Windows
+# Terminal type exactly) is an application entry's setting instead; see
+# config/applications/applications.yaml and the Applications window. VS Code
+# uses the smart default; an application entry for it can make it exact.
+rules:
+  - id: markdown-in-code-editor
+    when:
+      app: code
+      document_language: markdown
+    use: smart

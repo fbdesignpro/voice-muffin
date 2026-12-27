@@ -1,0 +1,1 @@
+faster-whisper 1.2.1 vad.py incorporates code adapted from Silero VAD. Upstream MIT license: https://github.com/snakers4/silero-vad/blob/v6.0/LICENSE. Voice Muffin uses its own endpointing and excludes the optional Silero ONNX model and ONNX Runtime from the Windows payload.

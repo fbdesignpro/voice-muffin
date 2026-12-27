@@ -1,0 +1,14 @@
+{
+  "source": "endpoint",
+  "app": "Code.exe",
+  "document_language": "python",
+  "document_uri_present": true,
+  "focus_role": "edit",
+  "focus_editable": true,
+  "focus_password": false,
+  "selection": "collapsed",
+  "surrounding_available": true,
+  "syntax_language": "python",
+  "locale": "en-US",
+  "profile_id": "default"
+}

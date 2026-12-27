@@ -1,0 +1,8 @@
+Kaldi as built into Vosk 0.3.45's libvosk.dll (Apache License 2.0, see LICENSE.txt).
+Source: https://github.com/alphacep/kaldi/tree/b692077807b4832cb4e1a8dd0889ed5f0a71b5b8
+(branch vosk-android, 2022-11-14; sources/third-party/kaldi-b692077807b4832cb4e1a8dd0889ed5f0a71b5b8.tar.gz)
+libvosk.dll embeds the Kaldi version string 5.5.1084-b6920. Kaldi's get_version.sh
+writes <.version>.<commits since .version changed>-<abbreviated commit>, and
+b692077 is 1084 commits after the .version change; no "~N" suffix means the build
+had no uncommitted changes. LICENSE.txt is COPYING from that commit.
+Build recipe: https://github.com/alphacep/vosk-api/blob/v0.3.45/travis/Dockerfile.win

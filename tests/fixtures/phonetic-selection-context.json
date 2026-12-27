@@ -1,0 +1,20 @@
+{
+  "app": "notepad",
+  "windows": {
+    "active_window": {"backend": "fixture", "opaque_id": "editor"},
+    "windows": [{"ref": {"backend": "fixture", "opaque_id": "editor"},
+                 "title": "Editor", "app_name": "notepad", "is_active": true}]
+  },
+  "capabilities": {
+    "can_select_text_range": true,
+    "can_move_caret_to_text": true
+  },
+  "focus": {"is_editable": true, "is_password": false},
+  "selection": {"text": "", "is_collapsed": true},
+  "surrounding_text": {"before": "Please write", "selected": "", "after": " here."},
+  "document": {
+    "full_text": "Please write here.",
+    "full_text_available": true,
+    "full_text_truncated": false
+  }
+}

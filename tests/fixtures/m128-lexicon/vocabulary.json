@@ -1,0 +1,30 @@
+{
+  "categories": {},
+  "entries": {
+    "v_kubernetes": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "literal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "",
+          "phones": [],
+          "source": "auto",
+          "spelling": "Kubernetes"
+        },
+        {
+          "identity": "",
+          "phones": [],
+          "source": "sounds_like",
+          "spelling": "cooper netties"
+        }
+      ],
+      "written": "Kubernetes"
+    }
+  },
+  "locale": "en-US",
+  "schema_version": 1
+}

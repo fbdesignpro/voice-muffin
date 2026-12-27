@@ -1,0 +1,61 @@
+schema_version: 1
+category: { id: controls, label: Controls and keys }
+commands:
+  meta.sleep:
+    spoken: ["go to sleep", "stop listening", "microphone off"]
+    do: [ { set_mic_state: asleep } ]
+  meta.wake:
+    spoken: ["wake up", "listen to me"]
+    listens_when: asleep
+    do: [ { set_mic_state: awake } ]
+  key.press:
+    spoken: ["press <keys>"]
+    slots: { keys: { type: key_chord } }
+    risk: medium
+    auto_release: false
+    do: [ { key: { chord: "{keys}" } } ]
+  # Use the same chord parser as "press" instead of separate F-key exceptions.
+  # An explicit repeat marker distinguishes F23 from F20 pressed three times.
+  key.function:
+    spoken: ["<function_key> [repeat <n>]"]
+    slots:
+      function_key:
+        type: key_chord
+        allowed_keys: [f1, f2, f3, f4, f5, f6, f7, f8, f9, f10, f11, f12,
+                       f13, f14, f15, f16, f17, f18, f19, f20, f21, f22, f23, f24]
+      n: { type: integer, min: 1, max: 99, default: 1 }
+    risk: medium
+    auto_release: false
+    do: [ { key: { chord: "{function_key}", repeat: "{n}", interval_ms: 100 } } ]
+  # Literal symbols avoid layout-dependent chords; key.press keeps held modifiers.
+  key.press_symbol:
+    spoken: ["press <symbol>"]
+    slots:
+      symbol:
+        type: choice
+        choices:
+          "at": "@"
+          "at sign": "@"
+          "hash": "#"
+          "pound": "#"
+          "hash sign": "#"
+          "pound sign": "#"
+          "number sign": "#"
+          "underscore": "_"
+          "dash": "-"
+          "hyphen": "-"
+          "dot": "."
+          "period": "."
+          "slash": "/"
+          "backslash": "\\"
+          "back slash": "\\"
+          "plus": "+"
+          "star": "*"
+          "asterisk": "*"
+          "colon": ":"
+          "semicolon": ";"
+          "equals": "="
+    risk: medium
+    auto_release: true
+    sequence_policy: single_only
+    do: [ { text: "{symbol}" } ]

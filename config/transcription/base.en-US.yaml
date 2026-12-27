@@ -1,0 +1,63 @@
+schema_version: 2
+locale: en-US
+fallback_locale: en-US
+baseline:
+  id: en-us-baseline
+  capitalization:
+    sentence_initial_caps: true
+    after_terminal_punctuation: true
+  spacing:
+    smart_word_boundary: " "
+  numbers:
+    automatic: true
+    cardinal:
+      style: mixed
+      mixed_minimum: 10
+      maximum_scale: million
+    decimal:
+      style: digits
+      separator: "."
+      maximum_fraction_digits: 12
+    grouping:
+      enabled: true
+      separator: ","
+      sizes: [3]
+      minimum_integer_digits: 4
+    year:
+      style: digits
+      minimum: 1900
+      maximum: 2100
+      grouping: false
+  punctuation:
+    spoken_punctuation_enabled: true
+user_defaults:
+  id: user-defaults
+  values:
+    numbers:
+      cardinal:
+        style: mixed
+profiles:
+  - profile_id: default
+    id: profile-default
+    values:
+      punctuation:
+        spoken_punctuation_enabled: true
+context_overlays:
+  endpoint:
+    - id: endpoint-code
+      when:
+        app: code
+      values:
+        spacing:
+          smart_word_boundary: " "
+        numbers:
+          grouping:
+            enabled: false
+  execution_observation:
+    - id: observed-markdown
+      when:
+        app: code
+        document_language: markdown
+      values:
+        capitalization:
+          sentence_initial_caps: true

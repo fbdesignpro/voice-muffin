@@ -1,0 +1,20 @@
+{
+  "source": "endpoint",
+  "app": "notepad",
+  "document_language": null,
+  "focus_role": "edit",
+  "focus_editable": true,
+  "focus_password": false,
+  "selection": "collapsed",
+  "surrounding_available": false,
+  "unavailable_fields": [
+    "windows.active_app",
+    "document.language",
+    "document.uri_present",
+    "surrounding_text.content",
+    "surrounding_text.left_edge",
+    "surrounding_text.right_edge"
+  ],
+  "locale": "en-US",
+  "profile_id": "default"
+}

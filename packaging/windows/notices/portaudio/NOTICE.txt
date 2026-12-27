@@ -1,0 +1,3 @@
+PortAudio V19.7.0-devel (revision unknown), non-ASIO DLL from sounddevice 0.5.5 Windows wheel.
+License reference: https://github.com/PortAudio/portaudio/blob/v19.7.0/LICENSE.txt
+The exact DLL hash is in the payload inventory; upstream source revision requires verification.

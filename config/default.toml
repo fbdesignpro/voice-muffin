@@ -1,0 +1,497 @@
+[phonetics]
+# Similar-sounding nearby text is considered only after exact lookup fails.
+enabled = true
+language = "en-us"
+minimum_similarity = 0.80
+proximity_band = 0.05
+max_tokens = 16
+cache_size = 8192
+# Override with 2 or 4 to benchmark larger uncached batches on this machine.
+jobs = 1
+# Empty paths use bundled/staged eSpeak, then system discovery.
+library_path = ""
+data_path = ""
+
+[audio]
+# Capture sample rate in Hz. The bundled Vosk models expect 16 kHz audio.
+sample_rate = 16000
+# Number of interleaved input channels; 1 means mono.
+channels = 1
+# Bytes per sample per channel; 2 means signed 16-bit samples.
+sample_width_bytes = 2
+# Name of the raw PCM encoding. Keep this consistent with sample_width_bytes.
+sample_format = "pcm_s16le"
+# Duration of each audio callback/chunk in milliseconds.
+block_ms = 20
+# Maximum captured chunks waiting for processing (500 x 20 ms = 10 seconds).
+queue_max_chunks = 500
+
+[endpointing]
+# WebRTC VAD sensitivity: 0 is least aggressive, 3 rejects the most non-speech.
+vad_aggressiveness = 3
+# Audio retained before detected speech, so initial phonemes are not clipped.
+pre_roll_ms = 400
+# Speech required before an utterance is accepted instead of treated as noise.
+min_speech_ms = 160
+# Experimental long-pause value retained for quick manual comparison; inactive.
+#end_silence_ms = 5000
+# Silence after speech that closes the current utterance.
+end_silence_ms = 300
+# Experimental short-utterance value retained for quick manual comparison; inactive.
+#max_utterance_ms = 2000
+# Hard maximum utterance duration; reaching it forces an endpoint.
+max_utterance_ms = 30000
+
+[debug]
+# Root directory for generated recordings/logs; relative paths use the launch CWD.
+base_dir = "debug_runs"
+# Stream-WAV output preference recorded in debug manifests. The record_stream tool
+# refuses to persist audio unless this request and the audio grant are both true.
+save_stream_wav = false
+# Save one WAV file per detected utterance.
+save_utterance_wavs = false
+# Save per-utterance GUI events and endpointing events from recording and replay.
+save_event_log = false
+# Show transcript-equivalent text in documented local diagnostic/devtool sinks.
+# Ordinary runtime/state surfaces stay redacted. Password classification is
+# observe-only and does not change this grant. Set false for privacy-sensitive
+# local sessions.
+allow_sensitive_transcript_text = true
+# Independent explicit grant required by either WAV-saving request above.
+allow_sensitive_audio_persistence = false
+
+[explanation]
+# Number of recent utterance explanations retained for this process.
+retention_count = 50
+# Maximum projected entries retained for one utterance.
+entry_cap = 256
+# Runtime events waiting for the isolated explanation worker. Overflow drops
+# the newest explanation event and never blocks speech processing.
+pending_event_queue_bound = 1024
+
+[models]
+# The quality model is one of: "vosk-big", "whisper-base", or "whisper-small".
+# The GUI's MODEL panel can move Whisper Base to the GPU and then to Whisper
+# Small; it does so only while these defaults stand, without personal overrides.
+quality_model = "whisper-base"
+# A relative model folder is looked up in the personal data folder first
+# (%LOCALAPPDATA%\Voice Muffin), then in the application folder (this checkout
+# or the installation); the first complete tree wins. The working directory is
+# not consulted. An absolute path is used alone. Change these, or the quality
+# model, in your personal settings.toml rather than here.
+vosk_small_path = "models/vosk/vosk-model-small-en-us-0.15"
+vosk_big_path = "models/vosk/vosk-model-en-us-0.22"
+whisper_base_path = "models/whisper/base.en"
+whisper_small_path = "models/whisper/small.en"
+
+[whisper]
+# "cpu" is the tuned, packaged path; the GUI reaches the GPU through its MODEL
+# panel (Enable enhanced recognition). "cuda" forces an NVIDIA GPU: the GUI then
+# requires enabling acceleration for the model, while the command-line runtime
+# loads it in-process with the optional CUDA runtime wheels; see
+# docs/whisper-gpu-cuda-setup.md.
+# Reviewed faster-whisper/CTranslate2 compute mode. CPU: "int8", "int8_float32",
+# or "float32". CUDA additionally accepts "float16" and "int8_float16".
+device = "cpu"
+compute_type = "int8"
+# Quality decode threads; 0 lets the library choose its default.
+cpu_threads_quality = 0
+# Search width used by quality transcription.
+beam_size = 5
+# Empty uses Voice Muffin's shipped punctuation-free style exemplar.
+quality_initial_prompt = ""
+
+[commands]
+# Folder containing Voice Muffin command-pack files; relative to the launch CWD.
+# The optional/ subfolder holds development-only personal and programming packs.
+packs_dir = "config/commands"
+# Modifiers automatically released after a command plan to avoid stuck keys.
+# Accepted names: "shift", "ctrl", "alt", and "win".
+auto_release_modifiers = ["shift", "ctrl"]
+# Allow navigation, copy, and paste during sticky Grid On and Show On.
+overlay_navigation_enabled = true
+# Folder of commands.json, the user's own commands and changes to built-ins
+# (written by the Commands window). Empty selects the per-user folder.
+data_dir = ""
+
+[hotkeys]
+# Global mic toggle. Use ctrl/alt/shift/win plus one letter, digit, or f1-f24.
+# Set this to an empty string to disable registration.
+mic_toggle = "ctrl+alt+m"
+
+[overlay_font]
+# Each key is a minimum Windows display-scale percentage; the greatest matching
+# threshold wins. Both overlays filter fractional sizes and keep whole scales crisp.
+grid_scale_multipliers = { 100 = 1, 150 = 1.5, 175 = 2, 250 = 3, 350 = 4, 450 = 5 }
+show_scale_multipliers = { 100 = 1, 150 = 1.5, 175 = 2, 250 = 3, 350 = 4, 450 = 5 }
+
+[show]
+# Enable the Show commands and numbered-target lifecycle.
+enabled = true
+# Maximum numbered targets retained from one capture (reviewed maximum: 999).
+# Labels skip every number containing 0; 999 targets use labels through 1329.
+max_targets = 999
+# Total time allowed to enumerate one bounded target snapshot.
+capture_timeout_ms = 5000
+# Maximum foreground-only discovery head start before background windows begin.
+background_discovery_grace_ms = 1000
+# Timeout for one whole-tree UIA request per window; the capture deadline still
+# bounds every request.
+bulk_fetch_timeout_ms = 3000
+# Minimum target width and height in physical pixels.
+min_target_px = 6
+# Verify each candidate's owning window and UIA identity during capture.
+# Selection always clicks the retained point without later target revalidation.
+verify_targets = false
+# Settle delay before sticky mode captures replacement targets after a click.
+sticky_refresh_delay_ms = 250
+# Proggy Tiny's 100%-scale pixel height, matching [grid].font_size_px.
+# The multiplier comes from [overlay_font].show_scale_multipliers.
+font_size_px = 16
+# Translucent PNG drawn behind each number. Its embedded DPI sets its display
+# size (96 if absent). Center the label area in the middle half of the width.
+# The center column repeats to fit longer labels without stretching the pointer.
+badge_background_path = "config/show-badge.png"
+# default preserves the PNG. Other choices are black, white_outline and dark_purple.
+label_style = "default"
+# Point in the PNG aligned with the target click point, as [x, y].
+badge_hotspot = [0, 0]
+# Center distances in physical pixels; a later badge is hidden only when it is
+# closer than both thresholds. Independent axes avoid DPI-sized vertical culling.
+badge_overlap_threshold_x_px = 21
+badge_overlap_threshold_y_px = 15
+
+[grid]
+# default uses the label colors below. Same choices as [show], selected independently.
+label_style = "default"
+# Square cell side in 96-DPI logical pixels. Enlarged if labels would not fit
+# or the selected monitor would require more than 4,912 available addresses.
+enabled = true
+cell_size_dip = 26
+# Proggy Tiny's native 12-point Windows size (16 px at 96 DPI).
+# The multiplier comes from [overlay_font].grid_scale_multipliers.
+font_size_px = 16
+# Label text and backing colors as 0xRRGGBB. Backing alpha runs from
+# 0 (transparent) to 255 (opaque); text remains opaque.
+label_text_color = 0xFFFFFF
+label_background_color = 0xB00000
+label_background_alpha = 255
+
+[directives]
+# One data-only authority for directive spoken forms and typed effects.
+catalog_path = "config/directives/en-US.yaml"
+# The selected locale must match the catalog's declared locale.
+locale = "en-US"
+
+[insertion]
+# Ordered data-only smart/exact rules. The resolver contains no application list.
+context_rules_path = "config/insertion/context-rules.yaml"
+# Attempt insertion when UI Automation cannot prove editability. Many editors
+# (VS Code without accessibility support, for one) expose no value pattern, so
+# failing closed there would refuse all dictation. This reviewed generic fallback
+# still never permits a known noneditable target. Password classification is
+# observe-only. Set false to fail closed on unknown editability instead.
+allow_unknown_editability = true
+# When UI Automation cannot read text beside the caret, type the first
+# dictation exactly and use uninterrupted successful dictation as inferred
+# left context for later smart insertions.
+dictation_context_fallback = true
+
+[transcription]
+# Locale baseline plus bounded user/profile/context guideline overlays.
+guidelines_path = "config/transcription/base.en-US.yaml"
+# One complete hard-replacement catalog, one YAML file per category. A custom
+# directory replaces the shipped one rather than merging with it; an empty
+# directory disables shipped substitutions.
+replacements_dir = "config/transcription/replacements"
+# The base spoken-punctuation catalog, likewise one YAML file per category.
+punctuation_dir = "config/transcription/punctuation"
+# Empty selects the per-user folder; the document is punctuation.json in it.
+punctuation_user_dir = ""
+# Pure compiler/renderer character ceiling. This is not a live typing limit.
+max_render_chars = 16384
+
+[context]
+# Master switch for foreground-window, selection, and surrounding-text capture.
+enabled = true
+# Start context capture speculatively at speech start instead of waiting for routing.
+speculative = true
+# Total time allowed for one context snapshot before it is abandoned.
+# was 400, seeing if this helps
+capture_timeout_ms = 1200
+# Maximum simultaneous context workers, including calls that timed out but remain live.
+# Speculative capture requires at least 2.
+max_capture_threads = 4
+# Maximum age of a prefetched snapshot when it is attached to an utterance.
+max_prefetch_age_ms = 1500
+# Require execution to target the same foreground window captured with the command.
+attach_window_precondition = true
+# Maximum selected-text characters stored in a context snapshot.
+selection_max_chars = 4096
+# Maximum characters captured before the caret/selection.
+surrounding_before_chars = 2000
+# Maximum characters captured after the caret/selection.
+surrounding_after_chars = 2000
+# Maximum full-document characters captured when a command needs document text.
+full_document_max_chars = 200000
+# Maximum characters retained from a focused control's value for diagnostics/context.
+value_preview_max_chars = 256
+# Per-call budget for Windows UI Automation provider calls.
+# Must not exceed capture_timeout_ms or actions.semantic_timeout_ms.
+uia_call_timeout_ms = 250
+# One-shot in-capture reacquisition yield (ms) after a caret/boundary mismatch.
+# Keep 0 (immediate) until caret_retry measurements show immediate
+# reacquisition failing to repair; retry_yield_ms + uia_call_timeout_ms must
+# not exceed capture_timeout_ms.
+retry_yield_ms = 150
+# Number of completed action outcomes retained as short-term runtime context; 0 disables.
+recent_actions_history = 10
+
+[context_status]
+# Classify context after every capture and publish it to the GUI and logs.
+# Advisory only: it never changes capture, command matching, or insertion.
+enabled = true
+# Mark the last status stale when sampling is off and it is older than this.
+stale_after_s = 30
+# Refresh the status between utterances after activity settles and on a
+# heartbeat. A window change shows "not sampled yet" at once.
+sampling = true
+# Activity poll cadence for the sampler thread (no mouse-movement tracking).
+poll_interval_ms = 250
+# Quiet time after a click, key, or window switch before a sample is taken.
+settle_ms = 500
+# Sample at least this often while nothing else refreshes the status.
+heartbeat_s = 15
+# Sampler capture deadline. Keep it at least uia_call_timeout_ms above the
+# time a text capture needs, or samples come back without the text group.
+capture_timeout_ms = 1200
+# A window whose sample exceeds this (or times out) is sampled without text
+# until the foreground leaves it or backoff_reset_s elapses.
+slow_window_ms = 600
+backoff_reset_s = 120
+
+[actions]
+# Overall deadline for resolving and executing one semantic text action.
+semantic_timeout_ms = 3000
+# Time allowed to activate/restore a target window and confirm it became foreground.
+activation_confirm_ms = 800
+# Cancellable settle time between successful closed-command program steps.
+program_step_delay_ms = 50
+# Raw characters retained on each side of a target match for validation.
+target_context_chars = 32
+# Semantic text selection policy: "best_available", "uia_only", or "keyboard_only".
+semantic_text_strategy = "best_available"
+# Maximum Left/Right caret-movement taps in one semantic keyboard recipe.
+semantic_keyboard_max_steps = 512
+# One absolute deadline for a generic text effect; it is not restarted per chunk.
+text_effect_timeout_ms = 3000
+# Lower live/simulated generic-text bound, measured after rendering in UTF-16 units.
+max_live_text_utf16_units = 2048
+# Maximum UTF-16 units submitted between cancellation/deadline checkpoints.
+text_cancel_chunk_utf16_units = 64
+# Cancellable pause between wheel notches; each notch is sent as its own input event.
+wheel_notch_interval_ms = 10
+
+[recognition]
+# Maximum wait for an immediate streaming recognizer to finish after speech ends.
+stream_finalize_timeout_ms = 500
+# Immediate command-lane vocabulary: "off", "command", or "command_plus_context".
+# The last mode adds current window/application words to command-pack vocabulary.
+bias_vocabulary = "command_plus_context"
+# Startup wait for the first dynamic window-word catalog; recognition continues on timeout.
+catalog_bootstrap_timeout_ms = 100
+# Maximum dynamic context words added to the command-biased recognizer vocabulary.
+bias_context_max_dynamic_words = 512
+# Safety cap on commands chained within one spoken command program (maximum 8).
+program_max_steps = 8
+# Search-work cap for alternative ways to split speech into chained commands (maximum 64).
+program_max_segmentations = 64
+
+[recognition.casing]
+# Restore word-intrinsic capitalization ("i" -> "I") for recognizers that emit
+# caseless text. Vosk/Kaldi lexicons are lowercase-only, so this repair is what
+# makes the pronoun "I" and mapped proper nouns come out cased. Providers that
+# declare emits_cased_text are never recased, whatever this setting says.
+enabled = true
+# Locale-scoped casefolded-token -> display-form lexicon; extend it with your own
+# proper nouns. Entries may only change case, never the word.
+lexicon_path = "config/recognition/casing.en-US.yaml"
+
+
+[recognition.quality]
+# Enable the separate, higher-quality recognition lane. General recognition remains fallback.
+enabled = true
+
+# Start local quality decoding eagerly from speech start, before routing knows it is needed.
+eager_local = true
+# Equivalent eager-start permission for a future remote provider.
+eager_remote = false
+# Explicit consent required before any future remote provider may receive microphone audio.
+# This setting has no effect on the local Vosk or Whisper providers.
+remote_audio_consent = false
+# Prefix-free inter-word audio retained before the first declared payload word.
+# This may shrink to the available gap and cannot exceed 150 ms.
+payload_lead_in_ms = 80
+# Maximum canonical-audio chunk size used while replaying Qpayload on its worker.
+payload_replay_chunk_ms = 100
+# Maximum audio frames queued for the quality worker (64 x audio.block_ms = 1.28 seconds).
+# Overflow rejects/discards quality work without blocking the immediate command lane.
+frame_queue_capacity = 64
+# Handling for results that miss the deadline. M13D3 supports only "discard".
+late_result_policy = "discard"
+
+[applications]
+# Built-in application entries (Google Docs, Google Sheets, ...): how each is
+# recognized, what it changes, and its note.
+catalog_dir = "config/applications"
+# Empty selects the per-user folder; see voice_muffin.core.user_data. It holds
+# application-settings.json and switch-names.json.
+data_dir = ""
+
+[lexicon]
+# Phonetic custom vocabulary and learned corrections during dictation.
+enabled = true
+# Empty selects the per-user folder; see voice_muffin.core.user_data.
+data_dir = ""
+# Skip the phonetic pass rather than delay dictation past this budget.
+proposal_deadline_ms = 50
+# A proposal still running after this long marks the worker stalled.
+proposal_stall_ms = 2000
+# "correct that" waits this long for pronunciations of the target text; past
+# it the chooser still opens with the sources that need no phones.
+correction_prepare_deadline_ms = 250
+# false = offer-only: matches are retained for "correct that" but never
+# applied during dictation.
+auto_replace = true
+# Longest heard span considered, in lexical tokens.
+max_span_tokens = 6
+
+[lexicon.scoring]
+# Authored weights; every value is a preference tuned against the benchmark
+# corpus, not a system constant.
+minimum_similarity = 0.80
+apply_threshold = 0.85
+offer_threshold = 0.35
+similarity_weight = 4.0
+common_word_penalty = 3.0
+# A word is common, and charged the penalty above, when the locale's
+# word-frequencies list counts it at least this often. Lower protects more
+# ordinary words from sound-alike vocabulary; higher lets more matches apply.
+common_word_min_count = 1273
+# How strongly "correct that" ranks a homophone or spelling variant by how
+# common it is next to the word it would replace: the score moves by this times
+# ln(count(target) / count(heard)), from the same word-frequencies list. 0
+# scores every catalog pair alike.
+catalog_frequency_weight = 0.25
+min_fuzzy_phones = 4
+context_clip = 3.0
+context_smoothing = 0.5
+context_min_support = 2
+context_weight_near = 1.0
+context_weight_sentence = 0.5
+context_weight_far = 0.25
+near_window_tokens = 3
+far_window_tokens = 40
+# Each context bucket counts at most this many supporting and this many opposing
+# words, strongest first, so one document's many shared words add up to one
+# signal rather than many.
+context_top_words = 3
+# The k in prior = ln((selected + k) / (rejected + k)); larger means more
+# choices are needed before history moves a score.
+prior_smoothing = 1.0
+
+[lexicon.learning]
+enabled = true
+# Learn from the words surrounding each correction.
+context_words = true
+# Append each correction offer to corrections-debug.jsonl (diagnostics only).
+debug_log = true
+# A learned correction is never auto-applied before this many selections.
+auto_apply_min_selected = 2
+# A learned homophone also needs one counted context word seen in at least this
+# many selections before it may apply automatically ("right" beside "note").
+homophone_min_context_events = 3
+max_entries = 8192
+max_context_words_per_bucket = 64
+
+[lexicon.chooser]
+# Alternatives `correct that` lists in all. In the column view each carries
+# one Grid letter or digit (C F H J K L T U X Y, then 1 2 3 4 5 7 9), so at
+# most 17 are allowed while column_view is true. The numbered list skips
+# numbers containing a zero (spoken "oh"), so its rows past the ninth are
+# labelled from 11.
+max_choices = 15
+timeout_s = 20
+# Seconds the one-line "No correction alternatives found" notice stays near
+# the caret when "correct that" finds nothing to offer; clicking it dismisses
+# it early. 0 disables it.
+no_candidates_notice_s = 1.5
+# Lowest score a vocabulary or learned match needs to be listed. Lower than
+# [lexicon.scoring] offer_threshold, which dictation keeps for what it retains,
+# because one wrong phone in a word under nine phones scores below it. The
+# lower of the two applies.
+min_match_score = 0.05
+# Lowest score a catalog homophone or spelling variant needs to be listed. It
+# drops alternatives far rarer than the word they would replace ("yew" for
+# "you"); 0 lists every reviewed pair.
+min_catalog_score = 0.05
+# List the shipped homophone catalog's pairs (to/two/too, write/right) after
+# your vocabulary and learned rows; false sorts every row by score alone.
+catalog_last = true
+# Show the whole text once with labelled alternatives stacked above each
+# contested word: say the labels and "done" ("C F done"), or click them and
+# Done, and every pick is applied as one edit. false shows the numbered list,
+# one row per alternative, applied with "choose" and its number.
+column_view = true
+# Alternatives stacked above one contested word in the column view.
+column_max_choices = 3
+# Correction chooser font height and scaling: bundled Noto Sans for
+# badges, sentences, and tags alike; independent of Show and Grid.
+font_size_px = 14
+font_scale_multipliers = { 100 = 1, 150 = 1.5, 200 = 2, 250 = 2.5, 300 = 3, 400 = 4 }
+
+[lexicon.sound_alikes]
+# Offer ordinary words and custom vocabulary that sound close to a word in the
+# text ("peach" for "beach", "GitHub" for "get hub"). Offered only: a chosen
+# one is learned like a homophone and needs context before it applies on its
+# own. false removes both sources. The shipped words come from
+# config/transcription/sound-alikes.en-US.txt, generated by
+# python -m voice_muffin.devtools.prepare_sound_alikes.
+enabled = true
+# A target of at most this many words is narrow, and gets a deep column.
+narrow_max_words = 2
+# Alternatives stacked above one word of a narrow target.
+narrow_column_max_choices = 8
+# Wider targets: shipped sound-alikes listed in all, the best by score wherever
+# they fall, and the score each needs. 0 rows lists none; select one or two
+# words to see the full list.
+wide_max_rows = 6
+wide_min_score = 0.50
+# Lowest score a shipped sound-alike needs to be listed at all.
+min_score = 0.05
+# How strongly sound closeness, and how much more common the alternative is
+# than the word heard, move a shipped sound-alike's score.
+weight = 3.0
+frequency_weight = 0.25
+# How strongly learned context moves a shipped sound-alike's score, next to 1.0
+# for a homophone: a reduced learning rate, since an unchosen row still teaches.
+context_weight = 0.5
+# How close a custom vocabulary word must sound to be listed, from 0 to 1.
+vocabulary_min_similarity = 0.80
+
+[lexicon.gate]
+# Limits for the M127 quality gate, the measurement that decides whether the
+# phonetic matcher is accurate enough to rewrite dictation without asking. Read
+# only by `devtools.benchmark_phonetics --gate`; nothing at runtime consults
+# them, so they stay out of configuration_generation.
+# Share of sentences that must come out unchanged and did not.
+max_false_change_rate = 0.005
+# Of the replacements the matcher applied, the share that were correct.
+min_precision = 0.95
+# Of the replacements it should have made, the share it found. A floor, so the
+# gate cannot be passed by never replacing anything.
+min_recall = 0.50
+# A corpus smaller than this cannot support the limits above, and the gate
+# reports it as unusable rather than passing on too little evidence.
+min_unchanged_sentences = 40
+min_mixed_sentences = 20

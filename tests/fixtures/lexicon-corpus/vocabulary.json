@@ -1,0 +1,3867 @@
+{
+  "categories": {},
+  "entries": {
+    "v_airflow": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛɹ",
+            "f",
+            "l",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Airflow"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛɹ",
+            "f",
+            "l",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "air flow"
+        }
+      ],
+      "written": "Airflow"
+    },
+    "v_akamai": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "k",
+            "ɐ",
+            "m",
+            "aɪ"
+          ],
+          "source": "auto",
+          "spelling": "Akamai"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "k",
+            "ə",
+            "m",
+            "aɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "acka my"
+        }
+      ],
+      "written": "Akamai"
+    },
+    "v_alembic": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɐ",
+            "l",
+            "ɛ",
+            "m",
+            "b",
+            "ɪ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Alembic"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɐ",
+            "l",
+            "ɛ",
+            "m",
+            "b",
+            "ɪ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "a lembic"
+        }
+      ],
+      "written": "Alembic"
+    },
+    "v_anaconda_env": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "n",
+            "ɐ",
+            "k",
+            "ɑː",
+            "n",
+            "d",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Anaconda"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "n",
+            "ə",
+            "k",
+            "ɑː",
+            "n",
+            "d",
+            "ə"
+          ],
+          "source": "sounds_like",
+          "spelling": "anna conda"
+        }
+      ],
+      "written": "Anaconda"
+    },
+    "v_ansible": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "n",
+            "s",
+            "ᵻ",
+            "b",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "Ansible"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "æ",
+            "n",
+            "s",
+            "ɪ",
+            "b",
+            "əl"
+          ],
+          "source": "sounds_like",
+          "spelling": "an sibble"
+        }
+      ],
+      "written": "Ansible"
+    },
+    "v_apollo_client": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɐ",
+            "p",
+            "ɑː",
+            "l",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Apollo"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɐ",
+            "p",
+            "oʊ",
+            "l",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "a polo"
+        }
+      ],
+      "written": "Apollo"
+    },
+    "v_argocd": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɑːɹ",
+            "ɡ",
+            "ɑː",
+            "k",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "ArgoCD"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɑːɹ",
+            "ɡ",
+            "oʊ",
+            "s",
+            "iː",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "argo see dee"
+        }
+      ],
+      "written": "ArgoCD"
+    },
+    "v_auth_zero": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɔː",
+            "θ",
+            "z",
+            "iə",
+            "ɹ",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Auth0"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɔː",
+            "θ",
+            "z",
+            "iə",
+            "ɹ",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "auth zero"
+        }
+      ],
+      "written": "Auth0"
+    },
+    "v_babel_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "eɪ",
+            "b",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "Babel"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "eɪ",
+            "b",
+            "ɛ",
+            "l"
+          ],
+          "source": "sounds_like",
+          "spelling": "bay bell"
+        }
+      ],
+      "written": "Babel"
+    },
+    "v_bigquery": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "ɡ",
+            "k",
+            "w",
+            "iə",
+            "ɹ",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "BigQuery"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "ɡ",
+            "k",
+            "w",
+            "iə",
+            "ɹ",
+            "i"
+          ],
+          "source": "sounds_like",
+          "spelling": "big query"
+        }
+      ],
+      "written": "BigQuery"
+    },
+    "v_bitbucket": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "t",
+            "b",
+            "ʌ",
+            "k",
+            "ɪ",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "Bitbucket"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "t",
+            "b",
+            "ʌ",
+            "k",
+            "ɪ",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "bit bucket"
+        }
+      ],
+      "written": "Bitbucket"
+    },
+    "v_buildkit": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "l",
+            "d",
+            "k",
+            "ɪ",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "BuildKit"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "b",
+            "ɪ",
+            "l",
+            "d",
+            "k",
+            "ɪ",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "build kit"
+        }
+      ],
+      "written": "BuildKit"
+    },
+    "v_calico_net": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "æ",
+            "l",
+            "ɪ",
+            "k",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Calico"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ɑː",
+            "l",
+            "i",
+            "k",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "cali co"
+        }
+      ],
+      "written": "Calico"
+    },
+    "v_cassandra": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ə",
+            "s",
+            "æ",
+            "n",
+            "d",
+            "ɹ",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Cassandra"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "æ",
+            "s",
+            "æ",
+            "n",
+            "d",
+            "ɹ",
+            "ə"
+          ],
+          "source": "sounds_like",
+          "spelling": "cass andra"
+        }
+      ],
+      "written": "Cassandra"
+    },
+    "v_celery_queue": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "ɛ",
+            "l",
+            "ɚ",
+            "ɹ",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "Celery"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "ɛ",
+            "l",
+            "ɪ",
+            "ɹ",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "sell eree"
+        }
+      ],
+      "written": "Celery"
+    },
+    "v_cilium": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "ɪ",
+            "l",
+            "iə",
+            "m"
+          ],
+          "source": "auto",
+          "spelling": "Cilium"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "ɪ",
+            "l",
+            "i",
+            "ʌ",
+            "m"
+          ],
+          "source": "sounds_like",
+          "spelling": "silly um"
+        }
+      ],
+      "written": "Cilium"
+    },
+    "v_clickhouse": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "ɪ",
+            "k",
+            "h",
+            "aʊ",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "ClickHouse"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "ɪ",
+            "k",
+            "h",
+            "aʊ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "click house"
+        }
+      ],
+      "written": "ClickHouse"
+    },
+    "v_cloudflare": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "aʊ",
+            "d",
+            "f",
+            "l",
+            "ɛɹ"
+          ],
+          "source": "auto",
+          "spelling": "Cloudflare"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "aʊ",
+            "d",
+            "f",
+            "l",
+            "ɛɹ"
+          ],
+          "source": "sounds_like",
+          "spelling": "cloud flare"
+        }
+      ],
+      "written": "Cloudflare"
+    },
+    "v_cloudwatch": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "aʊ",
+            "d",
+            "w",
+            "ɑː",
+            "tʃ"
+          ],
+          "source": "auto",
+          "spelling": "CloudWatch"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "l",
+            "aʊ",
+            "d",
+            "w",
+            "ɑː",
+            "tʃ"
+          ],
+          "source": "sounds_like",
+          "spelling": "cloud watch"
+        }
+      ],
+      "written": "CloudWatch"
+    },
+    "v_consul_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ɑː",
+            "n",
+            "s",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "Consul"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ɑː",
+            "n",
+            "s",
+            "ʌ",
+            "l"
+          ],
+          "source": "sounds_like",
+          "spelling": "con sull"
+        }
+      ],
+      "written": "Consul"
+    },
+    "v_containerd": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ə",
+            "n",
+            "t",
+            "eɪ",
+            "n",
+            "ɜː",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "containerd"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ə",
+            "n",
+            "t",
+            "eɪ",
+            "n",
+            "ɚ",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "container dee"
+        }
+      ],
+      "written": "containerd"
+    },
+    "v_databricks": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "eɪ",
+            "ɾ",
+            "ə",
+            "b",
+            "ɹ",
+            "ɪ",
+            "k",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "Databricks"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "eɪ",
+            "ɾ",
+            "ə",
+            "b",
+            "ɹ",
+            "ɪ",
+            "k",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "data bricks"
+        }
+      ],
+      "written": "Databricks"
+    },
+    "v_datadog": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "eɪ",
+            "ɾ",
+            "ə",
+            "d",
+            "ɑː",
+            "ɡ"
+          ],
+          "source": "auto",
+          "spelling": "Datadog"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "eɪ",
+            "ɾ",
+            "ə",
+            "d",
+            "ɑː",
+            "ɡ"
+          ],
+          "source": "sounds_like",
+          "spelling": "data dog"
+        }
+      ],
+      "written": "Datadog"
+    },
+    "v_dbt_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "iː",
+            "b",
+            "iː",
+            "t",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "dbt"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "iː",
+            "b",
+            "iː",
+            "t",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "dee bee tee"
+        }
+      ],
+      "written": "dbt"
+    },
+    "v_django_web": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "æ",
+            "ŋ",
+            "ɡ",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Django"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "æ",
+            "ŋ",
+            "ɡ",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "jango"
+        }
+      ],
+      "written": "Django"
+    },
+    "v_duckdb": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "ʌ",
+            "k",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "DuckDB"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "ʌ",
+            "k",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "duck dee bee"
+        }
+      ],
+      "written": "DuckDB"
+    },
+    "v_dynamodb": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "aɪ",
+            "n",
+            "ɐ",
+            "m",
+            "oʊ",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "DynamoDB"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "d",
+            "aɪ",
+            "n",
+            "ɐ",
+            "m",
+            "oʊ",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "dynamo dee bee"
+        }
+      ],
+      "written": "DynamoDB"
+    },
+    "v_elasticsearch": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ᵻ",
+            "l",
+            "æ",
+            "s",
+            "t",
+            "ɪ",
+            "k",
+            "s",
+            "ɜː",
+            "tʃ"
+          ],
+          "source": "auto",
+          "spelling": "Elasticsearch"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ᵻ",
+            "l",
+            "æ",
+            "s",
+            "t",
+            "ɪ",
+            "k",
+            "s",
+            "ɜː",
+            "tʃ"
+          ],
+          "source": "sounds_like",
+          "spelling": "elastic search"
+        }
+      ],
+      "written": "Elasticsearch"
+    },
+    "v_envoy_proxy": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "n",
+            "v",
+            "ɔɪ"
+          ],
+          "source": "auto",
+          "spelling": "Envoy"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɔ",
+            "n",
+            "v",
+            "ɔɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "on voy"
+        }
+      ],
+      "written": "Envoy"
+    },
+    "v_eslint": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "s",
+            "l",
+            "ɪ",
+            "n",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "ESLint"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "iː",
+            "ɛ",
+            "s",
+            "l",
+            "ɪ",
+            "n",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "ee ess lint"
+        }
+      ],
+      "written": "ESLint"
+    },
+    "v_espeak_ng": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "iː",
+            "s",
+            "p",
+            "iː",
+            "k",
+            "ɛ",
+            "n",
+            "dʒ",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "eSpeak NG"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "iː",
+            "s",
+            "p",
+            "iː",
+            "k",
+            "ɛ",
+            "n",
+            "dʒ",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "e speak en gee"
+        }
+      ],
+      "written": "eSpeak NG"
+    },
+    "v_etcd": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "t",
+            "k",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "etcd"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "t",
+            "s",
+            "iː",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "et see dee"
+        }
+      ],
+      "written": "etcd"
+    },
+    "v_fastapi": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "æ",
+            "s",
+            "t",
+            "æ",
+            "p",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "FastAPI"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "æ",
+            "s",
+            "t",
+            "ɐ",
+            "p",
+            "iː",
+            "aɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "fast a pea eye"
+        }
+      ],
+      "written": "FastAPI"
+    },
+    "v_fastly_cdn": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "æ",
+            "s",
+            "t",
+            "l",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "Fastly"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "æ",
+            "s",
+            "t",
+            "l",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "fast lee"
+        }
+      ],
+      "written": "Fastly"
+    },
+    "v_flask_web": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "l",
+            "æ",
+            "s",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Flask"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "l",
+            "æ",
+            "s",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "flassk"
+        }
+      ],
+      "written": "Flask"
+    },
+    "v_flux_cd": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "l",
+            "ʌ",
+            "k",
+            "s",
+            "k",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "FluxCD"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "f",
+            "l",
+            "ʌ",
+            "k",
+            "s",
+            "s",
+            "iː",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "flux see dee"
+        }
+      ],
+      "written": "FluxCD"
+    },
+    "v_gitlab": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɪ",
+            "t",
+            "l",
+            "æ",
+            "b"
+          ],
+          "source": "auto",
+          "spelling": "GitLab"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɪ",
+            "t",
+            "l",
+            "æ",
+            "b"
+          ],
+          "source": "sounds_like",
+          "spelling": "git lab"
+        }
+      ],
+      "written": "GitLab"
+    },
+    "v_grafana": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɹ",
+            "æ",
+            "f",
+            "ɑː",
+            "n",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Grafana"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɹ",
+            "æ",
+            "f",
+            "ɔ",
+            "n",
+            "eɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "graf on a"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɹ",
+            "ɑː",
+            "f",
+            "æ",
+            "n",
+            "ə"
+          ],
+          "source": "sounds_like",
+          "spelling": "gra fanna"
+        }
+      ],
+      "written": "Grafana"
+    },
+    "v_graphql": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɹ",
+            "æ",
+            "f",
+            "k",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "GraphQL"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ɹ",
+            "æ",
+            "f",
+            "k",
+            "j",
+            "uː",
+            "ɛ",
+            "l"
+          ],
+          "source": "sounds_like",
+          "spelling": "graph cue ell"
+        }
+      ],
+      "written": "GraphQL"
+    },
+    "v_gunicorn": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "j",
+            "uː",
+            "n",
+            "ɪ",
+            "k",
+            "ɔːɹ",
+            "n"
+          ],
+          "source": "auto",
+          "spelling": "Gunicorn"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɡ",
+            "ʌ",
+            "n",
+            "i",
+            "k",
+            "ɔːɹ",
+            "n"
+          ],
+          "source": "sounds_like",
+          "spelling": "gunny corn"
+        }
+      ],
+      "written": "Gunicorn"
+    },
+    "v_hashicorp": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "h",
+            "æ",
+            "ʃ",
+            "ɪ",
+            "k",
+            "ɔːɹ",
+            "p"
+          ],
+          "source": "auto",
+          "spelling": "HashiCorp"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "h",
+            "æ",
+            "ʃ",
+            "i",
+            "k",
+            "ɔːɹ",
+            "p"
+          ],
+          "source": "sounds_like",
+          "spelling": "hashy corp"
+        }
+      ],
+      "written": "HashiCorp"
+    },
+    "v_helm_chart": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "h",
+            "ɛ",
+            "l",
+            "m"
+          ],
+          "source": "auto",
+          "spelling": "Helm"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "h",
+            "ɛ",
+            "l",
+            "m"
+          ],
+          "source": "sounds_like",
+          "spelling": "hellm"
+        }
+      ],
+      "written": "Helm"
+    },
+    "v_istio": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɪ",
+            "s",
+            "t",
+            "ɪ",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Istio"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɪ",
+            "s",
+            "t",
+            "iː",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "iss tee oh"
+        }
+      ],
+      "written": "Istio"
+    },
+    "v_jenkins": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "ɛ",
+            "ŋ",
+            "k",
+            "ɪ",
+            "n",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "Jenkins"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "ɛ",
+            "ŋ",
+            "k",
+            "ə",
+            "n",
+            "z"
+          ],
+          "source": "sounds_like",
+          "spelling": "jenkens"
+        }
+      ],
+      "written": "Jenkins"
+    },
+    "v_jupyter": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "ʌ",
+            "p",
+            "aɪ",
+            "ɾ",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "Jupyter"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "dʒ",
+            "uː",
+            "p",
+            "ɪ",
+            "ɾ",
+            "ɚ"
+          ],
+          "source": "sounds_like",
+          "spelling": "jew pitter"
+        }
+      ],
+      "written": "Jupyter"
+    },
+    "v_kafka": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "æ",
+            "f",
+            "k",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Kafka"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "æ",
+            "f",
+            "k",
+            "ɑː"
+          ],
+          "source": "sounds_like",
+          "spelling": "kaff ka"
+        }
+      ],
+      "written": "Kafka"
+    },
+    "v_keras": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "iə",
+            "ɹ",
+            "ə",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "Keras"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ɛ",
+            "ɹ",
+            "æ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "kerr ass"
+        }
+      ],
+      "written": "Keras"
+    },
+    "v_keycloak": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "iː",
+            "k",
+            "l",
+            "oʊ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Keycloak"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "iː",
+            "k",
+            "l",
+            "oʊ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "key cloak"
+        }
+      ],
+      "written": "Keycloak"
+    },
+    "v_kibana": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "ɪ",
+            "b",
+            "ɑː",
+            "n",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Kibana"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "aɪ",
+            "b",
+            "ɑːɹ",
+            "n",
+            "eɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "ki barn a"
+        }
+      ],
+      "written": "Kibana"
+    },
+    "v_kubectl": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "j",
+            "uː",
+            "b",
+            "ɛ",
+            "k",
+            "t",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "kubectl"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "j",
+            "uː",
+            "b",
+            "k",
+            "ʌ",
+            "ɾ",
+            "əl"
+          ],
+          "source": "sounds_like",
+          "spelling": "cube cuttle"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "uː",
+            "b",
+            "k",
+            "ə",
+            "n",
+            "t",
+            "ɹ",
+            "oʊ",
+            "l"
+          ],
+          "source": "sounds_like",
+          "spelling": "koob control"
+        }
+      ],
+      "written": "kubectl"
+    },
+    "v_kubernetes": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "uː",
+            "b",
+            "ɚ",
+            "n",
+            "ɛ",
+            "ɾ",
+            "iː",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "Kubernetes"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "uː",
+            "p",
+            "ɚ",
+            "n",
+            "ɛ",
+            "ɾ",
+            "ɪ",
+            "z"
+          ],
+          "source": "sounds_like",
+          "spelling": "cooper netties"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "k",
+            "uː",
+            "p",
+            "ɚ",
+            "n",
+            "ɛ",
+            "ɾ",
+            "i",
+            "z"
+          ],
+          "source": "sounds_like",
+          "spelling": "cooper nettis"
+        }
+      ],
+      "written": "Kubernetes"
+    },
+    "v_lambda_fn": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "æ",
+            "m",
+            "d",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Lambda"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "æ",
+            "m",
+            "d",
+            "ɑː"
+          ],
+          "source": "sounds_like",
+          "spelling": "lam da"
+        }
+      ],
+      "written": "Lambda"
+    },
+    "v_linkerd": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ɪ",
+            "ŋ",
+            "k",
+            "ɜː",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "Linkerd"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ɪ",
+            "ŋ",
+            "k",
+            "ɚ",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "linker dee"
+        }
+      ],
+      "written": "Linkerd"
+    },
+    "v_logstash": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ɔ",
+            "ɡ",
+            "s",
+            "t",
+            "æ",
+            "ʃ"
+          ],
+          "source": "auto",
+          "spelling": "Logstash"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ɔ",
+            "ɡ",
+            "s",
+            "t",
+            "æ",
+            "ʃ"
+          ],
+          "source": "sounds_like",
+          "spelling": "log stash"
+        }
+      ],
+      "written": "Logstash"
+    },
+    "v_looker_bi": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ʊ",
+            "k",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "Looker"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "l",
+            "ʊ",
+            "k",
+            "ɜː"
+          ],
+          "source": "sounds_like",
+          "spelling": "look er"
+        }
+      ],
+      "written": "Looker"
+    },
+    "v_mariadb": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɚ",
+            "ɹ",
+            "iː",
+            "ə",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "MariaDB"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɚ",
+            "ɹ",
+            "iː",
+            "ə",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "maria dee bee"
+        }
+      ],
+      "written": "MariaDB"
+    },
+    "v_memcached": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɛ",
+            "m",
+            "k",
+            "æ",
+            "tʃ",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "Memcached"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɛ",
+            "m",
+            "k",
+            "æ",
+            "ʃ",
+            "d",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "mem cash dee"
+        }
+      ],
+      "written": "Memcached"
+    },
+    "v_mongodb": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɔ",
+            "ŋ",
+            "ɡ",
+            "oʊ",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "auto",
+          "spelling": "MongoDB"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "ɔ",
+            "ŋ",
+            "ɡ",
+            "oʊ",
+            "d",
+            "iː",
+            "b",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "mongo dee bee"
+        }
+      ],
+      "written": "MongoDB"
+    },
+    "v_mypy": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "aɪ",
+            "p",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "mypy"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "m",
+            "aɪ",
+            "p",
+            "aɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "my pie"
+        }
+      ],
+      "written": "mypy"
+    },
+    "v_netlify": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɛ",
+            "t",
+            "l",
+            "ᵻ",
+            "f",
+            "aɪ"
+          ],
+          "source": "auto",
+          "spelling": "Netlify"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɛ",
+            "t",
+            "l",
+            "aɪ",
+            "f",
+            "i"
+          ],
+          "source": "sounds_like",
+          "spelling": "net lifey"
+        }
+      ],
+      "written": "Netlify"
+    },
+    "v_nextjs": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɛ",
+            "k",
+            "s",
+            "t",
+            "dʒ",
+            "eɪ",
+            "ɛ",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "Next.js"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɛ",
+            "k",
+            "s",
+            "t",
+            "dʒ",
+            "eɪ",
+            "ɛ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "next jay ess"
+        }
+      ],
+      "written": "Next.js"
+    },
+    "v_nginx": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "n",
+            "dʒ",
+            "ɪ",
+            "n",
+            "ɛ",
+            "k",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "nginx"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "n",
+            "dʒ",
+            "ɪ",
+            "n",
+            "ɛ",
+            "k",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "engine ex"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "n",
+            "dʒ",
+            "ɪ",
+            "n",
+            "ɛ",
+            "k",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "en gin ex"
+        }
+      ],
+      "written": "nginx"
+    },
+    "v_nomad_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "oʊ",
+            "m",
+            "æ",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "Nomad"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "oʊ",
+            "m",
+            "æ",
+            "d"
+          ],
+          "source": "sounds_like",
+          "spelling": "no mad"
+        }
+      ],
+      "written": "Nomad"
+    },
+    "v_nox_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɑː",
+            "k",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "nox"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ɑː",
+            "k",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "knocks"
+        }
+      ],
+      "written": "nox"
+    },
+    "v_numpy": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ʌ",
+            "m",
+            "p",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "NumPy"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "n",
+            "ʌ",
+            "m",
+            "p",
+            "aɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "num pie"
+        }
+      ],
+      "written": "NumPy"
+    },
+    "v_okta_auth": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɑː",
+            "k",
+            "t",
+            "ə"
+          ],
+          "source": "auto",
+          "spelling": "Okta"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɑː",
+            "k",
+            "t",
+            "ɑː"
+          ],
+          "source": "sounds_like",
+          "spelling": "ock ta"
+        }
+      ],
+      "written": "Okta"
+    },
+    "v_packer_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "æ",
+            "k",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "Packer"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "æ",
+            "k",
+            "ɜː"
+          ],
+          "source": "sounds_like",
+          "spelling": "pack er"
+        }
+      ],
+      "written": "Packer"
+    },
+    "v_pandas_lib": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "æ",
+            "n",
+            "d",
+            "ə",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "pandas"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "æ",
+            "n",
+            "d",
+            "æ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "pan dass"
+        }
+      ],
+      "written": "pandas"
+    },
+    "v_pgbouncer": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "iː",
+            "dʒ",
+            "iː",
+            "b",
+            "aʊ",
+            "n",
+            "s",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "PgBouncer"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "iː",
+            "dʒ",
+            "iː",
+            "b",
+            "aʊ",
+            "n",
+            "s",
+            "ɚ"
+          ],
+          "source": "sounds_like",
+          "spelling": "pee gee bouncer"
+        }
+      ],
+      "written": "PgBouncer"
+    },
+    "v_podman": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "ɑː",
+            "d",
+            "m",
+            "ə",
+            "n"
+          ],
+          "source": "auto",
+          "spelling": "Podman"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "ɑː",
+            "d",
+            "m",
+            "æ",
+            "n"
+          ],
+          "source": "sounds_like",
+          "spelling": "pod man"
+        }
+      ],
+      "written": "Podman"
+    },
+    "v_poetry_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "oʊ",
+            "ɪ",
+            "t",
+            "ɹ",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "Poetry"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "oʊ",
+            "ɪ",
+            "t",
+            "ɹ",
+            "iː"
+          ],
+          "source": "sounds_like",
+          "spelling": "po etree"
+        }
+      ],
+      "written": "Poetry"
+    },
+    "v_postgres": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "oʊ",
+            "s",
+            "t",
+            "ɡ",
+            "ɚ",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "Postgres"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "oʊ",
+            "s",
+            "t",
+            "ɡ",
+            "ɹ",
+            "ɛ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "post gress"
+        }
+      ],
+      "written": "Postgres"
+    },
+    "v_prometheus": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "ɹ",
+            "oʊ",
+            "m",
+            "iː",
+            "θ",
+            "ɪ",
+            "ə",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "Prometheus"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "ɹ",
+            "oʊ",
+            "m",
+            "iː",
+            "θ",
+            "j",
+            "uː",
+            "z"
+          ],
+          "source": "sounds_like",
+          "spelling": "pro me theus"
+        }
+      ],
+      "written": "Prometheus"
+    },
+    "v_pydantic": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "d",
+            "æ",
+            "n",
+            "t",
+            "ɪ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Pydantic"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "d",
+            "æ",
+            "n",
+            "t",
+            "ɪ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "pie dantic"
+        }
+      ],
+      "written": "Pydantic"
+    },
+    "v_pyenv": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "ɛ",
+            "n",
+            "v"
+          ],
+          "source": "auto",
+          "spelling": "pyenv"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "ɛ",
+            "n",
+            "v",
+            "ɛ"
+          ],
+          "source": "sounds_like",
+          "spelling": "pie enve"
+        }
+      ],
+      "written": "pyenv"
+    },
+    "v_pyinstaller": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "ɪ",
+            "ɪ",
+            "n",
+            "s",
+            "t",
+            "ɔː",
+            "l",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "PyInstaller"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "ɪ",
+            "n",
+            "s",
+            "t",
+            "ɔː",
+            "l",
+            "ɚ"
+          ],
+          "source": "sounds_like",
+          "spelling": "pie installer"
+        }
+      ],
+      "written": "PyInstaller"
+    },
+    "v_pytest_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "ɾ",
+            "ɪ",
+            "s",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "pytest"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "t",
+            "ɛ",
+            "s",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "pie test"
+        }
+      ],
+      "written": "pytest"
+    },
+    "v_pytorch": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "ɾ",
+            "ɔːɹ",
+            "tʃ"
+          ],
+          "source": "auto",
+          "spelling": "PyTorch"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "p",
+            "aɪ",
+            "t",
+            "ɔːɹ",
+            "tʃ"
+          ],
+          "source": "sounds_like",
+          "spelling": "pie torch"
+        }
+      ],
+      "written": "PyTorch"
+    },
+    "v_rabbitmq": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "æ",
+            "b",
+            "ɪ",
+            "t",
+            "m",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "RabbitMQ"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "æ",
+            "b",
+            "ɪ",
+            "t",
+            "ɛ",
+            "m",
+            "k",
+            "j",
+            "uː"
+          ],
+          "source": "sounds_like",
+          "spelling": "rabbit em cue"
+        }
+      ],
+      "written": "RabbitMQ"
+    },
+    "v_redis": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "ᵻ",
+            "d",
+            "i",
+            "z"
+          ],
+          "source": "auto",
+          "spelling": "Redis"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "ɛ",
+            "d",
+            "ɪ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "red iss"
+        }
+      ],
+      "written": "Redis"
+    },
+    "v_ruff_linter": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "ʌ",
+            "f"
+          ],
+          "source": "auto",
+          "spelling": "Ruff"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɹ",
+            "ʌ",
+            "f"
+          ],
+          "source": "sounds_like",
+          "spelling": "ruffe"
+        }
+      ],
+      "written": "Ruff"
+    },
+    "v_sagemaker": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "eɪ",
+            "dʒ",
+            "m",
+            "eɪ",
+            "k",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "SageMaker"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "eɪ",
+            "dʒ",
+            "m",
+            "eɪ",
+            "k",
+            "ɚ"
+          ],
+          "source": "sounds_like",
+          "spelling": "sage maker"
+        }
+      ],
+      "written": "SageMaker"
+    },
+    "v_scipy": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "aɪ",
+            "p",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "SciPy"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "ɪ",
+            "p",
+            "aɪ"
+          ],
+          "source": "sounds_like",
+          "spelling": "sy pie"
+        }
+      ],
+      "written": "SciPy"
+    },
+    "v_snowflake_db": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "n",
+            "oʊ",
+            "f",
+            "l",
+            "eɪ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Snowflake"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "n",
+            "oʊ",
+            "f",
+            "l",
+            "eɪ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "snow flake"
+        }
+      ],
+      "written": "Snowflake"
+    },
+    "v_splunk": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "p",
+            "l",
+            "ʌ",
+            "ŋ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Splunk"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "s",
+            "p",
+            "l",
+            "ʌ",
+            "ŋ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "s plunk"
+        }
+      ],
+      "written": "Splunk"
+    },
+    "v_sqlalchemy": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "s",
+            "k",
+            "j",
+            "uː",
+            "l",
+            "æ",
+            "l",
+            "k",
+            "ə",
+            "m",
+            "i"
+          ],
+          "source": "auto",
+          "spelling": "SQLAlchemy"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "iː",
+            "k",
+            "w",
+            "əl",
+            "æ",
+            "l",
+            "k",
+            "ə",
+            "m",
+            "i"
+          ],
+          "source": "sounds_like",
+          "spelling": "sequel alchemy"
+        }
+      ],
+      "written": "SQLAlchemy"
+    },
+    "v_sqlite_db": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "ɛ",
+            "s",
+            "k",
+            "j",
+            "uː",
+            "l",
+            "aɪ",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "SQLite"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "iː",
+            "k",
+            "w",
+            "əl",
+            "l",
+            "aɪ",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "sequel light"
+        }
+      ],
+      "written": "SQLite"
+    },
+    "v_svelte": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "v",
+            "ɛ",
+            "l",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "Svelte"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "s",
+            "v",
+            "ɛ",
+            "l",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "svelt"
+        }
+      ],
+      "written": "Svelte"
+    },
+    "v_tableau": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "æ",
+            "b",
+            "l",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "Tableau"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "æ",
+            "b",
+            "l",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "tab low"
+        }
+      ],
+      "written": "Tableau"
+    },
+    "v_tailwind": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "eɪ",
+            "l",
+            "w",
+            "ɪ",
+            "n",
+            "d"
+          ],
+          "source": "auto",
+          "spelling": "Tailwind"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "eɪ",
+            "l",
+            "w",
+            "ɪ",
+            "n",
+            "d"
+          ],
+          "source": "sounds_like",
+          "spelling": "tail wind"
+        }
+      ],
+      "written": "Tailwind"
+    },
+    "v_tensorflow": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɛ",
+            "n",
+            "s",
+            "ɔːɹ",
+            "f",
+            "l",
+            "oʊ"
+          ],
+          "source": "auto",
+          "spelling": "TensorFlow"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɛ",
+            "n",
+            "s",
+            "ɚ",
+            "f",
+            "l",
+            "oʊ"
+          ],
+          "source": "sounds_like",
+          "spelling": "tensor flow"
+        }
+      ],
+      "written": "TensorFlow"
+    },
+    "v_terraform": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɛ",
+            "ɹ",
+            "ɐ",
+            "f",
+            "ɔːɹ",
+            "m"
+          ],
+          "source": "auto",
+          "spelling": "Terraform"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɑːɹ",
+            "ɹ",
+            "ə",
+            "f",
+            "ɔːɹ",
+            "m"
+          ],
+          "source": "sounds_like",
+          "spelling": "tara form"
+        }
+      ],
+      "written": "Terraform"
+    },
+    "v_tox_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɑː",
+            "k",
+            "s"
+          ],
+          "source": "auto",
+          "spelling": "tox"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "ɑː",
+            "k",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "tocks"
+        }
+      ],
+      "written": "tox"
+    },
+    "v_typescript": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "aɪ",
+            "p",
+            "s",
+            "k",
+            "ɹ",
+            "ɪ",
+            "p",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "TypeScript"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "t",
+            "aɪ",
+            "p",
+            "s",
+            "k",
+            "ɹ",
+            "ɪ",
+            "p",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "type script"
+        }
+      ],
+      "written": "TypeScript"
+    },
+    "v_uvicorn": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "j",
+            "uː",
+            "v",
+            "ɪ",
+            "k",
+            "ɔːɹ",
+            "n"
+          ],
+          "source": "auto",
+          "spelling": "Uvicorn"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "j",
+            "uː",
+            "v",
+            "iː",
+            "k",
+            "ɔːɹ",
+            "n"
+          ],
+          "source": "sounds_like",
+          "spelling": "you vee corn"
+        }
+      ],
+      "written": "Uvicorn"
+    },
+    "v_vault_tool": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "ɔ",
+            "l",
+            "t"
+          ],
+          "source": "auto",
+          "spelling": "Vault"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "ɔː",
+            "l",
+            "t"
+          ],
+          "source": "sounds_like",
+          "spelling": "vawlt"
+        }
+      ],
+      "written": "Vault"
+    },
+    "v_vercel": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "ɜː",
+            "s",
+            "əl"
+          ],
+          "source": "auto",
+          "spelling": "Vercel"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "ɜː",
+            "s",
+            "ɛ",
+            "l"
+          ],
+          "source": "sounds_like",
+          "spelling": "ver sell"
+        }
+      ],
+      "written": "Vercel"
+    },
+    "v_vuejs": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "j",
+            "uː"
+          ],
+          "source": "auto",
+          "spelling": "Vue"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "v",
+            "j",
+            "uː",
+            "dʒ",
+            "eɪ",
+            "ɛ",
+            "s"
+          ],
+          "source": "sounds_like",
+          "spelling": "view jay ess"
+        }
+      ],
+      "written": "Vue"
+    },
+    "v_webpack": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "w",
+            "ɛ",
+            "b",
+            "p",
+            "æ",
+            "k"
+          ],
+          "source": "auto",
+          "spelling": "Webpack"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "w",
+            "ɛ",
+            "b",
+            "p",
+            "æ",
+            "k"
+          ],
+          "source": "sounds_like",
+          "spelling": "web pack"
+        }
+      ],
+      "written": "Webpack"
+    },
+    "v_zookeeper": {
+      "auto_replace": true,
+      "boost": 0.0,
+      "capitalization": "normal",
+      "category": "general",
+      "join_left": "policy",
+      "join_right": "policy",
+      "pronunciations": [
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "z",
+            "ʊ",
+            "k",
+            "iː",
+            "p",
+            "ɚ"
+          ],
+          "source": "auto",
+          "spelling": "ZooKeeper"
+        },
+        {
+          "identity": "phonemizer:3.3.0:espeak:1.52.0:en-us",
+          "phones": [
+            "z",
+            "uː",
+            "k",
+            "iː",
+            "p",
+            "ɚ"
+          ],
+          "source": "sounds_like",
+          "spelling": "zoo keeper"
+        }
+      ],
+      "written": "ZooKeeper"
+    }
+  },
+  "locale": "en-US",
+  "schema_version": 1
+}

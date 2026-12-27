@@ -1,0 +1,50 @@
+{"id": "m000", "text": "we deployed the service to cooper netties this morning", "expected": [{"start": 27, "end": 41, "entry_id": "v_kubernetes"}]}
+{"id": "m001", "text": "run cube cuttle to check which pods are still pending", "expected": [{"start": 4, "end": 15, "entry_id": "v_kubectl"}]}
+{"id": "m002", "text": "the graf on a dashboard shows a spike just after midnight", "expected": [{"start": 4, "end": 13, "entry_id": "v_grafana"}]}
+{"id": "m003", "text": "pro me theus is scraping every fifteen seconds now", "expected": [{"start": 0, "end": 12, "entry_id": "v_prometheus"}]}
+{"id": "m004", "text": "apply the tara form plan before you touch anything by hand", "expected": [{"start": 10, "end": 19, "entry_id": "v_terraform"}]}
+{"id": "m005", "text": "the an sibble playbook failed on the second host", "expected": [{"start": 4, "end": 13, "entry_id": "v_ansible"}]}
+{"id": "m006", "text": "messages are piling up in the kaff ka topic", "expected": [{"start": 30, "end": 37, "entry_id": "v_kafka"}]}
+{"id": "m007", "text": "the post gress connection pool was exhausted again", "expected": [{"start": 4, "end": 14, "entry_id": "v_postgres"}]}
+{"id": "m008", "text": "we cache the session in red iss for an hour", "expected": [{"start": 24, "end": 31, "entry_id": "v_redis"}]}
+{"id": "m009", "text": "engine ex is terminating the certificate at the edge", "expected": [{"start": 0, "end": 9, "entry_id": "v_nginx"}]}
+{"id": "m010", "text": "traffic goes through on voy before it reaches the service", "expected": [{"start": 21, "end": 27, "entry_id": "v_envoy_proxy"}]}
+{"id": "m011", "text": "the iss tee oh sidecar adds about two milliseconds", "expected": [{"start": 4, "end": 14, "entry_id": "v_istio"}]}
+{"id": "m012", "text": "the jenkens build broke on the release branch", "expected": [{"start": 4, "end": 11, "entry_id": "v_jenkins"}]}
+{"id": "m013", "text": "i opened the merge request in git lab this afternoon", "expected": [{"start": 30, "end": 37, "entry_id": "v_gitlab"}]}
+{"id": "m014", "text": "data dog alerted on the error rate before we did", "expected": [{"start": 0, "end": 8, "entry_id": "v_datadog"}]}
+{"id": "m015", "text": "the elastic search index has grown past a terabyte", "expected": [{"start": 4, "end": 18, "entry_id": "v_elasticsearch"}]}
+{"id": "m016", "text": "we render the report in ki barn a instead", "expected": [{"start": 24, "end": 33, "entry_id": "v_kibana"}]}
+{"id": "m017", "text": "the rabbit em cue queue backed up during the migration", "expected": [{"start": 4, "end": 17, "entry_id": "v_rabbitmq"}]}
+{"id": "m018", "text": "the cass andra cluster lost a node overnight", "expected": [{"start": 4, "end": 14, "entry_id": "v_cassandra"}]}
+{"id": "m019", "text": "the schema lives in mongo dee bee for now", "expected": [{"start": 20, "end": 33, "entry_id": "v_mongodb"}]}
+{"id": "m020", "text": "we wrote the query with sequel alchemy rather than raw sql", "expected": [{"start": 24, "end": 38, "entry_id": "v_sqlalchemy"}]}
+{"id": "m021", "text": "the jango admin site needs a proper theme", "expected": [{"start": 4, "end": 9, "entry_id": "v_django_web"}]}
+{"id": "m022", "text": "the endpoint is a plain fast a pea eye route", "expected": [{"start": 24, "end": 38, "entry_id": "v_fastapi"}]}
+{"id": "m023", "text": "the request model is validated by pie dantic", "expected": [{"start": 34, "end": 44, "entry_id": "v_pydantic"}]}
+{"id": "m024", "text": "the array came back from num pie with the wrong shape", "expected": [{"start": 25, "end": 32, "entry_id": "v_numpy"}]}
+{"id": "m025", "text": "we trained the model in pie torch over the weekend", "expected": [{"start": 24, "end": 33, "entry_id": "v_pytorch"}]}
+{"id": "m026", "text": "open the notebook in jew pitter and rerun the cells", "expected": [{"start": 21, "end": 31, "entry_id": "v_jupyter"}]}
+{"id": "m027", "text": "ruffe flagged an unused import in the new module", "expected": [{"start": 0, "end": 5, "entry_id": "v_ruff_linter"}]}
+{"id": "m028", "text": "my pie is unhappy about the optional return type", "expected": [{"start": 0, "end": 6, "entry_id": "v_mypy"}]}
+{"id": "m029", "text": "run pie test before you push anything", "expected": [{"start": 4, "end": 12, "entry_id": "v_pytest_tool"}]}
+{"id": "m030", "text": "the bundle is produced by web pack at build time", "expected": [{"start": 26, "end": 34, "entry_id": "v_webpack"}]}
+{"id": "m031", "text": "the types are checked by type script on every commit", "expected": [{"start": 25, "end": 36, "entry_id": "v_typescript"}]}
+{"id": "m032", "text": "the graph cue ell schema gained two new fields", "expected": [{"start": 4, "end": 17, "entry_id": "v_graphql"}]}
+{"id": "m033", "text": "we host the front end on ver sell now", "expected": [{"start": 25, "end": 33, "entry_id": "v_vercel"}]}
+{"id": "m034", "text": "cloud flare is caching the assets at the edge", "expected": [{"start": 0, "end": 11, "entry_id": "v_cloudflare"}]}
+{"id": "m035", "text": "the table lives in dynamo dee bee with a composite key", "expected": [{"start": 19, "end": 33, "entry_id": "v_dynamodb"}]}
+{"id": "m036", "text": "the handler is a small lam da function", "expected": [{"start": 23, "end": 29, "entry_id": "v_lambda_fn"}]}
+{"id": "m037", "text": "the warehouse query runs in big query overnight", "expected": [{"start": 28, "end": 37, "entry_id": "v_bigquery"}]}
+{"id": "m038", "text": "the pipeline is scheduled by air flow every night", "expected": [{"start": 29, "end": 37, "entry_id": "v_airflow"}]}
+{"id": "m039", "text": "single sign on goes through ock ta for staff", "expected": [{"start": 28, "end": 34, "entry_id": "v_okta_auth"}]}
+{"id": "m040", "text": "the secrets are stored in vawlt and rotated weekly", "expected": [{"start": 26, "end": 31, "entry_id": "v_vault_tool"}]}
+{"id": "m041", "text": "we build the image with pod man instead of docker", "expected": [{"start": 24, "end": 31, "entry_id": "v_podman"}]}
+{"id": "m042", "text": "argo see dee syncs the manifests from the repository", "expected": [{"start": 0, "end": 12, "entry_id": "v_argocd"}]}
+{"id": "m043", "text": "the mesh is handled by silly um at the node level", "expected": [{"start": 23, "end": 31, "entry_id": "v_cilium"}]}
+{"id": "m044", "text": "the cluster state is kept in et see dee across three nodes", "expected": [{"start": 29, "end": 39, "entry_id": "v_etcd"}]}
+{"id": "m045", "text": "the analytics table is in click house for speed", "expected": [{"start": 26, "end": 37, "entry_id": "v_clickhouse"}]}
+{"id": "m046", "text": "the local database is just sequel light on disk", "expected": [{"start": 27, "end": 39, "entry_id": "v_sqlite_db"}]}
+{"id": "m047", "text": "the migration was generated by a lembic this morning", "expected": [{"start": 31, "end": 39, "entry_id": "v_alembic"}]}
+{"id": "m048", "text": "background jobs are handled by sell eree workers", "expected": [{"start": 31, "end": 40, "entry_id": "v_celery_queue"}]}
+{"id": "m049", "text": "the app is served by you vee corn behind the proxy", "expected": [{"start": 21, "end": 33, "entry_id": "v_uvicorn"}]}

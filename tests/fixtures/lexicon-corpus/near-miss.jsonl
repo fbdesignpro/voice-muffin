@@ -1,0 +1,20 @@
+// One vocabulary word of 5-8 phones per sentence, misspelled by about one sound.
+// Report-only input for benchmark_phonetics --chooser; the gate never reads it.
+{"id": "nm000", "text": "the jankins build failed again last night", "expected": [{"start": 4, "end": 11, "entry_id": "v_jenkins"}]}
+{"id": "nm001", "text": "the datadock alerts are too noisy this week", "expected": [{"start": 4, "end": 12, "entry_id": "v_datadog"}]}
+{"id": "nm002", "text": "open the grafona board and check the latency", "expected": [{"start": 9, "end": 16, "entry_id": "v_grafana"}]}
+{"id": "nm003", "text": "we styled the page with tailwint classes", "expected": [{"start": 24, "end": 32, "entry_id": "v_tailwind"}]}
+{"id": "nm004", "text": "memcashed keeps evicting the session keys", "expected": [{"start": 0, "end": 9, "entry_id": "v_memcached"}]}
+{"id": "nm005", "text": "run terrafirm plan before you merge", "expected": [{"start": 4, "end": 13, "entry_id": "v_terraform"}]}
+{"id": "nm006", "text": "the postcres replica is lagging behind", "expected": [{"start": 4, "end": 12, "entry_id": "v_postgres"}]}
+{"id": "nm007", "text": "the pedantic model rejects empty strings", "expected": [{"start": 4, "end": 12, "entry_id": "v_pydantic"}]}
+{"id": "nm008", "text": "the casandro cluster needs a repair", "expected": [{"start": 4, "end": 12, "entry_id": "v_cassandra"}]}
+{"id": "nm009", "text": "restart gunicorm after the deploy", "expected": [{"start": 8, "end": 16, "entry_id": "v_gunicorn"}]}
+{"id": "nm010", "text": "push the branch to bitbuckit first", "expected": [{"start": 19, "end": 28, "entry_id": "v_bitbucket"}]}
+{"id": "nm011", "text": "search the kibona logs for the error", "expected": [{"start": 11, "end": 17, "entry_id": "v_kibana"}]}
+{"id": "nm012", "text": "build the image with podmen instead", "expected": [{"start": 21, "end": 27, "entry_id": "v_podman"}]}
+{"id": "nm013", "text": "the splank query timed out", "expected": [{"start": 4, "end": 10, "entry_id": "v_splunk"}]}
+{"id": "nm014", "text": "the webpeck bundle is too large", "expected": [{"start": 4, "end": 11, "entry_id": "v_webpack"}]}
+{"id": "nm015", "text": "log in through keyclock to get a token", "expected": [{"start": 15, "end": 23, "entry_id": "v_keycloak"}]}
+{"id": "nm016", "text": "the ansable playbook failed on host three", "expected": [{"start": 4, "end": 11, "entry_id": "v_ansible"}]}
+{"id": "nm017", "text": "activate the anacanda environment first", "expected": [{"start": 13, "end": 21, "entry_id": "v_anaconda_env"}]}

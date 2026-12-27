@@ -1,0 +1,14 @@
+{
+  "source": "endpoint",
+  "app": "devenv.exe",
+  "document_language": "c++",
+  "document_uri_present": true,
+  "focus_role": "edit",
+  "focus_editable": true,
+  "focus_password": false,
+  "selection": "collapsed",
+  "surrounding_available": true,
+  "syntax_language": "c++",
+  "locale": "en-US",
+  "profile_id": "default"
+}

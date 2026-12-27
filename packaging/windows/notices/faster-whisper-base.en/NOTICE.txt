@@ -1,0 +1,3 @@
+Systran/faster-whisper-base.en, MIT per https://huggingface.co/Systran/faster-whisper-base.en
+Converted from OpenAI Whisper Base.en. Original model: https://huggingface.co/openai/whisper-base.en
+The pinned revision and file hashes are recorded in ../model-provenance.json.

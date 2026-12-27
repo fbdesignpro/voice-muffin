@@ -1,0 +1,25 @@
+CTranslate2 4.8.1 (MIT License, see LICENSE).
+Source: https://github.com/OpenNMT/CTranslate2/tree/v4.8.1
+
+Voice Muffin does not ship the PyPI wheel. It ships a CPU-only build made from
+the pinned source archives by src/voice_muffin/devtools/build_ctranslate2_cpu.py
+(included in sources/voice-muffin.zip), with WITH_MKL=OFF, WITH_DNNL=ON,
+WITH_CUDA=OFF, WITH_CUDNN=OFF and OPENMP_RUNTIME=COMP. It contains no Intel
+oneMKL, Intel OpenMP or NVIDIA CUDA code. Its OpenMP runtime is Microsoft's
+vcomp140.dll (see THIRD-PARTY-NOTICES/Microsoft-VC-runtime).
+
+Compiled into ctranslate2.dll and _ext.cp312-win_amd64.pyd:
+- oneDNN 3.1.1, static (Apache License 2.0): THIRD-PARTY-NOTICES/oneDNN
+- spdlog 76fb40d95455f249bd70824ecfcae7a8f0930fa3 and its bundled {fmt}
+  (MIT License): THIRD-PARTY-NOTICES/spdlog
+- cpu_features 8a494eb1e158ec2050e5f699a504fbc9b896a43b (Apache License 2.0):
+  THIRD-PARTY-NOTICES/cpu_features
+- pybind11 2.11.1 headers, in _ext only (BSD 3-Clause): THIRD-PARTY-NOTICES/pybind11
+- third_party/avx_mathfun.h and third_party/avx512_mathfun.h: THIRD-PARTY-HEADERS.txt
+
+third_party/BS_thread_pool.hpp is used only by builds without OpenMP and is not
+compiled into this build.
+
+The exact source archives are in sources/third-party; manifest.json lists them
+under native_component "ctranslate2-cpu", and its "ctranslate2_cpu_wheel" entry
+records the built wheel's SHA-256 and the hashes of both native files.

@@ -1,0 +1,57 @@
+{
+  "snapshot_id": "m12-window-context",
+  "capabilities": {
+    "can_list_windows": true,
+    "can_activate_window": true
+  },
+  "active_window": {
+    "ref": {
+      "backend": "fixture",
+      "opaque_id": "chrome"
+    },
+    "app_name": "Google Chrome",
+    "title": "Voice Muffin",
+    "is_visible": true
+  },
+  "catalog": [
+    {
+      "ref": {
+        "backend": "fixture",
+        "opaque_id": "chrome"
+      },
+      "app_name": "Google Chrome",
+      "title": "Voice Muffin",
+      "is_active": true,
+      "is_visible": true,
+      "z_order": 0
+    },
+    {
+      "ref": {
+        "backend": "fixture",
+        "opaque_id": "notepad"
+      },
+      "app_name": "Notepad",
+      "title": "Notes",
+      "is_visible": true,
+      "is_minimized": true,
+      "z_order": null
+    }
+  ],
+  "focus": {
+    "element_ref": {
+      "backend": "fixture",
+      "opaque_id": "editor"
+    },
+    "role": "edit",
+    "is_editable": true
+  },
+  "selection": {
+    "text": "player",
+    "is_collapsed": false
+  },
+  "document": {
+    "title": "Notes",
+    "full_text": "player count",
+    "full_text_available": true
+  }
+}

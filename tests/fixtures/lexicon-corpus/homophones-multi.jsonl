@@ -1,0 +1,28 @@
+// M132D multi-mistake homophone fixtures for `benchmark_phonetics --chooser`.
+// Hand-written: self-consistency, not field accuracy. Each sentence holds two
+// or three wrong catalog members; each span is one wrong word and
+// `replacement` its intended member. hm011 repeats one word with two
+// different fixes; hm022 puts a comma after a wrong word.
+{"id": "hm000", "text": "I think there going to meet us their at noon", "expected": [{"start": 8, "end": 13, "replacement": "they're"}, {"start": 31, "end": 36, "replacement": "there"}]}
+{"id": "hm001", "text": "we need to by some flowers four our mother", "expected": [{"start": 11, "end": 13, "replacement": "buy"}, {"start": 27, "end": 31, "replacement": "for"}]}
+{"id": "hm002", "text": "its to late to call them now", "expected": [{"start": 0, "end": 3, "replacement": "it's"}, {"start": 4, "end": 6, "replacement": "too"}]}
+{"id": "hm003", "text": "I want to right a letter to the principle", "expected": [{"start": 10, "end": 15, "replacement": "write"}, {"start": 32, "end": 41, "replacement": "principal"}]}
+{"id": "hm004", "text": "the whether was to cold for a walk", "expected": [{"start": 4, "end": 11, "replacement": "weather"}, {"start": 16, "end": 18, "replacement": "too"}]}
+{"id": "hm005", "text": "she new the answer but did not no how to say it", "expected": [{"start": 4, "end": 7, "replacement": "knew"}, {"start": 31, "end": 33, "replacement": "know"}]}
+{"id": "hm006", "text": "your going to love there new house", "expected": [{"start": 0, "end": 4, "replacement": "you're"}, {"start": 19, "end": 24, "replacement": "their"}]}
+{"id": "hm007", "text": "we past the store an hour ago and it was closed for the weak", "expected": [{"start": 3, "end": 7, "replacement": "passed"}, {"start": 56, "end": 60, "replacement": "week"}]}
+{"id": "hm008", "text": "can you here me from over their", "expected": [{"start": 8, "end": 12, "replacement": "hear"}, {"start": 26, "end": 31, "replacement": "there"}]}
+{"id": "hm009", "text": "the dog wagged it's tail and ate its meet", "expected": [{"start": 15, "end": 19, "replacement": "its"}, {"start": 37, "end": 41, "replacement": "meat"}]}
+{"id": "hm010", "text": "I would like to sea the knew movie", "expected": [{"start": 16, "end": 19, "replacement": "see"}, {"start": 24, "end": 28, "replacement": "new"}]}
+{"id": "hm011", "text": "they're car is parked over they're", "expected": [{"start": 0, "end": 7, "replacement": "their"}, {"start": 27, "end": 34, "replacement": "there"}]}
+{"id": "hm012", "text": "please right your name on the write side", "expected": [{"start": 7, "end": 12, "replacement": "write"}, {"start": 30, "end": 35, "replacement": "right"}]}
+{"id": "hm013", "text": "he one the race buy a mile", "expected": [{"start": 3, "end": 6, "replacement": "won"}, {"start": 16, "end": 19, "replacement": "by"}]}
+{"id": "hm014", "text": "I read the hole book in won day", "expected": [{"start": 11, "end": 15, "replacement": "whole"}, {"start": 24, "end": 27, "replacement": "one"}]}
+{"id": "hm015", "text": "the principle said we could leave at for", "expected": [{"start": 4, "end": 13, "replacement": "principal"}, {"start": 37, "end": 40, "replacement": "four"}]}
+{"id": "hm016", "text": "let me no if you need to borrow my pear of shoes", "expected": [{"start": 7, "end": 9, "replacement": "know"}, {"start": 35, "end": 39, "replacement": "pair"}]}
+{"id": "hm017", "text": "I herd that the flour shop is closed", "expected": [{"start": 2, "end": 6, "replacement": "heard"}, {"start": 16, "end": 21, "replacement": "flower"}]}
+{"id": "hm018", "text": "it was to hot to sit in the son", "expected": [{"start": 7, "end": 9, "replacement": "too"}, {"start": 28, "end": 31, "replacement": "sun"}]}
+{"id": "hm019", "text": "their are too many cars on the rode", "expected": [{"start": 0, "end": 5, "replacement": "there"}, {"start": 31, "end": 35, "replacement": "road"}]}
+{"id": "hm020", "text": "she wood like to meet you hear", "expected": [{"start": 4, "end": 8, "replacement": "would"}, {"start": 26, "end": 30, "replacement": "here"}]}
+{"id": "hm021", "text": "the male came late and their was no time to reed it", "expected": [{"start": 4, "end": 8, "replacement": "mail"}, {"start": 23, "end": 28, "replacement": "there"}, {"start": 44, "end": 48, "replacement": "read"}]}
+{"id": "hm022", "text": "I left it over their, buy the door", "expected": [{"start": 15, "end": 20, "replacement": "there"}, {"start": 22, "end": 25, "replacement": "by"}]}

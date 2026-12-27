@@ -1,0 +1,28 @@
+// M200 close-vocabulary fixtures for `benchmark_phonetics --chooser`. Hand-written:
+// self-consistency, not field accuracy. Each heard form is ordinary words that
+// sound close to a corpus vocabulary entry and is not one of its respellings.
+{"id": "vc000", "text": "check the data dug monitors before lunch", "expected": [{"start": 10, "end": 18, "entry_id": "v_datadog"}]}
+{"id": "vc001", "text": "we moved the styles to tail wing last month", "expected": [{"start": 23, "end": 32, "entry_id": "v_tailwind"}]}
+{"id": "vc002", "text": "the web pick bundle grew again", "expected": [{"start": 4, "end": 12, "entry_id": "v_webpack"}]}
+{"id": "vc003", "text": "build the image with pod men on the laptop", "expected": [{"start": 21, "end": 28, "entry_id": "v_podman"}]}
+{"id": "vc004", "text": "push the branch to get lab tonight", "expected": [{"start": 19, "end": 26, "entry_id": "v_gitlab"}]}
+{"id": "vc005", "text": "the build kid cache saved ten minutes", "expected": [{"start": 4, "end": 13, "entry_id": "v_buildkit"}]}
+{"id": "vc006", "text": "the click hose tables are filling up", "expected": [{"start": 4, "end": 14, "entry_id": "v_clickhouse"}]}
+{"id": "vc007", "text": "set an alarm in cloud wash for the queue", "expected": [{"start": 16, "end": 26, "entry_id": "v_cloudwatch"}]}
+{"id": "vc008", "text": "serve the images through fast lay", "expected": [{"start": 25, "end": 33, "entry_id": "v_fastly_cdn"}]}
+{"id": "vc009", "text": "sign in with key clock first", "expected": [{"start": 13, "end": 22, "entry_id": "v_keycloak"}]}
+{"id": "vc010", "text": "ship the logs with log stack", "expected": [{"start": 19, "end": 28, "entry_id": "v_logstash"}]}
+{"id": "vc011", "text": "the look her dashboards need a new filter", "expected": [{"start": 4, "end": 12, "entry_id": "v_looker_bi"}]}
+{"id": "vc012", "text": "run the job on no mud instead", "expected": [{"start": 15, "end": 21, "entry_id": "v_nomad_tool"}]}
+{"id": "vc013", "text": "bake the image with pack her", "expected": [{"start": 20, "end": 28, "entry_id": "v_packer_tool"}]}
+{"id": "vc014", "text": "load the file with pan does", "expected": [{"start": 19, "end": 27, "entry_id": "v_pandas_lib"}]}
+{"id": "vc015", "text": "train the model in sage baker", "expected": [{"start": 19, "end": 29, "entry_id": "v_sagemaker"}]}
+{"id": "vc016", "text": "the snow flick warehouse is slow today", "expected": [{"start": 4, "end": 14, "entry_id": "v_snowflake_db"}]}
+{"id": "vc017", "text": "the tensor flu model is too big", "expected": [{"start": 4, "end": 14, "entry_id": "v_tensorflow"}]}
+{"id": "vc018", "text": "rewrite the module in type scrip", "expected": [{"start": 22, "end": 32, "entry_id": "v_typescript"}]}
+{"id": "vc019", "text": "the zoo keepers lost their quorum", "expected": [{"start": 4, "end": 15, "entry_id": "v_zookeeper"}]}
+{"id": "vc020", "text": "run terror form apply after review", "expected": [{"start": 4, "end": 15, "entry_id": "v_terraform"}]}
+{"id": "vc021", "text": "the pie dent tick schema is strict", "expected": [{"start": 4, "end": 17, "entry_id": "v_pydantic"}]}
+{"id": "vc022", "text": "start the app with you be corn", "expected": [{"start": 19, "end": 30, "entry_id": "v_uvicorn"}]}
+{"id": "vc023", "text": "the jenkin job is stuck again", "expected": [{"start": 4, "end": 10, "entry_id": "v_jenkins"}]}
+{"id": "vc024", "text": "the rough linter is very fast", "expected": [{"start": 4, "end": 9, "entry_id": "v_ruff_linter"}]}

@@ -1,0 +1,11 @@
+{
+  "source": "endpoint",
+  "app": "notepad",
+  "document_language": "plaintext",
+  "selection": "noncollapsed",
+  "selected_text": "selected \uFFFC input",
+  "before": "unrelated page controls\uFFFC",
+  "after": "\uFFFCunrelated page controls",
+  "before_edge": "contiguous",
+  "after_edge": "contiguous"
+}

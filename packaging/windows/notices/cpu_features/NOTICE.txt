@@ -1,0 +1,5 @@
+cpu_features at commit 8a494eb1e158ec2050e5f699a504fbc9b896a43b (Apache License
+2.0, see LICENSE), the CTranslate2 4.8.1 submodule, compiled into
+ctranslate2.dll. cpu_features has no NOTICE file at this commit.
+Source: https://github.com/google/cpu_features/tree/8a494eb1e158ec2050e5f699a504fbc9b896a43b
+(sources/third-party/cpu_features-8a494eb1e158ec2050e5f699a504fbc9b896a43b.tar.gz)

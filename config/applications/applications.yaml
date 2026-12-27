@@ -1,0 +1,61 @@
+schema_version: 1
+# Built-in application entries. The user can change, disable, or restore each
+# one in the Applications window; those changes live in their own file.
+#
+# match: every given part must match. `programs` are executable names without
+# ".exe"; `title_contains` texts are compared without case and kept exactly as
+# written (the leading space in " - Google Docs" is deliberate).
+# behaviors.typing: default (no preference), smart, or exact.
+# behaviors.cell_entry: a selected grid cell that reports itself read-only
+#   takes typing as a fresh entry that replaces the cell.
+# behaviors.docs_accessibility: built in only; checks that Google Docs exposes
+#   its document text.
+applications:
+  google_docs:
+    label: Google Docs
+    # Browser titles read "<name> - Google Docs - <browser>". Like the rest of
+    # the Docs check, this relies on the English title.
+    match:
+      programs: [chrome, msedge, brave, vivaldi, opera, chromium, firefox]
+      title_contains: [" - Google Docs"]
+    behaviors:
+      typing: default
+      cell_entry: false
+      docs_accessibility: true
+    note: >-
+      In Google Docs, turn on screen reader support (Ctrl+Alt+Z) and braille
+      support (Ctrl+Alt+H), both under Tools > Accessibility, so Voice Muffin
+      can read the document text. Braille support stays on for your Google
+      account.
+  google_sheets:
+    label: Google Sheets
+    match:
+      programs: [chrome, msedge, brave, vivaldi, opera, chromium, firefox]
+      title_contains: [" - Google Sheets"]
+    behaviors:
+      typing: default
+      cell_entry: true
+      docs_accessibility: false
+    note: >-
+      Select a cell and dictate: the text replaces the cell, as typing into it
+      does.
+  visual_studio:
+    label: Visual Studio
+    match:
+      programs: [devenv]
+      title_contains: []
+    behaviors:
+      typing: exact
+      cell_entry: false
+      docs_accessibility: false
+    note: ""
+  windows_terminal:
+    label: Windows Terminal
+    match:
+      programs: [windowsterminal]
+      title_contains: []
+    behaviors:
+      typing: exact
+      cell_entry: false
+      docs_accessibility: false
+    note: ""

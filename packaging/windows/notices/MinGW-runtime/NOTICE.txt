@@ -1,0 +1,8 @@
+Vosk 0.3.45 Windows DLLs match these official Debian packages byte-for-byte:
+https://deb.debian.org/debian/pool/main/g/gcc-mingw-w64/gcc-mingw-w64-x86-64-posix-runtime_10.2.1-6+24.2_amd64.deb
+Package SHA-256: 6fc89a235b799014ce6c7eea3cf86e5a0ed3760eddffad2c3553fa6c20010dd3
+libgcc_s_seh-1.dll and libstdc++-6.dll.
+https://deb.debian.org/debian/pool/main/m/mingw-w64/mingw-w64-x86-64-dev_8.0.0-1_all.deb
+Package SHA-256: 5c09e80ab53b44bfdebf87182ebe0241bfae8340ca3cfda2cc466ee0450cedd7
+libwinpthread-1.dll.
+The respective Debian source packages (gcc-10 10.2.1-6, gcc-mingw-w64 24.2, mingw-w64 8.0.0-1), their .dsc, upstream and Debian patch archives and file hashes are provided in sources/third-party. The source packages include license texts and build instructions.

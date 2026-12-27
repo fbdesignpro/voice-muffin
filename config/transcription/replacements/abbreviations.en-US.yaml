@@ -1,0 +1,17 @@
+schema_version: 1
+locale: en-US
+category: { id: abbreviations, label: Abbreviations }
+replacements:
+  et_cetera:
+    forms: ["et cetera", "etcetera"]
+    written: "etc."
+    capitalization: normal
+  exempli_gratia:
+    forms: ["e g", "eg", "e.g."]
+    written: "e.g."
+    capitalization: literal
+  id_est:
+    # Do not substitute "I eat": it is an ordinary English phrase.
+    forms: ["i e", "ie", "i.e."]
+    written: "i.e."
+    capitalization: literal

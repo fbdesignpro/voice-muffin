@@ -1,0 +1,26 @@
+schema_version: 1
+locale: en-US
+category: { id: spacing, label: Spacing }
+spoken_punctuation:
+  space:
+    spoken: ["space bar", "spacebar"]
+    output: " "
+    join_left: join
+    join_right: join
+  # Embedded line break, spoken mid-dictation like Dragon's "new line".
+  # join/join absorbs the spacing on both sides, so "hello new line world"
+  # renders "hello\nworld". Delivery realizes the line feed as an Enter key
+  # tap in every target, so it does whatever Enter does there -- including
+  # sending in a chat app and executing in a terminal. Deliberately not a
+  # sentence terminal: the following word is not auto-capitalized, matching
+  # Dragon's "new line" rather than its "new paragraph".
+  #
+  # "newline" is the same phrase after quality recognition collapses it to one
+  # token; without the alias the collapsed form falls through to plain dictation
+  # and types the word. Longest-match ordering keeps "new line" preferred when
+  # both tokens survive.
+  new_line:
+    spoken: ["new line", "newline"]
+    output: "\n"
+    join_left: join
+    join_right: join

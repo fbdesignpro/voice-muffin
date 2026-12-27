@@ -1,0 +1,117 @@
+# SPDX-FileCopyrightText: 2026 Francois Bertrand (fbdesignpro)
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    # Healthy runs finish in ~5 minutes; without this cap a post-suite hang
+    # (for example a leaked non-daemon thread) bills the 6-hour default.
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            python-version: "3.12"
+            mypy_platform: win32
+            expect_native: true
+          - os: ubuntu-latest
+            python-version: "3.12"
+            mypy_platform: linux
+            expect_native: false
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip "setuptools>=77.0.3"
+          python -m pip install -e .[dev]
+
+      - name: Build source and wheel artifacts
+        run: python -m build
+
+      - name: Install the built wheel
+        run: >-
+          python -c "from pathlib import Path; import subprocess, sys;
+          wheel, = Path('dist').glob('*.whl');
+          subprocess.check_call([sys.executable, '-m', 'pip', 'install',
+          '--force-reinstall', '--no-deps', str(wheel)])"
+
+      - name: Verify Windows native runtime and artifacts
+        if: matrix.expect_native
+        run: python .github/scripts/verify_m9_artifacts.py --expect-native
+
+      - name: Verify pure-Python runtime and artifacts
+        if: ${{ !matrix.expect_native }}
+        run: python .github/scripts/verify_m9_artifacts.py
+
+      - name: Verify native runtime/stub parity
+        if: matrix.expect_native
+        run: python -m mypy.stubtest voice_muffin.platform.windows._hooks_native
+
+      - name: Verify callback isolation from CPython
+        if: matrix.expect_native
+        run: python .github/scripts/verify_m10_callback_isolation.py
+
+      - name: Verify native stub visibility
+        run: >-
+          python -m mypy
+          --platform ${{ matrix.mypy_platform }}
+          --disallow-any-expr
+          -c "from typing import assert_type; from voice_muffin.platform.windows import
+          _hooks_native; handle = _hooks_native.create_pump(1);
+          assert_type(handle, _hooks_native.PumpHandle);
+          assert_type(_hooks_native.wait_ready(handle, 0), int);
+          assert_type(_hooks_native.counts(handle), dict[str, int])"
+
+      - name: Ruff
+        run: python -m ruff check .
+
+      - name: Mypy
+        run: python -m mypy src
+
+      - name: Pytest
+        run: python -m pytest
+
+  concurrency:
+    name: Concurrency / ${{ matrix.os }} / 20x
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .[dev]
+
+      - name: Repeat concurrency regressions
+        run: >-
+          python -m pytest -m concurrency
+          --repeat-concurrency=20 --repeat-scope=session -x
+          --timeout=30 --timeout-method=thread

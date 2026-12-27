@@ -1,0 +1,5 @@
+spdlog at commit 76fb40d95455f249bd70824ecfcae7a8f0930fa3 (MIT License, see
+LICENSE), the CTranslate2 4.8.1 submodule, compiled into ctranslate2.dll with
+its bundled {fmt} library (license in fmt.license.rst).
+Source: https://github.com/gabime/spdlog/tree/76fb40d95455f249bd70824ecfcae7a8f0930fa3
+(sources/third-party/spdlog-76fb40d95455f249bd70824ecfcae7a8f0930fa3.tar.gz)

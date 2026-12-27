@@ -1,0 +1,177 @@
+/* SPDX-FileCopyrightText: 2026 Francois Bertrand (fbdesignpro) */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+/* Use local system faces so reading and searching need no third-party requests. */
+:root {
+  --md-text-font: "Segoe UI", system-ui, sans-serif;
+  --md-code-font: "Cascadia Mono", Consolas, monospace;
+}
+
+body[data-md-color-scheme] {
+  --md-default-bg-color: #fffbf2;
+  --md-default-fg-color: #35221a;
+  --md-default-fg-color--light: #594237;
+  --md-default-fg-color--lighter: #816b5d;
+  --md-default-fg-color--lightest: #e8ddcb;
+  --md-primary-fg-color: #82401a;
+  --md-primary-bg-color: #fffaf3;
+  --md-typeset-color: #43332c;
+  --link: #833918;
+  --md-accent-fg-color: #6734ac;
+  --md-code-bg-color: #f3ecdd;
+  --md-code-fg-color: #492e20;
+  --surface: #fffefb;
+  --rule: #e4d8c4;
+  --ink: #35221a;
+  --highlight: #ffefca;
+}
+
+body[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #211b19;
+  --md-default-fg-color: #fff4e2;
+  --md-default-fg-color--light: #e5d7c8;
+  --md-default-fg-color--lighter: #c1b0a2;
+  --md-default-fg-color--lightest: #4e4038;
+  --md-primary-fg-color: #ffcf70;
+  --md-primary-bg-color: #35221a;
+  --md-typeset-color: #f2e7da;
+  --link: #ffcf70;
+  --md-accent-fg-color: #d9beff;
+  --md-code-bg-color: #43362f;
+  --md-code-fg-color: #fff1d9;
+  --surface: #2f2723;
+  --rule: #57483f;
+  --ink: #fff4e2;
+  --highlight: #47372b;
+}
+
+.md-header {
+  color: var(--ink);
+  background: var(--md-default-bg-color);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: none;
+}
+
+.md-header .md-logo img { height: 1.85rem; width: auto; }
+.md-header__title { font-weight: 800; letter-spacing: -.03em; }
+.md-search__button { border: 1px solid var(--rule); background: var(--surface); }
+.md-nav__link--active { font-weight: 700; }
+.md-nav .md-nav__link.md-nav__link--active {
+  color: var(--ink);
+  background-color: var(--highlight);
+}
+.md-typeset :is(h1,h2,h3) { color: var(--ink); letter-spacing: -.028em; font-weight: 750; }
+.md-typeset h1 { font-size: clamp(1.55rem, 6vw, 2rem); line-height: 1.12; margin-bottom: .7em; text-wrap: balance; }
+.md-typeset h2 { font-size: 1.27rem; margin-top: 1.65em; }
+.md-content .md-typeset a { color: var(--link); text-underline-offset: .15em; }
+.md-content .md-typeset a:hover { color: var(--md-accent-fg-color); }
+.md-typeset code { border-radius: .2rem; overflow-wrap: anywhere; }
+.md-typeset table:not([class]) { background: var(--surface); border-color: var(--rule); font-size: .74rem; }
+.md-typeset table:not([class]) th { background: var(--highlight); color: var(--ink); }
+.md-typeset table:not([class]) td { vertical-align: top; }
+.md-typeset table:not([class]) :is(th,td) { padding: .65rem .75rem; }
+.md-typeset table:not([class]) td:first-child { min-width: 7.5rem; }
+.md-typeset table:not([class]) code { font-size: .92em; }
+@media (max-width: 36rem) {
+  .md-typeset table:not([class]) :is(th,td) {
+    min-width: 0;
+    padding: .55rem .4rem;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset table:not([class]) td:first-child { min-width: 5rem; }
+  .md-typeset table:not([class]) th { white-space: nowrap; }
+}
+.md-typeset :focus-visible, .md-header :focus-visible {
+  outline: 3px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
+/* Keep the home page as ordinary linked Markdown when read on GitHub. */
+#voice-muffin-user-manual { text-align: center; }
+#voice-muffin-user-manual + p { margin: 0 auto; text-align: center; }
+#voice-muffin-user-manual + p a {
+  display: block;
+  max-width: 27rem;
+  margin: auto;
+  overflow: hidden;
+  border: 1.5px solid #35221a;
+  border-radius: .85rem;
+  background: #ffd06a;
+  color: #35221a;
+  box-shadow: 0 3px #35221a;
+  text-decoration: none;
+}
+#voice-muffin-user-manual + p a:is(:hover, :focus-visible) {
+  background: #ffdf93;
+  box-shadow: 0 3px #35221a, 0 0 0 .22rem var(--highlight);
+}
+#voice-muffin-user-manual + p img { display: block; width: 100%; }
+#voice-muffin-user-manual + p strong { display: block; padding: .42rem; }
+#voice-muffin-user-manual + p + p { text-align: center; text-wrap: balance; font-size: .76rem; margin: .8rem auto; }
+#voice-muffin-user-manual + p + p + p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  font-size: 0;
+  margin: .9rem 0 1.4rem;
+}
+#voice-muffin-user-manual + p + p + p a {
+  font-size: .78rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+#voice-muffin-user-manual + p + p + p a:first-child {
+  background: #ffd06a;
+  color: #35221a;
+  padding: .55rem .95rem;
+  border: 1.5px solid #35221a;
+  box-shadow: 0 2px #35221a;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+#voice-muffin-user-manual + p + p + p a:first-child:hover { background: #ffdf93; }
+
+#explore-the-manual + ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .7rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#explore-the-manual + ul li {
+  position: relative;
+  margin: 0;
+  padding: .95rem .9rem .95rem 3.65rem;
+  border-radius: .85rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  font-size: .72rem;
+  line-height: 1.5;
+}
+#explore-the-manual + ul li::before {
+  content: "";
+  position: absolute;
+  left: .85rem;
+  top: 1rem;
+  width: 2.15rem;
+  height: 2.15rem;
+  background: url(topics.svg) 0 0 / 600% 100%;
+}
+#explore-the-manual + ul li:nth-child(2)::before { background-position: 20% 0; }
+#explore-the-manual + ul li:nth-child(3)::before { background-position: 40% 0; }
+#explore-the-manual + ul li:nth-child(4)::before { background-position: 60% 0; }
+#explore-the-manual + ul li:nth-child(5)::before { background-position: 80% 0; }
+#explore-the-manual + ul li:nth-child(6)::before { background-position: 100% 0; }
+#explore-the-manual + ul a {
+  font-size: .87rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+#explore-the-manual + ul a::after { content: ""; position: absolute; inset: 0; }
+#explore-the-manual + ul li:is(:hover,:focus-within) {
+  border-color: var(--link);
+  box-shadow: 0 3px 0 var(--rule);
+}

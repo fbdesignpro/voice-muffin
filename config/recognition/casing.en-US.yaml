@@ -1,0 +1,32 @@
+schema_version: 1
+locale: en-US
+# Casefolded recognizer token -> display form. Every value must casefold back to
+# its key and keep the same character count, so a repair can only change case,
+# never the word itself. Recognizers that already emit cased text declare
+# emits_cased_text=true and never reach this table.
+#
+# The shipped baseline stays conservative: only forms whose capitalization is
+# unambiguous in ordinary English prose. Homographs such as "may", "march", and
+# "august" are deliberately absent. Add your own proper nouns here.
+entries:
+  i: I
+  i'm: I'm
+  i'll: I'll
+  i've: I've
+  i'd: I'd
+  monday: Monday
+  tuesday: Tuesday
+  wednesday: Wednesday
+  thursday: Thursday
+  friday: Friday
+  saturday: Saturday
+  sunday: Sunday
+  january: January
+  february: February
+  april: April
+  june: June
+  july: July
+  september: September
+  october: October
+  november: November
+  december: December

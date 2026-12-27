@@ -1,0 +1,18 @@
+{
+  "source": "execution_observation",
+  "endpoint_app": "windowsterminal",
+  "app": "code",
+  "document_language": "markdown",
+  "document_uri_present": true,
+  "focus_role": "edit",
+  "focus_editable": true,
+  "focus_password": false,
+  "selection": "collapsed",
+  "surrounding_available": true,
+  "syntax_language": "markdown",
+  "locale": "en-US",
+  "profile_id": "default",
+  "all_caps_on": true,
+  "no_space": true,
+  "explicit_literal": true
+}

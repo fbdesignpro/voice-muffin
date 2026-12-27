@@ -1,0 +1,536 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Francois Bertrand (fbdesignpro) -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Muffin • Voice command reference sheet</title>
+<style>
+  :root {
+    --ink: #35221a;
+    --muted: #684e3f;
+    --paper: #fffaed;
+    --butter: #ffda78;
+    --mint: #a7e6c8;
+    --peach: #ffbd9a;
+    --rule: #e7d9c3;
+    --row-gap: .12rem;
+    --group-gap: .55rem;
+    color: var(--ink);
+    background: #f4e9d4;
+    font: clamp(10px, min(.92vw, 1.84svh), 22px)/1.21 "Segoe UI", Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  * { box-sizing: border-box }
+  body { margin: 0 auto; background: var(--paper); border-radius: 1.3rem }
+  header, .mic, h2, footer, .pair, .steps { display: flex; align-items: center }
+  header { gap: .85rem; padding: 0 .35rem .8rem }
+  header img { width: 4.35rem; height: 4.35rem }
+  h1, h2, p, figure, dl, dd { margin: 0 }
+  h1, h2 { font-family: "Segoe UI", Arial, sans-serif; font-weight: 800; letter-spacing: -.04em; line-height: 1.1 }
+  h1 { font-size: 2.25rem }
+  .subtitle { font-size: 1.06rem; font-weight: 600; color: var(--muted) }
+  /* Required setup, so it must stand out from the command cards at every width. */
+  .setup { margin-left: auto; padding: .45rem 1rem .5rem; border: .2rem solid #f4631e; border-radius: .8rem; background: #fff; color: var(--ink) }
+  .setup strong { font-weight: 800 }
+  .setup > :first-child { display: block; font-size: 1.06rem; color: #b53c05 }
+  .mic { margin-left: auto; gap: .7rem; font-weight: 600 }
+  .wave { width: 1.4em; height: 1.4em; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round }
+  kbd { font: 700 .94em "Segoe UI", Arial, sans-serif; padding: .1em .42em; border: 1.4px solid; border-radius: .35em; box-shadow: 0 .13em var(--ink); background: #fff }
+  .keys { white-space: nowrap }
+  main { display: grid; grid-template-columns: repeat(3, 1fr); gap: .85rem }
+  .column {
+    background: #fffefa;
+    border: 1px solid var(--rule);
+    border-radius: 1rem;
+    padding: 1rem 1.05rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .7rem;
+  }
+  @media print, screen and (max-width: 699px) {
+    section + section { padding-top: .72rem; border-top: 1px solid var(--rule) }
+  }
+  h2 { gap: .5rem; font-size: 1.4rem; margin-bottom: .75rem }
+  h2 svg { width: 1.3em; height: 1.3em; background: var(--butter); border-radius: .38em; padding: .2em;
+    stroke: currentColor; fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round }
+  .column:nth-child(2) h2 svg { background: var(--mint) }
+  .column:last-child h2 svg { background: var(--peach) }
+  /* Each list groups related commands. Keep its rows together even in a taller card. */
+  dl { display: grid; row-gap: var(--row-gap) }
+  dl + dl { margin-top: var(--group-gap) }
+  dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: .28rem }
+  q { quotes: "“" "”"; font-weight: 700; color: var(--ink) }
+  mark { color: inherit; background: #c6e0ff; padding: 0 .12rem }
+  dd, p, figcaption { color: var(--muted) }
+  dd { text-align: right }
+  .or { color: #987661 }
+  .windows kbd { background: #fff2ce; border: 0; box-shadow: none; padding: 0 .18em; font-size: .95em }
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin-bottom: .65rem; text-align: center }
+  .pair { gap: .65rem; margin-bottom: .62rem; text-align: center; align-items: start }
+  .pair figure { flex: 1; min-width: 0 }
+  figure svg { width: 100%; display: block; color: var(--ink); fill: var(--ink); stroke-linejoin: round; stroke-linecap: round }
+  figcaption { margin-top: .32rem; font-size: .94rem }
+  figcaption > q, figcaption > span { display: block; color: var(--ink); font-size: 1.08em; margin-bottom: .06em }
+  .jump { background: #e5f8eb; border-radius: .7rem; margin: .55rem 0 .65rem; padding: .48rem .6rem .65rem }
+  .jump .words { margin: 0 auto; width: 93% }
+  .directions { display: grid; grid-template-columns: 1fr .78fr 1fr; text-align: center; gap: .5rem; color: var(--muted) }
+  .directions q { display: block; font-size: 1.22em }
+  .callout { position: relative; color: #155d4a; font: italic 700 .88rem "Segoe Print", "Segoe UI", sans-serif; line-height: 1.1;
+    white-space: nowrap; align-self: center; padding-top: .8rem; transform: rotate(-3deg) }
+  .callout svg { position: absolute; bottom: 50%; left: -14%; width: 128%; max-height: 1.48rem; stroke: #16715c; stroke-width: 2.4; fill: none }
+  .note { margin: .55rem 0; font-size: .96rem }
+  .scrolling, .symbols { margin-inline: -.35rem; padding: .35rem .42rem; border-radius: .55rem }
+  .scrolling { background: #e5f1ff; row-gap: .35rem }
+  .scrolling dt { flex: none }
+  .scrolling dt q { display: block }
+  .scrolling dd { color: #364e68; font-size: .95rem; text-wrap: balance }
+  .symbols { grid-template-columns: 1fr 1fr; column-gap: .5rem; background: #fff3e6 }
+  .symbols div { justify-content: start; align-items: center; gap: .45rem }
+  .symbols dd { order: -1; background: #ffd9b8; color: var(--ink); font: bold 1.12rem/1.34 Arial, sans-serif;
+    border-radius: .3rem; text-align: center; width: 1.6rem }
+  .sample { background: #fff0d9; text-align: center; border-radius: .65rem; padding: .55rem .3rem; margin-bottom: .6rem }
+  .sample q { display: block; margin-bottom: .25rem; text-wrap: balance }
+  .sample span { font-size: 1.1rem }
+  .sample em { font-weight: 800; font-style: normal; color: #91350e }
+  footer { background: var(--butter); margin-top: .8rem; padding: .72rem 1.15rem; gap: .7rem; border-radius: .8rem }
+  footer strong { font-size: 1.1rem }
+  .steps { gap: .5rem; margin-left: auto; white-space: nowrap }
+  /* A wide window has room for four groups across. Keep the same phrases in reading order for print and mobile. */
+  @media screen and (min-width: 700px) {
+    .column { display: contents }
+    .windows { grid-area: windows }
+    .overlays { grid-area: overlays }
+    .movement { grid-area: movement }
+    .punctuation { grid-area: punctuation }
+    .edits { grid-area: edits }
+    .pointer { grid-area: pointer }
+    .keyboard { grid-area: keyboard }
+    .change { grid-area: change }
+    .dictation { grid-area: dictation }
+    section {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+      background: #fffefa;
+      border: 1px solid var(--rule);
+      border-radius: .9rem;
+    }
+  }
+  @media screen and (min-width: 1024px) {
+    body {
+      /* Give taller windows more breathing room without stretching the command lists. */
+      --room: clamp(0rem, 9svh - 4.9rem, .6rem);
+      --row-gap: calc(.12rem + var(--room) * .08);
+      --edge-gap: calc(.45rem + var(--room) * .5);
+      display: flex;
+      flex-direction: column;
+      padding: calc(.45rem + var(--room)) .9rem;
+      max-width: 118rem;
+      min-height: min(100svh, 61.2rem);
+    }
+    header { padding-bottom: var(--edge-gap) }
+    header img { width: 3.7rem; height: 3.7rem }
+    h1 { font-size: 2.05rem }
+    main {
+      flex: 1;
+      gap: calc(.5rem + var(--room));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-areas:
+        "windows overlays movement punctuation"
+        "edits   pointer  change   dictation"
+        "edits   keyboard change   dictation";
+    }
+    section { padding: calc(.48rem + var(--room) * .65) .8rem }
+    .movement, .change, .edits { --group-gap: calc(1rem + var(--room) * .55) }
+    h2 { font-size: 1.34rem; margin-bottom: calc(.75rem + var(--room) * .4) }
+    .pointer, .keyboard { --group-gap: .32rem }
+    .pointer h2, .keyboard h2 { margin-bottom: calc(.45rem + var(--room) * .4) }
+    .scrolling { padding-block: .28rem; row-gap: .23rem }
+    .symbols { grid-template-columns: .94fr 1.06fr }
+    .note { margin: 0 0 .6rem }
+    .note:last-child { margin: .6rem 0 0 }
+    .change .note, .movement .jump { margin-bottom: var(--group-gap) }
+    .pair, .gallery { margin-bottom: calc(.45rem + var(--room) * .4) }
+    .gallery { gap: calc(.35rem + var(--room) * .35) .35rem }
+    .gallery svg { max-height: 4.25rem }
+    figcaption { margin-top: .18rem }
+    .pair svg { max-height: 6.5rem }
+    .jump { margin-top: 0 }
+    .jump .words { max-height: 4.7rem }
+    footer { margin-top: var(--edge-gap); padding: .36rem 1rem }
+  }
+  @media screen and (min-width: 700px) and (max-width: 1023px) {
+    :root { font-size: clamp(12px, 1.62vw, 16px) }
+    body { padding: 1rem; max-width: 62rem }
+    main {
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas:
+        "windows  overlays"
+        "movement punctuation"
+        "edits    pointer"
+        "edits    keyboard"
+        "change   dictation";
+    }
+    .setup { order: 1; flex-basis: 100%; margin: 0 }
+    footer { gap: .5rem; padding-inline: .7rem }
+    header, footer { flex-wrap: wrap }
+  }
+  @media screen and (max-width: 699px) {
+    :root { font-size: clamp(14px, 3.92vw, 17px) }
+    body { padding: .75rem; max-width: 34rem }
+    header, footer { flex-wrap: wrap }
+    h1 { font-size: 2rem }
+    .mic, .steps { margin: .25rem 0; flex-wrap: wrap; gap: .5rem }
+    .mic { font-size: .95rem }
+    .setup { flex-basis: 100%; margin: 0 }
+    main { grid-template-columns: 1fr }
+    .column { padding: .95rem }
+    .keys { display: block }
+    .symbols { font-size: .9rem; column-gap: .25rem; grid-template-columns: .94fr 1.06fr }
+    .symbols div { gap: .25rem }
+  }
+  @media screen and (max-width: 359px) {
+    .column { padding: .75rem }
+    dl:not(.symbols) div { flex-wrap: wrap; row-gap: 0 }
+    dl:not(.symbols) dd { margin-left: auto }
+    dl.scrolling > div { flex-wrap: nowrap; align-items: center }
+    .scrolling dd { font-size: .91rem }
+  }
+  @page { size: landscape; margin: .2in }
+  @media print {
+    :root { font-size: 12px; line-height: 1.2; background: var(--paper); --row-gap: .07rem; --group-gap: .38rem }
+    body { max-width: 85rem }
+    header { padding-bottom: .5rem }
+    header img { width: 3.8rem; height: 3.8rem }
+    .column { padding: .65rem 1rem; gap: .25rem }
+    h2 { margin-bottom: .36rem }
+    section + section { padding-top: .36rem }
+    .note, .jump { margin: .4rem 0 }
+    .overlays .note { margin-block: .24rem }
+    .overlays .note:last-child { margin-bottom: 0 }
+    .scrolling { padding-block: .2rem; row-gap: .15rem }
+    .pair, .gallery { gap: .3rem; margin-bottom: .35rem }
+    .gallery svg { max-height: 3.65rem }
+    .pair svg { max-height: 5.1rem }
+    figcaption { margin-top: .16rem }
+    footer { margin-top: .55rem; padding: .5rem 1rem }
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/muffin.png" alt="" width="256" height="256">
+  <div>
+    <h1>Voice Muffin</h1>
+    <p class="subtitle">Voice command reference sheet</p>
+  </div>
+  <p class="setup"><strong>Using Google Docs or Sheets?</strong>
+    In <strong>Tools → Accessibility</strong>, turn on <strong>screen reader</strong> and <strong>braille</strong> support.</p>
+  <div class="mic">
+    <svg class="wave" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-16v12m5-8v4"/></svg>
+    <q>Go to sleep</q> <span class="or">/</span> <q>Wake up</q>
+    <span class="keys">or &nbsp;<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd></span>
+  </div>
+</header>
+<main>
+  <div class="column">
+    <section class="windows">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v6"/></svg>Windows &amp; tabs</h2>
+      <div class="gallery">
+        <figure>
+          <svg viewBox="0 0 180 76" aria-hidden="true" stroke="currentColor" stroke-width="2.7">
+            <rect x="19" y="7" width="96" height="52" rx="7" fill="#c6d9ff" transform="rotate(-5 67 33)"/>
+            <rect x="27" y="11" width="100" height="54" rx="7" fill="#ffbd9a"/>
+            <rect x="47" y="18" width="115" height="55" rx="7"/>
+            <rect x="44" y="15" width="115" height="55" rx="7" fill="#fffdf6"/>
+            <path d="M44 36V22q0-7 7-7h101q7 0 7 7v14Z" fill="#a7e6c8"/>
+            <text x="53" y="30" font-size="14" font-weight="700" stroke="none">Notepad</text>
+            <path d="m141 22 7 7m0-7-7 7M55 46h85m-85 8h69m-69 8h40" stroke-width="2"/>
+          </svg>
+          <figcaption><q>Switch</q><kbd>Alt</kbd> + <kbd>Tab</kbd> · Last window</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 180 76" aria-hidden="true" stroke="currentColor" stroke-width="2.6">
+            <!-- Both tab examples start at Mail. Reuse the labels, frame and single-step arrow. -->
+            <defs>
+              <path id="hop" d="M35 20Q58 -4 81 20M69 20h13l-3-12" stroke-width="3.5" fill="none"/>
+              <rect id="browser" x="3" y="29" width="174" height="44" rx="7" fill="#d9e7ff"/>
+              <g id="tabs">
+                <path fill="#fffdf6" d="M3 61h174v5q0 7-7 7H10q-7 0-7-7Z"/>
+                <g font-size="14" font-weight="700" text-anchor="middle" stroke="none">
+                  <text x="31" y="50">Mail</text><text x="90" y="50">Docs</text><text x="148" y="50">Notes</text>
+                </g>
+              </g>
+            </defs>
+            <use href="#browser"/>
+            <path fill="#ffda78" d="M60 61V36q0-7 7-7h45q7 0 7 7v25Z"/>
+            <use href="#tabs"/>
+            <use href="#hop"/>
+          </svg>
+          <figcaption><q>Swap</q><kbd>Ctrl</kbd> + <kbd>Tab</kbd> · Next tab</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 180 76" aria-hidden="true" stroke="currentColor" stroke-width="2.6">
+            <defs>
+              <g id="window">
+                <rect x="3" y="30" width="50" height="40" rx="5" fill="#fffdf6"/>
+                <path d="M3 41v-6q0-5 5-5h40q5 0 5 5v6Z"/>
+              </g>
+            </defs>
+            <use href="#hop"/><use href="#hop" x="61"/>
+            <use href="#window" fill="#c6d9ff"/>
+            <use href="#window" x="61" fill="#ffbd9a"/>
+            <rect x="122" y="27" width="56" height="46" rx="8" fill="none" stroke="#e99f09" stroke-width="4"/>
+            <use href="#window" x="122" fill="#ffda78"/>
+            <g fill="none" stroke-width="2.2">
+              <rect x="15" y="48" width="26" height="15" rx="2"/>
+              <path d="m16 49 12 8 12-8M76 63l10-14 6 8 4-5 7 11ZM137 49h26m-26 6h26m-26 6h15"/>
+            </g>
+          </svg>
+          <figcaption><q>Switch two</q>Hold <kbd>Alt</kbd>, tap <kbd>Tab</kbd> twice</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 180 76" aria-hidden="true" stroke="currentColor" stroke-width="2.6">
+            <use href="#browser"/>
+            <path fill="#ffda78" d="M119 61V36q0-7 7-7h44q7 0 7 7v25Z"/>
+            <use href="#tabs"/>
+            <use href="#hop"/><use href="#hop" x="59"/>
+          </svg>
+          <figcaption><q>Swap two</q>Hold <kbd>Ctrl</kbd>, tap <kbd>Tab</kbd> twice</figcaption>
+        </figure>
+      </div>
+      <dl>
+        <div><dt><q>Re swap</q></dt><dd><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> · Previous tab</dd></div>
+        <div><dt><q>Re swap two</q></dt><dd>Hold <kbd>Ctrl</kbd> + <kbd>Shift</kbd>, tap <kbd>Tab</kbd> twice</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Switch to Notepad</q></dt><dd>Bring it to the front</dd></div>
+        <div><dt><q>Minimize window</q> <span class="or">/</span> <q>Maximize window</q></dt></div>
+        <div><dt><q>Restore window</q> <span class="or">/</span> <q>Close window</q></dt></div>
+      </dl>
+    </section>
+    <section class="overlays">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>Show &amp; Grid</h2>
+      <p class="note">Say <q>show</q> for buttons or <q>grid</q> for any spot. Wait for labels, then say the one you want.</p>
+      <div class="pair">
+        <figure>
+          <svg viewBox="0 0 180 88" aria-hidden="true">
+            <rect x="2" y="3" width="176" height="82" rx="8" stroke="currentColor" stroke-width="2.6" fill="#fff9ea"/>
+            <rect x="62" y="7" width="55" height="74" rx="5" fill="#ffda78"/>
+            <g stroke="currentColor" fill="none" stroke-width="2.6">
+              <path d="M32 37v19M22 46h20M78 43v-8h9l4 5h10v5M78 43v13h21l4-12H83l-5 12M137 35h17l5 5v16h-22ZM142 35v7h10v-7M142 56v-8h11v8"/>
+            </g>
+            <g font-size="14" text-anchor="middle" font-weight="700">
+              <text x="32" y="74">New</text><text x="90" y="74">Open</text><text x="148" y="74">Save</text>
+              <circle cx="32" cy="19" r="11"/><circle cx="90" cy="19" r="11"/><circle cx="148" cy="19" r="11"/>
+              <g fill="white"><text x="32" y="24">1</text><text x="90" y="24">2</text><text x="148" y="24">3</text></g>
+            </g>
+          </svg>
+          <figcaption><span><q>Show</q> → <q>Two</q></span>Click the Open button</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 180 88" aria-hidden="true">
+            <clipPath id="scene"><rect x="2" y="3" width="176" height="82" rx="8"/></clipPath>
+            <g clip-path="url(#scene)">
+              <rect width="180" height="88" fill="#b6dafa"/><circle cx="155" cy="34" r="14" fill="#ffdc7a"/>
+              <path fill="#aaa5de" d="M0 57 31 18l48 50H0Z"/>
+              <path fill="#8386c6" d="M31 80 106 19l40 36 20-10 14 6v36H31Z"/>
+              <path fill="#fffaf1" d="m85 36 21-17 20 18-13-4-7 5-7-8ZM21 31l10-13 11 12-8-1-3 3-4-5Z"/>
+              <path fill="#6cbfa4" d="M0 51Q32 39 70 64T180 57V88H0Z"/>
+              <path fill="#398578" d="M0 74Q41 56 79 73T180 69V88H0Z"/>
+              <g id="mark" stroke="#35221a" stroke-width="2.2">
+                <path d="M10 28h14M17 21v14"/><rect x="22" y="8" width="33" height="17" rx="4" stroke="none"/>
+              </g>
+              <use href="#mark" x="58" fill="#ffda78"/><use href="#mark" x="116"/>
+              <use href="#mark" y="40"/><use href="#mark" x="58" y="40"/><use href="#mark" x="116" y="40"/>
+              <g font-size="12" font-weight="700" fill="white" text-anchor="middle">
+                <text x="38" y="21">C11</text><text x="96" y="21" fill="#35221a">C12</text><text x="154" y="21">C13</text>
+                <text x="38" y="61">H11</text><text x="96" y="61">H12</text><text x="154" y="61">H13</text>
+              </g>
+            </g>
+            <rect x="2" y="3" width="176" height="82" rx="8" stroke="currentColor" stroke-width="2.6" fill="none"/>
+          </svg>
+          <figcaption><span><q>Grid</q> → <q>See twelve</q></span>Click the C12 crosshair</figcaption>
+        </figure>
+      </div>
+      <dl>
+        <div><dt><q>Show on</q> <span class="or">/</span> <q>Grid on</q></dt><dd>Keep labels open</dd></div>
+        <div><dt><q>Show off</q> <span class="or">/</span> <q>Grid off</q></dt><dd>Hide labels</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Right click two</q></dt><dd>Right-click control 2</dd></div>
+        <div><dt><q>Move see twelve</q></dt><dd>Point at C12</dd></div>
+        <div><dt><q>Left up see twelve</q></dt><dd>Shift grid, then click</dd></div>
+      </dl>
+      <p class="note">In Grid, aim with <q>left</q>, <q>right</q>, <q>up</q> or <q>down</q>. Each move halves the step on that axis.</p>
+    </section>
+    <section class="pointer">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 3 16 9-7 2-3 7Z"/></svg>Click &amp; scroll</h2>
+      <dl>
+        <div><dt><q>Click</q> <span class="or">/</span> <q>Double click</q> <span class="or">/</span> <q>Right click</q></dt></div>
+      </dl>
+      <dl class="scrolling">
+        <div><dt><q>Wheel down five</q></dt><dd>Five notches at the pointer</dd></div>
+        <div>
+          <dt><q>Scroll up</q> <q>Scroll down</q></dt>
+          <dd>Centers the pointer in the active window, then rolls the wheel.</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
+  <div class="column">
+    <section class="movement">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6m-3 0v18m-3 0h6M2 12h5m-3-3-3 3 3 3m13-3h5m-2-3 3 3-3 3"/></svg>Move the cursor</h2>
+      <figure class="jump">
+        <div class="directions">
+          <div><q>Law</q>One word left</div>
+          <div class="callout" aria-hidden="true">
+            <svg viewBox="0 0 130 26">
+              <path d="M39 24Q31 5 4 9m9-6L3 9l9 8M91 24Q99 5 126 9m-9-6 10 6-9 8"/>
+            </svg>
+            cool shortcuts
+          </div>
+          <div><q>Righty</q>One word right</div>
+        </div>
+        <svg viewBox="-4 0 317 59" class="words" role="img" aria-label="Start before coffee. Law lands before fresh. Righty lands before today.">
+          <g font-family="Consolas, monospace" font-size="21" font-weight="600">
+            <text x="2" y="50">Bring</text><text x="79" y="50">fresh</text>
+            <text x="155" y="50">coffee</text><text x="243" y="50">today</text>
+          </g>
+          <g stroke="currentColor" stroke-width="2.8" fill="none">
+            <path d="M146 24Q110 -11 76 22M76 12v11l11-1M158 24Q196 -11 240 22m-12 0 12 1-2-11"/>
+            <path stroke="#16715c" stroke-width="4" d="M152 30v25"/>
+          </g>
+        </svg>
+      </figure>
+      <dl>
+        <div><dt><q>Law two</q></dt><dd>or <q>left two words</q></dd></div>
+        <div><dt><q>Righty three</q></dt><dd>or <q>right three words</q></dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Left</q> <span class="or">/</span> <q>Right</q></dt><dd>One character</dd></div>
+        <div><dt><q>Up five</q> <span class="or">/</span> <q>Down five</q></dt><dd>Five lines</dd></div>
+        <div><dt><q>Home</q> <span class="or">/</span> <q>End</q></dt><dd>Line start or end</dd></div>
+        <div><dt><q>Page up</q> <span class="or">/</span> <q>Page down</q></dt><dd>One screen</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Cursor before coffee</q></dt><dd>Land just before it</dd></div>
+        <div><dt><q>Cursor after coffee</q></dt><dd>Land just after it</dd></div>
+      </dl>
+    </section>
+    <section class="edits">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 15 12-12 5 5-12 12-6 1Zm9-9 5 5M13 20h8"/></svg>Select &amp; edit</h2>
+      <dl>
+        <div><dt><q>Select coffee</q></dt><dd>Highlight <mark>coffee</mark></dd></div>
+        <div><dt><q>Shift left two words</q></dt><dd>Select two words back</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Select all</q> <span class="or">/</span> <q>Copy</q> <span class="or">/</span> <q>Cut</q> <span class="or">/</span> <q>Paste</q></dt></div>
+        <div><dt><q>Paste text only</q></dt><dd>Paste plain text</dd></div>
+        <div><dt><q>Undo</q> <span class="or">/</span> <q>Redo</q></dt><dd>Try <q>undo three</q></dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Back three</q></dt><dd>Backspace three times</dd></div>
+        <div><dt><q>Del two words</q></dt><dd>Delete two words ahead</dd></div>
+        <div><dt><q>Delete this line</q></dt><dd>Remove current line</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Bold</q> <span class="or">/</span> <q>Underline</q></dt><dd>Toggle formatting</dd></div>
+      </dl>
+    </section>
+    <section class="change">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6v-2h18v2M12 4v16m-4 0h8M3 13l2-2 2 2m-2-2v7m12-2 2 2 2-2m-2 2v-7"/></svg>Change “that”</h2>
+      <p class="note">“That” means your selection or the text you just dictated if the cursor is still beside it.</p>
+      <dl>
+        <div><dt><q>Select that</q></dt><dd>Highlight it</dd></div>
+        <div><dt><q>Correct that</q></dt><dd>Pick a better match</dd></div>
+        <div><dt><q>Scratch that</q></dt><dd>Delete it</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Quote that</q></dt><dd>"fresh coffee"</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Cap that</q></dt><dd>Fresh Coffee</dd></div>
+        <div><dt><q>All caps that</q></dt><dd>FRESH COFFEE</dd></div>
+        <div><dt><q>Lower that</q></dt><dd>fresh coffee</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <div class="column">
+    <section class="punctuation">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 13V6h6v7q0 5-6 6m0-6h6m4 0V6h6v7q0 5-6 6m0-6h6"/></svg>Punctuation</h2>
+      <div class="sample">
+        <q>Coffee open paren hot close paren</q>
+        <span>Coffee <em>(</em>hot<em>)</em></span>
+      </div>
+      <dl>
+        <div><dt><q>Open quote</q> <span class="or">/</span> <q>Close quote</q></dt><dd>"coffee"</dd></div>
+        <div><dt><q>Open paren</q> <span class="or">/</span> <q>Close paren</q></dt><dd>(coffee)</dd></div>
+        <div><dt><q>Open bracket</q> <span class="or">/</span> <q>Close bracket</q></dt><dd>[coffee]</dd></div>
+      </dl>
+      <dl class="symbols">
+        <div><dt><q>Comma</q></dt><dd>,</dd></div>
+        <div><dt><q>Period</q></dt><dd>.</dd></div>
+        <div><dt><q>Question mark</q></dt><dd>?</dd></div>
+        <div><dt><q>Exclamation mark</q></dt><dd>!</dd></div>
+        <div><dt><q>Colon</q></dt><dd>:</dd></div>
+        <div><dt><q>Semicolon</q></dt><dd>;</dd></div>
+        <div><dt><q>Hyphen</q></dt><dd>-</dd></div>
+        <div><dt><q>Underscore</q></dt><dd>_</dd></div>
+        <div><dt><q>Slash</q></dt><dd>/</dd></div>
+        <div><dt><q>Ampersand</q></dt><dd>&amp;</dd></div>
+        <div><dt><q>Percent sign</q></dt><dd>%</dd></div>
+        <div><dt><q>Dollar sign</q></dt><dd>$</dd></div>
+      </dl>
+      <p class="note">Use <q>dot</q> in <q>example dot com</q> and <q>period</q> at the end of a sentence.</p>
+    </section>
+    <section class="dictation">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 19 8 5l6 14m-10-5h8m9 5v-8m0 4a3 4 0 1 0 0 .1"/></svg>Dictate &amp; format</h2>
+      <dl>
+        <div><dt><q>Cap coffee</q></dt><dd>Coffee</dd></div>
+        <div><dt><q>All caps coffee</q></dt><dd>COFFEE</dd></div>
+        <div><dt><q>No caps coffee</q></dt><dd>coffee</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Caps on</q></dt><dd>Capitalize Each Word</dd></div>
+        <div><dt><q>All caps on</q></dt><dd>KEEP TYPING IN CAPS</dd></div>
+        <div><dt><q>Caps off</q></dt><dd>Return to normal</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>No space</q></dt><dd>Skip the next space</dd></div>
+        <div><dt><q>New line</q></dt><dd>Start a new line</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Numeral four</q></dt><dd>4</dd></div>
+        <div><dt><q>Literal twenty five</q></dt><dd>Twenty five</dd></div>
+        <div><dt><q>Acronym a t r</q></dt><dd>ATR</dd></div>
+      </dl>
+    </section>
+    <section class="keyboard">
+      <h2><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.1M10 9h.1M14 9h.1M18 9h.1M6 12h.1M10 12h.1M14 12h.1M18 12h.1M8 15h8"/></svg>Keyboard shortcuts</h2>
+      <dl>
+        <div><dt><q>Tab</q> <span class="or">/</span> <q>Shift tab</q></dt><dd>Next or previous field</dd></div>
+        <div><dt><q>Enter</q> <span class="or">/</span> <q>Space</q> <span class="or">/</span> <q>Escape</q></dt><dd>Press a key</dd></div>
+      </dl>
+      <dl>
+        <div><dt><q>Save doc</q> <span class="or">/</span> <q>Find</q></dt><dd>Ctrl + S or Ctrl + F</dd></div>
+        <div><dt><q>Press control shift s</q></dt><dd>Ctrl + Shift + S</dd></div>
+        <div><dt><q>Press at</q></dt><dd>@</dd></div>
+      </dl>
+    </section>
+  </div>
+</main>
+<footer>
+  <svg class="wave" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-16v12m5-8v4"/></svg>
+  <strong>Chain commands in one sentence</strong>
+  <span>Say <q>copy tab paste</q> to copy your selection into the next field.</span>
+  <div class="steps"><kbd>Ctrl + C</kbd> → <kbd>Tab</kbd> → <kbd>Ctrl + V</kbd></div>
+</footer>
+</body>
+</html>

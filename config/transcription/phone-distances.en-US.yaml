@@ -1,0 +1,76 @@
+schema_version: 1
+locale: en-US
+# How far apart two phones sound, for sound-alike corrections (M200). The
+# symbols are the phones the eSpeak provider emits for en-US. One table serves
+# the generator of sound-alikes.en-US.txt and the close-vocabulary pass of
+# `correct that`, so a shipped similarity and a run-time one mean the same.
+# Editing this file makes sound-alikes.en-US.txt stale: regenerate it with
+# python -m voice_muffin.devtools.prepare_sound_alikes.
+#
+# Cost of replacing one phone with another; unlisted pairs cost `default`.
+# Pairs are symmetric and each may appear once; every cost lies in (0, 1].
+substitution:
+  default: 1.0
+  groups:
+    - cost: 0.3   # voicing only
+      pairs: [[p, b], [t, d], [k, ɡ], [f, v], [s, z], [ʃ, ʒ], [tʃ, dʒ], [θ, ð]]
+    - cost: 0.3   # the same sound written with or without length, r-colour or syllabicity
+      pairs: [[əl, l], [n̩, n], [ɹ, r], [ææ, æ], [iːː, iː], [ɐɐ, ɐ], [ɚ, ɜː]]
+    - cost: 0.4   # neighbouring vowels
+      pairs:
+        - [ɪ, iː]
+        - [ɪ, i]
+        - [i, iː]
+        - [ɪ, ᵻ]
+        - [ᵻ, ə]
+        - [ə, ɪ]
+        - [ɛ, æ]
+        - [æ, ʌ]
+        - [æ, ɑː]
+        - [ɛ, ɪ]
+        - [ɛ, eɪ]
+        - [ɛ, ʌ]
+        - [ə, ʌ]
+        - [ə, ɐ]
+        - [ʌ, ɐ]
+        - [ʌ, ɑː]
+        - [ʌ, ʊ]
+        - [ɑː, ɔː]
+        - [ɔː, ɔ]
+        - [ɑː, ɔ]
+        - [ʊ, uː]
+        - [oʊ, ɔː]
+        - [ɚ, ə]
+        - [ɑːɹ, ɑː]
+        - [ɔːɹ, ɔː]
+        - [ɛɹ, ɛ]
+        - [ɪɹ, ɪ]
+        - [ɪɹ, iə]
+        - [ʊɹ, ʊ]
+        - [aɪɚ, aɪə]
+        - [aɪə, aɪ]
+    - cost: 0.5   # neighbouring consonants
+      pairs:
+        - [m, n]
+        - [n, ŋ]
+        - [θ, f]
+        - [ð, v]
+        - [θ, s]
+        - [ð, d]
+        - [ð, z]
+        - [ɾ, t]
+        - [ɾ, d]
+        - [s, ʃ]
+        - [z, ʒ]
+        - [tʃ, ʃ]
+        - [dʒ, ʒ]
+        - [b, v]
+        - [w, v]
+        - [t, θ]
+# Cost of a phone present on one side only. A phone in several classes takes
+# the cheapest that applies; `word_final` applies only to a phone inserted or
+# deleted after the end of the other sequence (an inflection: beat / beats).
+insertion:
+  default: 1.0
+  weak: {cost: 0.5, phones: [ə, ᵻ, ɐ, ʔ, h, ɾ]}
+  word_final: {cost: 0.6, phones: [t, d, s, z, ɪ]}

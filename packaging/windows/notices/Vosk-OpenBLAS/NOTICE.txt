@@ -1,0 +1,5 @@
+OpenBLAS 0.3.20 as built into Vosk 0.3.45's libvosk.dll (BSD 3-Clause, see LICENSE.txt),
+built with DYNAMIC_ARCH and TARGET=NEHALEM.
+Source: https://github.com/OpenMathLib/OpenBLAS/tree/v0.3.20
+(sources/third-party/OpenBLAS-0.3.20.tar.gz)
+Build recipe: https://github.com/alphacep/vosk-api/blob/v0.3.45/travis/Dockerfile.win

@@ -1,0 +1,90 @@
+# Voice Muffin homophone proposal extra words. Hand-authored.
+#
+# schema_version: 1
+# locale: en-US
+#
+# Forms the word-frequency list cannot supply. Its source splits every
+# contraction at the apostrophe, so none is listed, and the proposal would
+# never group its / it's or whose / who's. Read only by
+# voice_muffin.devtools.prepare_homophones, never at runtime.
+#
+# The standard contractions: the 'm, 's, 're, 've, 'd and 'll forms of the
+# personal, demonstrative and wh- words, let's, and the n't negations.
+# Entries are case-folded with ASCII apostrophes, one per line.
+i'm
+
+he's
+she's
+it's
+that's
+there's
+here's
+who's
+what's
+where's
+when's
+why's
+how's
+let's
+
+you're
+we're
+they're
+who're
+what're
+where're
+
+i've
+you've
+we've
+they've
+who've
+what've
+
+i'd
+you'd
+he'd
+she'd
+it'd
+we'd
+they'd
+who'd
+what'd
+where'd
+why'd
+how'd
+that'd
+there'd
+
+i'll
+you'll
+he'll
+she'll
+it'll
+we'll
+they'll
+who'll
+what'll
+that'll
+there'll
+
+isn't
+aren't
+wasn't
+weren't
+don't
+doesn't
+didn't
+haven't
+hasn't
+hadn't
+won't
+wouldn't
+can't
+couldn't
+shouldn't
+mustn't
+mightn't
+needn't
+shan't
+ain't

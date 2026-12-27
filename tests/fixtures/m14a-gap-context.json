@@ -1,0 +1,34 @@
+{
+  "snapshot_id": "m14a-gap",
+  "environment_generation": 14,
+  "capabilities": {
+    "can_select_text_range": true,
+    "can_move_caret_to_text": true
+  },
+  "active_window": "editor",
+  "catalog": [
+    {
+      "ref": {"backend": "fixture", "opaque_id": "editor"},
+      "app_name": "Editor",
+      "title": "M14A gap fixture",
+      "is_active": true,
+      "is_visible": true,
+      "z_order": 0
+    }
+  ],
+  "focus": {
+    "element_ref": {"backend": "fixture", "opaque_id": "text-control"},
+    "role": "edit",
+    "is_editable": true
+  },
+  "selection": {
+    "text": "get",
+    "is_collapsed": false,
+    "text_truncated": true
+  },
+  "surrounding_text": {
+    "before": "alpha tar",
+    "selected": "get",
+    "after": " phrase omega"
+  }
+}

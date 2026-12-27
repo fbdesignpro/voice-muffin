@@ -1,0 +1,23 @@
+schema_version: 1
+category: { id: selection, label: Selection }
+commands:
+  edit.select_text:
+    # The explicit text prefix keeps command-looking targets in a standalone selection.
+    spoken: ["select <phrase>", "select text <phrase>"]
+    slots: { phrase: { type: document_text } }
+    sequence_policy: single_only
+    risk: medium
+    auto_release: false
+    do: [ { select_text_range: phrase } ]
+  edit.cursor_before_text:
+    spoken: ["cursor before <phrase>", "cursor at <phrase>", "insert at <phrase>" , "insert before <phrase>" ]
+    slots: { phrase: { type: document_text } }
+    risk: medium
+    auto_release: false
+    do: [ { move_caret_to_text: { target: phrase, edge: before } } ]
+  edit.cursor_after_text:
+    spoken: ["cursor after <phrase>", "insert after <phrase>"]
+    slots: { phrase: { type: document_text } }
+    risk: medium
+    auto_release: false
+    do: [ { move_caret_to_text: { target: phrase, edge: after } } ]

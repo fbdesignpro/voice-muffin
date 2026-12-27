@@ -1,0 +1,72 @@
+# Python Bytecode and Caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Debug audio and event outputs
+debug_runs/*
+!debug_runs/.gitkeep
+
+# Downloaded speech models
+models/vosk/*
+!models/vosk/.gitkeep
+models/whisper/*
+!models/whisper/.gitkeep
+
+# Virtual Environments
+.venv/
+env/
+venv/
+
+# Environment Variable Files
+.env
+*.env
+
+# VS Code Settings
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+# ignore workspace temp files
+*.code-workspace.user
+
+# Data files and caches
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.csv
+*.parquet
+
+# Test output and coverage
+htmlcov/
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# PyInstaller and build artifacts
+.signing/
+signing.toml
+artifact-signing.json
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+!packaging/windows/VoiceMuffin.spec
+!packaging/windows/VoiceMuffinGPU.spec
+
+# Local icon artwork sources and the stock art licence
+docs/icon_src/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+

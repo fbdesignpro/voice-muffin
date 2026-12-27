@@ -1,0 +1,5 @@
+CLAPACK as built into Vosk 0.3.45's libvosk.dll (BSD-style license, see LICENSE.txt).
+Source: https://github.com/alphacep/clapack/tree/67d9d1aa7261a1a8b457af3f38ea974946935b02
+(sources/third-party/clapack-67d9d1aa7261a1a8b457af3f38ea974946935b02.tar.gz)
+The recipe pins the branch v3.2.1; 67d9d1a was its tip when the wheel was built.
+Build recipe: https://github.com/alphacep/vosk-api/blob/v0.3.45/travis/Dockerfile.win

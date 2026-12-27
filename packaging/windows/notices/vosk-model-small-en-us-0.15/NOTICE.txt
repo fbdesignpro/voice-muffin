@@ -1,0 +1,4 @@
+Vosk small US English model 0.15. Copyright 2020 Alpha Cephei Inc.
+Apache-2.0 per https://alphacephei.com/vosk/models
+Origin: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Original README accompanies the model tree.

@@ -1,0 +1,136 @@
+schema_version: 1
+category: { id: text, label: Text }
+commands:
+  # "That" means a standing readable selection first; otherwise it means the
+  # most recent dictation while its caret and target scope still verify.
+  text.select_that:
+    spoken: ["select that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - select_last_dictation: {}
+
+  text.correct_that:
+    spoken: ["correct that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - correct_last_dictation: {}
+
+  # "no caps that" and "all caps that" beat the same-prefix inline directives
+  # because closed commands resolve before directive prefixes.
+  text.cap_that:
+    spoken: ["cap that", "capitalize that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: cap }
+
+  text.upper_that:
+    spoken: ["upper that", "all caps that", "uppercase that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: upper }
+
+  text.lower_that:
+    spoken: ["lower that", "no caps that", "lowercase that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: lower }
+
+  text.quote_that:
+    spoken: ["quote that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: quote }
+
+  text.snake_that:
+    spoken: ["snake that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: snake }
+
+  text.kebab_that:
+    spoken: ["kebab that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: kebab }
+
+  text.camel_that:
+    spoken: ["camel that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: camel }
+
+  text.pascal_that:
+    spoken: ["pascal that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: pascal }
+
+  text.title_that:
+    spoken: ["title that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    do:
+      - transform_last_dictation: { transform: title }
+
+  text.delete_that:
+    spoken: ["delete that", "scratch that"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    risk: medium
+    do:
+      - delete_last_dictation: {}
+
+  text.spell:
+    spoken: ["spell <characters>"]
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    slots:
+      characters:
+        type: character_sequence
+        max_items: 64
+    do:
+      - insert_characters:
+          slot: characters
+          apply_persistent_caps: true
+
+  # All three forms share exact spelling without changing later dictation casing.
+  text.acronym:
+    spoken:
+      - "acronym <characters>"
+      - "spell all caps <characters>"
+      - "all caps spell <characters>"
+    auto_release: false
+    sequence_policy: single_only
+    window_precondition: true
+    slots:
+      characters:
+        type: character_sequence
+        max_items: 64
+    do:
+      - insert_characters:
+          slot: characters
+          apply_persistent_caps: false
+          all_caps: true

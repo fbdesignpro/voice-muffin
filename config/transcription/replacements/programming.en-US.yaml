@@ -1,0 +1,8 @@
+schema_version: 1
+locale: en-US
+category: { id: programming, label: Programming }
+replacements:
+  three_d:
+    forms: ["three d", "3 d", "3d"]
+    written: "3D"
+    capitalization: literal

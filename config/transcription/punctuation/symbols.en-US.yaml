@@ -1,0 +1,49 @@
+schema_version: 1
+locale: en-US
+category: { id: symbols, label: Symbols }
+spoken_punctuation:
+  dot:
+    spoken: ["dot"]
+    output: "."
+    join_left: join
+    join_right: join
+  slash:
+    spoken: ["slash"]
+    output: "/"
+    join_left: join
+    join_right: join
+  hyphen:
+    spoken: ["hyphen", "hiten", "hi shin", "hi Shen"]
+    output: "-"
+    join_left: join
+    join_right: join
+  underscore:
+    spoken: ["underscore", "under score"]
+    output: "_"
+    join_left: join
+    join_right: join
+  tilde:
+    spoken: ["tilde"]
+    output: "~"
+    join_left: policy
+    join_right: join
+  ampersand:
+    spoken: ["ampersand"]
+    output: "&"
+    join_left: policy
+    join_right: policy
+  pound_sign:
+    spoken: ["pound sign"]
+    output: "#"
+    join_left: policy
+    join_right: policy
+  percent_sign:
+    spoken: ["percent sign", "per cent sign"]
+    output: "%"
+    join_left: join
+    join_right: policy
+  dollar_sign:
+    spoken: ["dollar sign"]
+    output: "$"
+    join_left: policy
+    join_right: join

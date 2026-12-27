@@ -1,0 +1,11 @@
+{
+  "source": "endpoint",
+  "app": "notepad",
+  "document_language": "plaintext",
+  "selection": "noncollapsed",
+  "selected_text": "replace me",
+  "before": "Hello.",
+  "after": "again",
+  "before_edge": "gapped",
+  "after_edge": "contiguous"
+}

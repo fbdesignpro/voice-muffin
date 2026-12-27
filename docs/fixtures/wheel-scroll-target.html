@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Francois Bertrand (fbdesignpro) -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Voice Muffin - wheel scroll target</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 16px/1.5 system-ui, sans-serif;
+      color: #192b36; background: #f2f5f7; overflow: hidden; }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    p { margin: 8px 0 16px; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+      gap: 24px; height: calc(100vh - 160px); min-height: 220px; }
+    #pane { overflow-y: auto; border: 2px solid #47677b; background: white;
+      overscroll-behavior: contain; }
+    .row { padding: 10px 16px; border-bottom: 1px solid #dde5eb; }
+    .row:nth-child(even) { background: #ecf4fa; }
+    aside { overflow-y: auto; }
+    label, input { display: block; width: 100%; }
+    input { font: inherit; padding: 8px; margin: 6px 0 16px; }
+    button { font: inherit; padding: 8px 12px; cursor: pointer; }
+    pre { padding: 12px; background: #e3ebf0; white-space: pre-wrap;
+      overflow-wrap: anywhere; font: 14px/1.6 Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <h1>Voice Muffin: mouse-wheel scrolling</h1>
+  <p>Reset, then move the pointer over the left pane and say "wheel down/up",
+    or leave it elsewhere and say "scroll down/up" to center it first. The
+    field on the right should keep focus.</p>
+  <main>
+    <div id="pane" role="region" aria-label="Scrollable wheel target"></div>
+    <aside>
+      <label for="focus-target">Separate keyboard focus target</label>
+      <input id="focus-target" value="Voice Muffin wheel target" autocomplete="off">
+      <button id="reset" type="button">Reset and focus field</button>
+      <p>Page Down acts on the field, not the left pane. The page itself cannot scroll.</p>
+      <h2>Browser evidence</h2>
+      <pre id="evidence" aria-live="off"></pre>
+      <p>Only observe scroll direction and a positive wheel-event count here.
+        Browsers may coalesce events or scale deltas; these are not native notch counts.</p>
+    </aside>
+  </main>
+  <script>
+    const pane = document.querySelector('#pane');
+    const field = document.querySelector('#focus-target');
+    const evidence = document.querySelector('#evidence');
+    let wheelEvents = 0, pointerDowns = 0, lastKey = 'none', lastWheel = 'none';
+    let initialScrollTop = 0;
+
+    for (let index = 1; index <= 200; index++) {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.textContent = 'Scrollable row ' + String(index).padStart(3, '0');
+      pane.append(row);
+    }
+
+    function renderEvidence() {
+      evidence.textContent = [
+        'Initial scroll top: ' + initialScrollTop,
+        'Scroll top: ' + Math.round(pane.scrollTop),
+        'Wheel events: ' + wheelEvents,
+        'Last wheel: ' + lastWheel,
+        'Pointer-downs: ' + pointerDowns,
+        'Last key: ' + lastKey,
+        'Focus: ' + (document.activeElement.id || document.activeElement.tagName),
+        'Field text: ' + field.value,
+      ].join('\n');
+    }
+
+    function resetFixture() {
+      wheelEvents = 0;
+      pointerDowns = 0;
+      lastKey = 'none';
+      lastWheel = 'none';
+      // Start away from both boundaries so either wheel direction has room to scroll.
+      pane.scrollTop = Math.floor((pane.scrollHeight - pane.clientHeight) / 2);
+      initialScrollTop = Math.round(pane.scrollTop);
+      field.value = 'Voice Muffin wheel target';
+      field.focus({preventScroll: true});
+      field.setSelectionRange(field.value.length, field.value.length);
+      renderEvidence();
+    }
+
+    document.querySelector('#reset').addEventListener('click', resetFixture);
+    pane.addEventListener('scroll', renderEvidence);
+    document.addEventListener('focusin', renderEvidence);
+    document.addEventListener('input', renderEvidence);
+    document.addEventListener('pointerdown', () => {
+      pointerDowns++;
+      renderEvidence();
+    }, {capture: true});
+    document.addEventListener('keydown', event => {
+      lastKey = event.key;
+      renderEvidence();
+    }, {capture: true});
+    // Observe only: never cancel wheel input or scroll programmatically in this listener.
+    document.addEventListener('wheel', event => {
+      wheelEvents++;
+      const target = event.target instanceof Element && event.target.closest('#pane')
+        ? 'pane' : 'outside-pane';
+      lastWheel = 'deltaX=' + event.deltaX + ' deltaY=' + event.deltaY
+        + ' deltaMode=' + event.deltaMode + ' target=' + target;
+      renderEvidence();
+    }, {capture: true, passive: true});
+    resetFixture();
+  </script>
+</body>
+</html>

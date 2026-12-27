@@ -1,0 +1,2 @@
+Velopack Python SDK and Windows tools, 1.2.161 (MIT).
+Source: https://github.com/velopack/velopack/tree/1.2.161

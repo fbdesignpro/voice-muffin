@@ -1,0 +1,57 @@
+[project]
+site_name = "Voice Muffin"
+copyright = "Copyright © 2026 Francois Bertrand (fbdesignpro)"
+site_description = "The Voice Muffin manual for Windows. Learn voice commands, dictation and hands-free mouse control."
+site_url = "https://fbdesignpro.github.io/voice-muffin/"
+docs_dir = "manual"
+site_dir = "build/manual"
+extra_css = ["assets/manual.css"]
+nav = [
+  { "User manual" = "index.md" },
+  { "Getting started" = "start.md" },
+  { "Everyday use" = [
+    { "Dictation" = "dictation.md" },
+    { "Editing and corrections" = "editing.md" },
+    { "Windows and tabs" = "windows.md" },
+    { "Mouse, Show and Grid" = "mouse.md" },
+  ] },
+  { "Command reference" = "commands.md" },
+  { "Personalize" = [
+    { "Macros, vocabulary and apps" = "customize.md" },
+    { "Settings and performance" = "settings.md" },
+  ] },
+  { "Privacy and local data" = "privacy.md" },
+  { "Troubleshooting" = "troubleshooting.md" },
+]
+
+[project.theme]
+logo = "assets/muffin.png"
+favicon = "assets/muffin.png"
+font = false
+features = ["navigation.footer", "navigation.top", "search.highlight", "toc.follow"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.validation]
+invalid_links = true
+invalid_link_anchors = true
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/fbdesignpro/voice-muffin"
+name = "Voice Muffin on GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/discord"
+link = "https://discord.gg/fbg5M6WEUu"
+name = "Join the community"

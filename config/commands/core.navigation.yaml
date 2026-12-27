@@ -1,0 +1,177 @@
+schema_version: 1
+category: { id: navigation, label: Navigation }
+slot_defaults:
+  n: { type: integer, min: 1, max: 99, default: 1 }
+commands:
+  # Commands explicitly carrying sequence_policy have audited, self-contained
+  # key actions. All other entries stay single_only.
+  core.navigation.modified:
+    # One restricted chord slot covers ctrl, shift, and ctrl+shift against every
+    # caret/page navigation key, so the 24 combinations need no separate entries.
+    # The restrictions keep bare keys and other modifiers (for example "alt up")
+    # with the literal commands that already own them.
+    spoken: ["<chord> [<n>]"]
+    slots:
+      chord:
+        type: key_chord
+        allowed_keys: [up, down, left, right, home, end, pgup, pgdown]
+        allowed_modifiers: [ctrl, shift]
+        require_modifier: true
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: "{chord}", repeat: "{n}", interval_ms: 20 } } ]
+  core.navigation.up:
+    spoken: ["up [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: up, repeat: "{n}", interval_ms: 30 } } ]
+  core.navigation.down:
+    spoken: ["down [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: down, repeat: "{n}", interval_ms: 30 } } ]
+  core.navigation.left:
+    spoken: ["left [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: left, repeat: "{n}", interval_ms: 30 } } ]
+  core.navigation.right:
+    spoken: ["right [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: right, repeat: "{n}", interval_ms: 30 } } ]
+  core.navigation.page_up:
+    spoken: ["page up [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: pgup, repeat: "{n}", interval_ms: 20 } } ]
+  core.navigation.page_down:
+    spoken: ["page down [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: pgdown, repeat: "{n}", interval_ms: 20 } } ]
+  core.navigation.wheel_up:
+    spoken: ["wheel up [<n>]"]
+    # Wheel defaults are local overrides; keyboard navigation still defaults to one.
+    slots:
+      n: { type: integer, min: 1, max: 99, default: 3 }
+    auto_release: false
+    do: [ { wheel: { direction: up, notches: "{n}" } } ]
+  core.navigation.wheel_up_full:
+    # "full" is the largest count a wheel action accepts (MAX_MOUSE_WHEEL_NOTCHES).
+    spoken: ["wheel up full"]
+    auto_release: false
+    do: [ { wheel: { direction: up, notches: 99 } } ]
+  core.navigation.wheel_down:
+    spoken: ["wheel down [<n>]"]
+    slots:
+      n: { type: integer, min: 1, max: 99, default: 3 }
+    # Like click, preserve held modifiers and keep wheel input single_only.
+    auto_release: false
+    do: [ { wheel: { direction: down, notches: "{n}" } } ]
+  core.navigation.wheel_down_full:
+    spoken: ["wheel down full"]
+    auto_release: false
+    do: [ { wheel: { direction: down, notches: 99 } } ]
+  core.navigation.scroll_up:
+    spoken: ["scroll up [<n>]"]
+    slots:
+      n: { type: integer, min: 1, max: 99, default: 3 }
+    # Resolve the foreground at execution time so a focus change retargets scrolling.
+    window_precondition: false
+    auto_release: false
+    do: [ { wheel: { direction: up, notches: "{n}", pointer_target: active_window_center } } ]
+  core.navigation.scroll_up_full:
+    spoken: ["scroll up full"]
+    window_precondition: false
+    auto_release: false
+    do: [ { wheel: { direction: up, notches: 99, pointer_target: active_window_center } } ]
+  core.navigation.scroll_down:
+    spoken: ["scroll down [<n>]"]
+    slots:
+      n: { type: integer, min: 1, max: 99, default: 3 }
+    window_precondition: false
+    auto_release: false
+    do: [ { wheel: { direction: down, notches: "{n}", pointer_target: active_window_center } } ]
+  core.navigation.scroll_down_full:
+    spoken: ["scroll down full"]
+    window_precondition: false
+    auto_release: false
+    do: [ { wheel: { direction: down, notches: 99, pointer_target: active_window_center } } ]
+  core.navigation.word_left:
+    spoken: ["law [<n>]", "left [<n>] (word | words)"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-left, repeat: "{n}" } } ]
+  core.navigation.word_right:
+    spoken: ["righty [<n>]", "right [<n>] (word | words)"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-right, repeat: "{n}" } } ]
+  core.navigation.select_words_left:
+    # Keep word selection self-contained; persistent "hold shift" cannot safely
+    # participate in an utterance program.
+    spoken: ["shift left [<n>] (word | words)"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: cs-left, repeat: "{n}" } } ]
+  core.navigation.select_words_right:
+    spoken: ["shift right [<n>] (word | words)"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: cs-right, repeat: "{n}" } } ]
+  core.navigation.home:
+    spoken: ["home"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: home } } ]
+  core.navigation.end:
+    spoken: ["end", "endo"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: end } } ]
+  core.navigation.escape:
+    spoken: ["escape"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: escape } } ]
+  core.navigation.save_doc:
+    spoken: ["save doc"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-s } } ]
+  core.navigation.file_open:
+    spoken: ["file open"]
+    auto_release: false
+    do:
+      - { key: { chord: a-f } }
+      - { pause: { ms: 50 } }
+      - { key: { chord: o } }
+  core.navigation.alt_up:
+    spoken: ["alt up"]
+    auto_release: false
+    do: [ { key: { chord: a-up } } ]
+  core.navigation.switch:
+    spoken: ["switch [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: a-tab, repeat: "{n}", interval_ms: 150 } } ]
+  core.navigation.reswap:
+    spoken: ["re swap [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: cs-tab, repeat: "{n}", interval_ms: 100 } } ]
+  core.navigation.swap:
+    spoken: ["swap [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-tab, repeat: "{n}", interval_ms: 50 } } ]
+  core.navigation.go_to_line:
+    spoken: ["go to <n>"]
+    auto_release: false
+    do:
+      - { key: { chord: c-g } }
+      - { pause: { ms: 500 } }
+      - { text: "{n}" }
+      - { pause: { ms: 500 } }
+      - { key: { chord: enter } }

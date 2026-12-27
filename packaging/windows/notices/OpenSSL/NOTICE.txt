@@ -1,0 +1,4 @@
+OpenSSL 3.0.15 (libssl and libcrypto supplied by CPython 3.12.9)
+Copyright 1998-2024 The OpenSSL Project Authors.
+https://github.com/openssl/openssl/tree/openssl-3.0.15
+The Apache License 2.0 text is included in ../CPython-3.12.9/LICENSE.txt.

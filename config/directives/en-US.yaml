@@ -1,0 +1,118 @@
+schema_version: 1
+locale: en-US
+homophones:
+  en-US:
+    know: "no"
+
+transcription_directives:
+  initial_cap_next:
+    spoken:
+      en-US:
+        - cap
+    axis: capitalization
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: set_next_token_case
+      value: capitalized
+
+  initial_caps_on:
+    spoken:
+      en-US:
+        - caps on
+    axis: capitalization
+    lifetime: persistent
+    inline: true
+    effect:
+      kind: set_persistent_caps
+      value: initial
+
+  all_caps_next:
+    spoken:
+      en-US:
+        - all caps
+    axis: capitalization
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: set_next_token_case
+      value: upper
+
+  all_caps_on:
+    spoken:
+      en-US:
+        - all caps on
+    axis: capitalization
+    lifetime: persistent
+    inline: true
+    effect:
+      kind: set_persistent_caps
+      value: upper
+
+  no_caps_next:
+    spoken:
+      en-US:
+        - no caps
+    axis: capitalization
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: set_next_token_case
+      value: lower
+
+  no_caps_on:
+    spoken:
+      en-US:
+        - no caps on
+    axis: capitalization
+    lifetime: persistent
+    inline: true
+    effect:
+      kind: set_persistent_caps
+      value: lower
+
+  caps_off:
+    spoken:
+      en-US:
+        - caps off
+        - all caps off
+        - no caps off
+    axis: capitalization
+    lifetime: persistent
+    inline: true
+    effect:
+      kind: set_persistent_caps
+      value: normal
+
+  no_space:
+    spoken:
+      en-US:
+        - no space
+        # Fast-General commonly transcribes "no space" as "now space".
+        - now space
+    axis: spacing
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: suppress_next_boundary
+
+  numeral_next:
+    spoken:
+      en-US:
+        - numeral
+    axis: numbers
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: set_next_number_style
+      value: digits
+
+  literal_next:
+    spoken:
+      en-US:
+        - literal
+    axis: literals
+    lifetime: one_shot
+    inline: true
+    effect:
+      kind: set_literal_next

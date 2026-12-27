@@ -1,0 +1,8 @@
+OpenFST as built into Vosk 0.3.45's libvosk.dll (Apache License 2.0; COPYING is
+LICENSE.txt, full text in APACHE-2.0.txt). Configured as FST version 1.8.0.
+Source: https://github.com/alphacep/openfst/tree/7dfd808194105162f20084bb4d8e4ee4b65266d5
+(sources/third-party/openfst-7dfd808194105162f20084bb4d8e4ee4b65266d5.tar.gz)
+The recipe clones master without a pinned revision. master had no commits between
+2021-02-07 (7dfd808) and 2024-08-23, so the December 2022 wheel was built from
+this commit. The binary itself holds no OpenFST version marker.
+Build recipe: https://github.com/alphacep/vosk-api/blob/v0.3.45/travis/Dockerfile.win

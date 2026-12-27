@@ -1,0 +1,4 @@
+Vosk API 0.3.45, Apache License 2.0.
+Upstream COPYING: https://github.com/alphacep/vosk-api/blob/v0.3.45/COPYING
+Upstream COPYING SHA-256: bb618af833c817ab01c1564bd3ec75ba4b4f9cf30910a4a2168e30a674ee8cc6
+This is the Vosk API license; the model has a separate notice. Native library dependencies retain their own license terms.

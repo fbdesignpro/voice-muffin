@@ -1,0 +1,10 @@
+{
+  "source": "endpoint",
+  "app": "notepad",
+  "document_language": "plaintext",
+  "selection": "collapsed",
+  "before": "unrelated page controls\uFFFC",
+  "after": "\n\uFFFCunrelated page controls",
+  "before_edge": "contiguous",
+  "after_edge": "contiguous"
+}

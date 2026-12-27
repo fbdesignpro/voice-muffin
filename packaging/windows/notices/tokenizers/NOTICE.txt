@@ -1,0 +1,4 @@
+Tokenizers 0.23.1, Apache License 2.0.
+Upstream license: https://github.com/huggingface/tokenizers/blob/v0.23.1/LICENSE
+Upstream license SHA-256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+This is the tokenizers library, not the bundled Whisper model.

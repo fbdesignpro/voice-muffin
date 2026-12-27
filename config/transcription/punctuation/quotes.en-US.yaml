@@ -1,0 +1,14 @@
+schema_version: 1
+locale: en-US
+category: { id: quotes, label: Quotes }
+spoken_punctuation:
+  open_quote:
+    spoken: ["open quote", "opened quote", "open court", "open called", "open code", "often caught", "open clue"]
+    output: "\""
+    join_left: policy
+    join_right: join
+  close_quote:
+    spoken: ["close quote", "closed quote", "clothes quote", "close code"]
+    output: "\""
+    join_left: join
+    join_right: policy

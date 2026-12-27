@@ -1,0 +1,164 @@
+[project]
+name = "voice-muffin"
+authors = [{ name = "Francois Bertrand" }]
+dynamic = ["version"]
+description = "Local-first voice control with declarative command packs"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = [
+  "customtkinter>=5.2",
+  "Pillow>=10",
+  "pystray>=0.19",
+  "sounddevice>=0.5.0",
+  "webrtcvad-wheels>=2.0.14",
+  "vosk>=0.3.45",
+  "pydantic>=2.0",
+  "PyYAML>=6.0",
+  "rich>=13.0",
+  "typer>=0.12",
+  "phonemizer==3.3.0",
+  "rapidfuzz>=3.14,<4",
+  "regex>=2024.11.6",
+  # Style-preserving edits of the personal settings.toml (M138).
+  "tomlkit>=0.13",
+  "comtypes>=1.4; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+whisper = [
+  "faster-whisper>=1.1",
+]
+# Source only. The pinned Windows Whisper path needs cuBLAS, not full cuDNN.
+whisper-cuda = [
+  "faster-whisper==1.2.1",
+  "ctranslate2==4.8.1",
+  "nvidia-cublas-cu12==12.9.2.10",
+]
+release = [
+  "velopack==1.2.161",
+  "pyinstaller==6.22.2",
+  "pyinstaller-hooks-contrib==2026.6",
+  # Release-specific pins match the reviewed native inputs and corresponding sources.
+  "faster-whisper==1.2.1",
+  "ctranslate2==4.8.1",
+  "tokenizers==0.23.1",
+  "vosk==0.3.45",
+  "sounddevice==0.5.5",
+  "certifi==2026.6.17",
+  "pystray==0.19.5",
+  "tqdm==4.68.3",
+  "tomlkit==0.15.3",
+]
+dev = [
+  "build>=1.2",
+  "setuptools>=77.0.3",
+  "pytest>=8.0",
+  "pytest-repeat>=0.9",
+  "pytest-timeout>=2.3",
+  "ruff>=0.16",
+  "mypy>=1.10",
+]
+
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+# Maintainers set the source version before tagging a release.
+version = { attr = "voice_muffin.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+voice_muffin = ["py.typed", "probe.pcm"]
+"voice_muffin.platform.windows" = ["_hooks_native.pyi"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "concurrency: deterministic concurrency and lifecycle race regressions",
+  "model: requires the configured local speech-recognition model",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# Voice Muffin exposes runtime-visible typing aliases and generic classes as
+# part of its public contracts. PEP 695 changes their runtime representation,
+# so that migration requires a dedicated compatibility review.
+ignore = ["UP040", "UP046", "UP047"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Typer intentionally declares CLI metadata through evaluated defaults. The
+# other entries are frozen value objects, so sharing a default instance cannot
+# leak mutation between calls.
+extend-immutable-calls = [
+  "typer.Argument",
+  "typer.Option",
+  "voice_muffin.commands.model.ActionPreconditions",
+  "voice_muffin.context.model.CapabilityReport",
+  "voice_muffin.context.model.ContextQuality",
+  "voice_muffin.core.config.ActionsConfig",
+  "voice_muffin.core.config.ContextConfig",
+  "voice_muffin.core.config.SensitiveDebugPolicy",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# These modules are exception-translation boundaries around plugins, worker
+# threads, OS APIs, or optional diagnostics. They intentionally catch arbitrary
+# provider exceptions and convert them to typed outcomes or bounded evidence.
+"src/voice_muffin/commands/resolver.py" = ["BLE001"]
+"src/voice_muffin/context/capture_service.py" = ["BLE001"]
+"src/voice_muffin/context/prefetch.py" = ["BLE001"]
+"src/voice_muffin/runtime/context_status_sampler.py" = ["BLE001"]
+"src/voice_muffin/lexicon/proposal_worker.py" = ["BLE001"]
+"src/voice_muffin/lexicon/corrections_store.py" = ["BLE001"]
+"src/voice_muffin/context/state_store.py" = ["BLE001"]
+"src/voice_muffin/devtools/_ia2.py" = ["BLE001"]
+"src/voice_muffin/devtools/inspect_uia.py" = ["BLE001"]
+"src/voice_muffin/devtools/inspect_show_targets.py" = ["BLE001"]
+"src/voice_muffin/devtools/show_context.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/activation.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/context_capture.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/executor.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/hooks.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/semantic_keyboard.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/semantic_runner.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/semantic_text.py" = ["BLE001"]
+"src/voice_muffin/platform/show_targets.py" = ["BLE001"]
+"src/voice_muffin/platform/show_hints.py" = ["BLE001"]
+"src/voice_muffin/platform/grid.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/show_hints.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/show_targets.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/uia.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/window_catalog.py" = ["BLE001"]
+"src/voice_muffin/platform/windows/window_state.py" = ["BLE001"]
+"src/voice_muffin/recognition/quality_manager.py" = ["BLE001"]
+"src/voice_muffin/recognition/quality_whisper.py" = ["BLE001"]
+"src/voice_muffin/recognition/streaming.py" = ["BLE001"]
+"src/voice_muffin/runtime/session.py" = ["BLE001"]
+"src/voice_muffin/runtime/show_controller.py" = ["BLE001"]
+"src/voice_muffin/runtime/grid_controller.py" = ["BLE001"]
+# ctypes builds the union layout from the `_fields_` class attribute, so it
+# cannot be a ClassVar annotation or an instance attribute. Ruff versions
+# disagree on whether ctypes.Union subclasses are exempt from RUF012, so newer
+# ones report an inline `noqa` here as unused (RUF100); ignore the rule for the
+# module instead.
+"src/voice_muffin/platform/windows/keyboard.py" = ["RUF012"]
+# These concurrency tests must retain BaseException from worker threads so the
+# main test thread can report every failure deterministically.
+"tests/test_session_context.py" = ["BLE001"]
+"tests/test_windows_hooks.py" = ["BLE001"]
+"tests/test_windows_hooks_native.py" = ["BLE001"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true

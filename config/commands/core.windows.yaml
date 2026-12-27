@@ -1,0 +1,42 @@
+schema_version: 1
+category: { id: windows, label: Windows }
+commands:
+  window.remember_application:
+    spoken: ["remember application name"]
+    risk: low
+    sequence_policy: single_only
+    auto_release: false
+    window_precondition: false
+    do: [ { remember_application: {} } ]
+  window.close:
+    spoken: ["close window"]
+    risk: high
+    sequence_policy: single_only
+    auto_release: true
+    window_precondition: true
+    do: [ { key: { chord: a-f4 } } ]
+  window.maximize:
+    spoken: ["maximize window"]
+    risk: medium
+    auto_release: false
+    window_precondition: true
+    do: [ { set_window_state: maximize } ]
+  window.minimize:
+    spoken: ["minimize window"]
+    risk: medium
+    auto_release: false
+    window_precondition: true
+    do: [ { set_window_state: minimize } ]
+  window.restore:
+    spoken: ["restore window"]
+    risk: medium
+    auto_release: false
+    window_precondition: true
+    do: [ { set_window_state: restore } ]
+  window.switch_to:
+    spoken: ["switch to <target>", "switched <target>", "switch two <target>"]
+    slots: { target: { type: open_window } }
+    risk: medium
+    window_precondition: false
+    auto_release: false
+    do: [ { activate_window: target } ]

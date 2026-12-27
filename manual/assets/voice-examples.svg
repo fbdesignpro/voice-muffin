@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220"
+     font-family="Segoe UI, Arial, sans-serif" color="#38241d" fill="currentColor"
+     stroke-linecap="round" stroke-linejoin="round">
+  <title>Dictate, scroll, click a numbered button or chain spreadsheet commands by voice</title>
+  <rect width="900" height="220" rx="20" fill="#fff6df"/>
+
+  <!-- Headset mascot from the Voice Muffin website. -->
+  <g transform="translate(249 0) scale(.39)" fill="none">
+    <defs>
+      <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.6" fill="#e69047"/></pattern>
+      <path id="spark" d="M0-22 Q3-3 19 0 Q3 3 0 23 Q-3 3 -19 0 Q-3-3 0-22Z"/>
+      <path id="wave" d="M0 0v5m6-11v17m6-23v29m6-25v21m6-17v13m6-9v5" stroke-linecap="round" stroke-width="3.6"/>
+    </defs>
+    <path fill="#ffdf91" d="M110 266C124 154 264 59 380 69c101 9 216 111 206 233-10 143-182 219-313 190C156 467 95 397 110 266Z"/>
+    <path fill="url(#dots)" d="M130 258C153 167 283 68 407 85c162 21 224 265 82 342-112 61-217 65-310-8-54-43-63-109-49-161Z"/>
+    <ellipse cx="322" cy="487" rx="126" ry="12" fill="#5a301e" opacity=".14"/>
+    <g stroke="#38241d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <g fill="#ffb32b">
+        <use href="#spark" transform="translate(531 106) scale(1.13)"/>
+        <use href="#spark" transform="translate(571 146) scale(.57)"/>
+        <use href="#spark" transform="translate(114 371) scale(1.04)"/>
+        <use href="#spark" transform="translate(81 398) scale(.55)"/>
+      </g>
+      <path d="M125 214l-24-14m15 36-37-4m34 26-17 5M540 312l22-11m-17 34 41-1m-44 23 18 10" stroke-width="6"/>
+      <circle cx="464" cy="55" r="5" fill="#ff9365"/><circle cx="53" cy="307" r="4" fill="#91dec2"/>
+      <g transform="rotate(-8 327 290)" stroke-width="7">
+        <!-- Headband and the short metal rails underneath it. -->
+        <path d="M156 315v-51C156 45 492 45 492 261v49" stroke-width="25"/>
+        <path d="M156 315v-51C156 45 492 45 492 261v49" stroke="#fff5da" stroke-width="12"/>
+        <path d="M148 229C169 43 466 37 501 226l-25 8c-25-148-283-150-304 2Z" fill="#81d7b4"/>
+        <path d="M163 206C194 72 421 54 481 196" stroke="#c6ffe5" stroke-width="5"/>
+        <!-- Pleated paper wrapper. -->
+        <path d="M201 266L226 410Q229 434 248 438Q320 454 396 439Q419 436 422 414L450 264Z" fill="#ffdfbc"/>
+        <path d="M206 296L225 408Q228 431 244 434L264 439L251 340Q275 346 300 332Q339 353 371 332Q400 339 420 323L400 435L412 431L420 414L442 300Z" fill="#f6b684" stroke="none"/>
+        <path d="M264 438l-4-20m31 24-2-17m34 18v-16m32 16 2-17m32 12 4-20" stroke="#e79a6b" stroke-width="5"/>
+        <path d="M201 266L226 410Q229 434 248 438Q320 454 396 439Q419 436 422 414L450 264Z"/>
+        <!-- Golden muffin top. -->
+        <path d="M176 276C161 245 203 147 310 143C412 137 484 212 473 270Q468 296 435 293Q413 324 370 304Q339 334 298 308Q259 332 229 305Q192 311 176 276Z" fill="#e79b54"/>
+        <path d="M178 246C195 189 242 151 308 148C383 144 442 185 462 234Q449 265 410 260Q382 289 348 271Q302 299 274 275Q239 293 213 271Q182 278 178 246Z" stroke="none" fill="#f9bf72"/>
+        <path d="M221 205Q245 179 279 174M295 171l7-1" stroke="#ffdda1" stroke-width="10"/>
+        <g fill="#975632" stroke="none">
+          <path d="M248 249q5-19 22-4l3 13q0 11-16 6t-9-15M310 193q-2-14 9-13l11 3q9 3 3 14l-8 8q-15 4-15-12M381 232q9-23 21-8l6 14q1 12-19 8-12-1-8-14"/>
+          <circle cx="339" cy="255" r="10"/><circle cx="422" cy="263" r="6"/><circle cx="213" cy="253" r="8"/><circle cx="286" cy="216" r="5"/><circle cx="367" cy="190" r="6"/>
+        </g>
+        <g stroke="none">
+          <ellipse cx="258" cy="378" rx="17" ry="10" fill="#f68870"/><ellipse cx="393" cy="378" rx="17" ry="10" fill="#f68870"/>
+          <g fill="#38241d"><ellipse cx="279" cy="354" rx="13" ry="16"/><ellipse cx="372" cy="354" rx="13" ry="16"/></g>
+          <circle cx="283" cy="349" r="4" fill="#fff"/><circle cx="376" cy="349" r="4" fill="#fff"/>
+        </g>
+        <path d="M307 377c4 20 33 20 38 0" stroke-width="8"/>
+        <!-- Padded headphones with a boom mic. -->
+        <rect x="133" y="264" width="61" height="83" rx="28" fill="#4fa88d"/>
+        <rect x="458" y="264" width="60" height="83" rx="28" fill="#4fa88d"/>
+        <rect x="156" y="245" width="55" height="121" rx="25" fill="#83dbb9"/>
+        <rect x="440" y="245" width="55" height="121" rx="25" fill="#83dbb9"/>
+        <path d="M168 311v-36q0-15 13-17m273 50v-33q0-15 13-17" stroke="#c7ffe2" stroke-width="6"/>
+        <path d="M468 365q-1 55-73 51" stroke-width="10"/>
+        <rect x="352" y="402" width="52" height="27" rx="13.5" fill="#634332" transform="rotate(-3 378 415)"/>
+      </g>
+    </g>
+  </g>
+
+  <g stroke="currentColor" stroke-width="3" font-size="23" font-weight="bold">
+    <g transform="translate(22 30) scale(.9) rotate(-3 142 26)">
+      <path id="phrase" d="M26 0h232a26 26 0 0 1 0 52h-14l1 15-23-15H26a26 26 0 0 1 0-52Z"/>
+      <use href="#phrase" fill="#ded1ff" transform="translate(-2 -4)"/>
+      <use href="#wave" transform="translate(19 20) scale(.83)"/>
+      <text x="57" y="30" textLength="207" lengthAdjust="spacingAndGlyphs" stroke="none">Bring coffee period</text>
+    </g>
+    <defs>
+      <g id="window">
+        <rect x="3" y="4" width="240" height="94" rx="12" fill="currentColor"/>
+        <rect width="240" height="94" rx="12" fill="#fffdf7"/>
+        <path d="M0 27V12Q0 0 12 0H228Q240 0 240 12V27Z"/>
+        <path d="M15 14h1m11 0h1m11 0h1" stroke-width="6"/>
+      </g>
+    </defs>
+    <g transform="translate(42 100) scale(.9)">
+      <use href="#window" fill="#a7e6c8"/>
+      <text x="120" y="70" text-anchor="middle" font-size="28" font-weight="normal" stroke="none">Bring coffee.<tspan fill="#8653df">|</tspan></text>
+    </g>
+
+    <g transform="translate(523 20) scale(.94) rotate(2 98 22)">
+      <path id="scroll" d="M22 0h153a22 22 0 0 1 0 44H51L30 57l1-13h-9a22 22 0 0 1 0-44Z"/>
+      <use href="#scroll" fill="#a7e6c8" transform="translate(-2 -4)"/>
+      <use href="#wave" transform="translate(16 16) scale(.77)"/>
+      <text x="53" y="26" stroke="none">Scroll down</text>
+    </g>
+    <g transform="translate(752 12) scale(.87)">
+      <use href="#window" transform="scale(.5 .64)" stroke-width="4.5" fill="#ded1ff"/>
+      <path d="M11 28h52M11 39h38M11 50h48" stroke-width="4"/>
+      <path d="M80 24h12v15h9L86 54 71 39h9Z" fill="#ffcc54"/>
+      <path d="M110 26v25" stroke="#e7dcc8" stroke-width="6"/>
+      <path d="M110 41v10" stroke-width="6"/>
+    </g>
+
+    <g transform="translate(537 84) rotate(-2 77 20)">
+      <path id="click" d="M21 0h112a21 21 0 0 1 0 42H21a21 21 0 0 1 0-42Z"/>
+      <use href="#click" fill="#bcdcff" transform="translate(-2 -4)"/>
+      <use href="#wave" transform="translate(17 15) scale(.74)"/>
+      <text x="55" y="25" stroke="none">Click 5</text>
+    </g>
+    <g transform="translate(751 81)">
+      <rect x="3" y="4" width="105" height="41" rx="9"/>
+      <rect width="105" height="41" rx="9" fill="#ffdf91"/>
+      <text x="56" y="28" text-anchor="middle" font-size="21" stroke="none">Save</text>
+      <circle cx="2" cy="4" r="16" fill="#b61939" stroke="#fff6df"/>
+      <text x="2" y="11" text-anchor="middle" font-size="20" fill="white" stroke="none">5</text>
+      <path d="M89 23l27 14-12 3 6 12-8 4-6-13-9 8Z" fill="#fffdf7"/>
+    </g>
+
+    <g transform="translate(503 146)" font-size="20">
+      <rect width="222" height="60" rx="23"/>
+      <rect x="-2" y="-4" width="222" height="60" rx="23" fill="#ffbb94"/>
+      <use href="#wave" transform="translate(13 23) scale(.74)"/>
+      <g stroke="none">
+        <text x="48" y="21">Cut up five</text>
+        <text x="48" y="44">paste bold enter</text>
+      </g>
+    </g>
+    <!-- The label moves up five rows, from A10 to A5. -->
+    <g transform="translate(744 145)" stroke-width="2.5" font-size="18" text-anchor="middle">
+      <rect width="105" height="59" rx="6" fill="#fffdf7"/>
+      <path d="M6 0h93q6 0 6 6v23H0V6q0-6 6-6Z" fill="#a7e6c8"/>
+      <path d="M46 0v59"/>
+      <g stroke="none">
+        <text x="23" y="21">A5</text>
+        <text x="76" y="21">Total</text>
+        <text x="23" y="51">A10</text>
+        <text x="76" y="51" fill="#876e63" font-weight="normal">Total</text>
+      </g>
+      <path d="M54 45h44" stroke="#876e63" stroke-width="2"/>
+      <path d="M112 25l12-14 12 14h-7v24h-10V25Z" fill="#ffcc54"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+pybind11 2.11.1 (BSD 3-Clause License, see LICENSE). Its headers are compiled
+into CTranslate2's Python extension, _ext.cp312-win_amd64.pyd.
+Source: https://github.com/pybind/pybind11/tree/v2.11.1
+(sources/third-party/pybind11-2.11.1.tar.gz)

@@ -1,0 +1,40 @@
+// M132B homophone fixtures for `benchmark_phonetics --chooser`. Hand-written:
+// self-consistency, not field accuracy. Each sentence holds one wrong
+// catalog member; the span is that word and `replacement` the intended member.
+// common confusions
+{"id": "hp000", "text": "we should meet their at noon", "expected": [{"start": 15, "end": 20, "replacement": "there"}]}
+{"id": "hp001", "text": "I think there going to be late", "expected": [{"start": 8, "end": 13, "replacement": "they're"}]}
+{"id": "hp002", "text": "the kids left there coats in the car", "expected": [{"start": 14, "end": 19, "replacement": "their"}]}
+{"id": "hp003", "text": "can I come to", "expected": [{"start": 11, "end": 13, "replacement": "too"}]}
+{"id": "hp004", "text": "your going to love this", "expected": [{"start": 0, "end": 4, "replacement": "you're"}]}
+{"id": "hp005", "text": "I think you're car is blocking the gate", "expected": [{"start": 8, "end": 14, "replacement": "your"}]}
+{"id": "hp006", "text": "the dog wagged it's tail", "expected": [{"start": 15, "end": 19, "replacement": "its"}]}
+{"id": "hp007", "text": "its raining again", "expected": [{"start": 0, "end": 3, "replacement": "it's"}]}
+{"id": "hp008", "text": "please right your name on the form", "expected": [{"start": 7, "end": 12, "replacement": "write"}]}
+{"id": "hp009", "text": "I need a brake from work", "expected": [{"start": 9, "end": 14, "replacement": "break"}]}
+{"id": "hp010", "text": "the principle called my parents", "expected": [{"start": 4, "end": 13, "replacement": "principal"}]}
+{"id": "hp011", "text": "I don't know weather to go", "expected": [{"start": 13, "end": 20, "replacement": "whether"}]}
+{"id": "hp012", "text": "he through the ball over the fence", "expected": [{"start": 3, "end": 10, "replacement": "threw"}]}
+{"id": "hp013", "text": "she new the answer before anyone else", "expected": [{"start": 4, "end": 7, "replacement": "knew"}]}
+{"id": "hp014", "text": "we past the old mill on the way home", "expected": [{"start": 3, "end": 7, "replacement": "passed"}]}
+{"id": "hp015", "text": "the plain landed an hour late", "expected": [{"start": 4, "end": 9, "replacement": "plane"}]}
+{"id": "hp016", "text": "I'll meat you at the station", "expected": [{"start": 5, "end": 9, "replacement": "meet"}]}
+{"id": "hp017", "text": "the sale boat drifted toward the dock", "expected": [{"start": 4, "end": 8, "replacement": "sail"}]}
+{"id": "hp018", "text": "I'll be there in an our", "expected": [{"start": 20, "end": 23, "replacement": "hour"}]}
+{"id": "hp019", "text": "we invited merry to dinner", "expected": [{"start": 11, "end": 16, "replacement": "Mary"}]}
+// hand additions (near-homophones)
+{"id": "hp020", "text": "go down the isle and turn left", "expected": [{"start": 12, "end": 16, "replacement": "aisle"}]}
+{"id": "hp021", "text": "it was better then I expected", "expected": [{"start": 14, "end": 18, "replacement": "than"}]}
+{"id": "hp022", "text": "the new rules will effect everyone", "expected": [{"start": 19, "end": 25, "replacement": "affect"}]}
+{"id": "hp023", "text": "everyone accept Sam came to the party", "expected": [{"start": 9, "end": 15, "replacement": "except"}]}
+// the intended member is the rarer word
+{"id": "hp024", "text": "we need to tickets for the show", "expected": [{"start": 8, "end": 10, "replacement": "two"}]}
+{"id": "hp025", "text": "the night rode into battle", "expected": [{"start": 4, "end": 9, "replacement": "knight"}]}
+{"id": "hp026", "text": "the judge will meet out a harsh sentence", "expected": [{"start": 15, "end": 19, "replacement": "mete"}]}
+{"id": "hp027", "text": "the farmer sheared the you in the barn", "expected": [{"start": 23, "end": 26, "replacement": "ewe"}]}
+// several cataloged words compete for rows
+{"id": "hp028", "text": "I no you want to buy four tickets for the right show by the sea", "expected": [{"start": 2, "end": 4, "replacement": "know"}]}
+{"id": "hp029", "text": "I would like to here you sing for us one more time", "expected": [{"start": 16, "end": 20, "replacement": "hear"}]}
+// spelling variants: listed, not ranked
+{"id": "hp030", "text": "the gray car is parked outside", "expected": [{"start": 4, "end": 8, "replacement": "grey"}]}
+{"id": "hp031", "text": "my favorite color is blue", "expected": [{"start": 12, "end": 17, "replacement": "colour"}]}

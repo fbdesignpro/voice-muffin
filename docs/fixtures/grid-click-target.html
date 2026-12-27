@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Francois Bertrand (fbdesignpro) -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+<html lang="en">
+<meta charset="utf-8">
+<title>Voice Muffin — safe grid target</title>
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; overflow: hidden; background: #10232c; color: #e1f6ee; }
+  #surface { position: fixed; inset: 0; background-image: linear-gradient(#24404a 1px, transparent 1px),
+    linear-gradient(90deg, #24404a 1px, transparent 1px); background-size: 64px 64px; }
+  header { position: fixed; top: 24px; left: 28px; max-width: 60vw; pointer-events: none; }
+  h1 { margin: 0 0 8px; font-size: 24px; }
+  p { line-height: 1.5; margin: 8px 0; }
+  #marker { position: fixed; width: 22px; height: 22px; border: 3px solid #ffe080;
+    border-radius: 50%; transform: translate(-50%, -50%); pointer-events: none; display: none; }
+  aside { position: fixed; right: 16px; top: 16px; bottom: 16px; width: 360px; max-width: 34vw;
+    padding: 18px; background: #09171eef; border: 1px solid #598d89; border-radius: 10px; }
+  h2 { font-size: 18px; margin: 0 0 8px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 Consolas, monospace;
+    overflow-y: auto; height: calc(100% - 100px); }
+  button { background: #214d50; color: white; border: 1px solid #88c9b9; padding: 8px 12px; }
+  label { position: fixed; left: 28px; bottom: 24px; max-width: 55vw; }
+  textarea { display: block; width: 440px; max-width: 55vw; height: 110px;
+    background: #07151e; color: #e1f6ee; border: 1px solid #88c9b9; font: 18px system-ui; }
+</style>
+<div id="surface" tabindex="0" aria-label="Harmless mouse target"></div>
+<header><h1>Voice Muffin: grid click target</h1>
+  <p>Press F11 to fill the monitor. Everything on this page is harmless to click.<br>
+  Say “grid on”, then a displayed code. The event log shows what the browser received.</p>
+</header>
+<label>Unrelated sticky-mode dictation goes here<textarea id="notes" aria-label="Dictation test"></textarea></label>
+<aside><h2>Browser event log</h2>
+  <button id="clear" type="button">Clear log</button>
+  <p id="counts">Clicks: 0 · Double clicks: 0</p><pre id="log" aria-live="polite"></pre>
+</aside>
+<div id="marker"></div>
+<script>
+  const log = document.querySelector('#log');
+  const counts = document.querySelector('#counts');
+  const marker = document.querySelector('#marker');
+  let clicks = 0, doubles = 0, entries = [], lastMove = 0;
+  document.querySelector('#clear').addEventListener('click', () => {
+    entries = []; clicks = 0; doubles = 0; log.textContent = '';
+    counts.textContent = 'Clicks: 0 · Double clicks: 0';
+  });
+  function record(event) {
+    if (event.type === 'pointermove' && performance.now() - lastMove < 100) return;
+    if (event.type === 'pointermove') lastMove = performance.now();
+    if (event.type === 'click') clicks++;
+    if (event.type === 'dblclick') doubles++;
+    const mods = ['ctrl', 'shift', 'alt', 'meta'].filter(key => event[key + 'Key']).join('+') || '-';
+    const location = 'clientX' in event ? ` client=${event.clientX},${event.clientY} screen=${event.screenX},${event.screenY}` : '';
+    const key = 'key' in event ? ` key=${JSON.stringify(event.key)}` : ` button=${event.button} detail=${event.detail}`;
+    entries.unshift(`${event.type}${key} mods=${mods}${location}`);
+    entries.length = Math.min(entries.length, 60);
+    log.textContent = entries.join('\n');
+    counts.textContent = `Clicks: ${clicks} · Double clicks: ${doubles}`;
+    if ('clientX' in event) {
+      marker.style.display = 'block';
+      marker.style.left = event.clientX + 'px'; marker.style.top = event.clientY + 'px';
+    }
+  }
+  for (const type of ['pointermove', 'pointerdown', 'pointerup', 'click', 'dblclick', 'auxclick', 'contextmenu', 'keydown', 'keyup']) {
+    document.addEventListener(type, record, {capture: true});
+  }
+  // Keep middle/right-click testing on the fixture, without auto-scroll or menus.
+  document.addEventListener('mousedown', event => { if (event.button === 1) event.preventDefault(); });
+  document.addEventListener('contextmenu', event => event.preventDefault());
+</script>
+</html>

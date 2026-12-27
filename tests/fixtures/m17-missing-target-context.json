@@ -1,0 +1,18 @@
+{
+  "source": "execution_observation",
+  "endpoint_app": "notepad",
+  "app": "notepad",
+  "document_language": "plaintext",
+  "focus_owner_available": false,
+  "focus_editable": true,
+  "focus_password": false,
+  "surrounding_available": false,
+  "unavailable_fields": [
+    "focus.owner_window",
+    "surrounding_text.content",
+    "surrounding_text.left_edge",
+    "surrounding_text.right_edge"
+  ],
+  "locale": "en-US",
+  "profile_id": "default"
+}

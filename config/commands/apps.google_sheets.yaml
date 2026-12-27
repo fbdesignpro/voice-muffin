@@ -1,0 +1,58 @@
+schema_version: 1
+category: { id: google_sheets, label: Google Sheets }
+# Google Sheets row and column edits through Sheets' own shortcuts: select the
+# whole row (Shift+Space) or column (Ctrl+Space) at the cursor, then insert
+# above / to the left (Ctrl+Alt+=) or delete (Ctrl+Alt+-). Speak them from the
+# grid, not while editing a cell, where Shift+Space would type a space.
+slot_defaults:
+  n: { type: integer, min: 1, max: 99, default: 1 }
+commands:
+  apps.google_sheets.insert_rows:
+    spoken: ["insert [<n>] (row | rows)", "insert (row | rows) [<n>]"]
+    # Browser titles read "<name> - Google Sheets - <browser>"; like the Sheets
+    # context rule, this relies on the English title marker.
+    when: { window_title: " - Google Sheets" }
+    do:
+      # Shift+Space on an already selected row (as after an insert) deselects
+      # it, so first collapse to one cell. Right then Left never leaves the row
+      # and still returns to column A from column A.
+      - { keys: "right, left" }
+      # Sheets applies a selection asynchronously; the next key sent right
+      # behind it intermittently sees the old one (here, the edit key would
+      # open the insert/delete cells menu instead).
+      - { pause: { ms: 250 } }
+      - { key: { chord: s-space } }
+      - { pause: { ms: 250 } }
+      # Sheets keeps the row selected after each insert or delete, so one press
+      # per count adds or removes one more; the pause lets each edit land first.
+      - { key: { chord: ca-equal, repeat: "{n}", interval_ms: 100 } }
+  apps.google_sheets.delete_rows:
+    spoken: ["delete [<n>] (row | rows)", "delete (row | rows) [<n>]"]
+    when: { window_title: " - Google Sheets" }
+    risk: medium
+    do:
+      - { keys: "right, left" }
+      - { pause: { ms: 250 } }
+      - { key: { chord: s-space } }
+      - { pause: { ms: 250 } }
+      - { key: { chord: ca-minus, repeat: "{n}", interval_ms: 100 } }
+  apps.google_sheets.insert_columns:
+    spoken: ["insert [<n>] (column | columns)", "insert (column | columns) [<n>]"]
+    when: { window_title: " - Google Sheets" }
+    do:
+      # Down then Up never leaves the column and still returns to row 1.
+      - { keys: "down, up" }
+      - { pause: { ms: 250 } }
+      - { key: { chord: c-space } }
+      - { pause: { ms: 250 } }
+      - { key: { chord: ca-equal, repeat: "{n}", interval_ms: 100 } }
+  apps.google_sheets.delete_columns:
+    spoken: ["delete [<n>] (column | columns)", "delete (column | columns) [<n>]"]
+    when: { window_title: " - Google Sheets" }
+    risk: medium
+    do:
+      - { keys: "down, up" }
+      - { pause: { ms: 250 } }
+      - { key: { chord: c-space } }
+      - { pause: { ms: 250 } }
+      - { key: { chord: ca-minus, repeat: "{n}", interval_ms: 100 } }

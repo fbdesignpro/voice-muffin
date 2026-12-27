@@ -1,0 +1,126 @@
+schema_version: 1
+category: { id: editing, label: Editing }
+slot_defaults:
+  n: { type: integer, min: 1, max: 99, default: 1 }
+commands:
+  core.editing.undo:
+    spoken: ["undo [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-z, repeat: "{n}" } } ]
+  core.editing.redo:
+    spoken: ["redo [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-y, repeat: "{n}" } } ]
+  core.editing.bold:
+    spoken: ["bold"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-b } } ]
+  core.editing.underline:
+    spoken: ["underline"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-u } } ]
+  core.editing.paste_text_only:
+    spoken: ["paste text only"]
+    auto_release: false
+    do: [ { key: { chord: cs-v } } ]
+  core.editing.space:
+    spoken: ["space [<n>]"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: space, repeat: "{n}" } } ]
+  core.editing.enter:
+    # Recognizers can collapse "new line" to "newline"; both forms share Enter's
+    # command/chaining behavior while embedded dictation still uses punctuation.
+    spoken: ["enter [<n>]", "new line [<n>]", "newline [<n>]"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: enter, repeat: "{n}" } } ]
+  core.editing.tab:
+    spoken: ["tab [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: tab, repeat: "{n}" } } ]
+  core.editing.shift_tab:
+    # Keep reverse tabbing self-contained so it can safely appear in a command sequence.
+    spoken: ["shift tab [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: s-tab, repeat: "{n}" } } ]
+  core.editing.delete_char:
+    spoken: ["del [<n>]", "delete [<n>]"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: del, repeat: "{n}" } } ]
+  core.editing.delete_lines:
+    spoken: ["delete [<n> | this] (line | lines)"]
+    risk: medium
+    do: [ { keys: "home, s-down:{n}, del" } ]
+  core.editing.backspace:
+    spoken: ["back [<n>]"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: backspace, repeat: "{n}" } } ]
+  core.editing.control_o:
+    spoken: ["control o"]
+    do: [ { key: { chord: c-o } } ]
+  core.editing.paste:
+    spoken: ["paste"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: c-v } } ]
+  core.editing.duplicate:
+    spoken: ["duplicate <n>"]
+    do: [ { keys: "c-c, c-v:{n}" } ]
+  core.editing.copy:
+    spoken: ["copy"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: c-c } } ]
+  core.editing.cut:
+    spoken: ["cut"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: c-x } } ]
+  format.bullet:
+    spoken: ["bullet point", "format bullet"]
+    sequence_policy: sequence_safe
+    do:
+      - key:
+          chord: cs-8
+  core.editing.select_all:
+    spoken: ["select all"]
+    sequence_policy: sequence_safe
+    do: [ { key: { chord: c-a } } ]
+  core.editing.hold_shift:
+    spoken: ["[hold] shift"]
+    auto_release: false
+    do: [ { modifier: { hold: shift } } ]
+  core.editing.hold_control:
+    spoken: ["[hold] control"]
+    auto_release: false
+    do: [ { modifier: { hold: ctrl } } ]
+  core.editing.delete_words:
+    spoken: ["del [<n>] (word | words)", "del (word | words) [<n>]"]
+    sequence_policy: sequence_safe
+    auto_release: false
+    do: [ { key: { chord: c-del, repeat: "{n}" } } ]
+  # In-place pointer clicks. The spoken buttons mirror _BUTTON_VERBS in
+  # recognition/overlay_actions.py so the overlay and command lanes never drift.
+  # All keep auto_release false so a held shift or control survives the click.
+  core.editing.click:
+    spoken: ["click", "left click"]
+    auto_release: false
+    do: [ { mouse: { button: left } } ]
+  core.editing.double_click:
+    spoken: ["double click"]
+    auto_release: false
+    do: [ { mouse: { button: left, count: 2 } } ]
+  core.editing.right_click:
+    # Constrained ASR emits either spelling for the same spoken word.
+    spoken: ["right click", "write click"]
+    auto_release: false
+    do: [ { mouse: { button: right } } ]
+  core.editing.middle_click:
+    spoken: ["middle click"]
+    auto_release: false
+    do: [ { mouse: { button: middle } } ]
+  core.editing.find:
+    spoken: ["find"]
+    do: [ { key: { chord: c-f } } ]
